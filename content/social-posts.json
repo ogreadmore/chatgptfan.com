@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "items": [
+    {
+      "accountId": "OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2126372238853112227",
+      "title": "A voice-operated store demonstration",
+      "summary": "OpenAI Developers demonstrates a store combining spoken delivery estimates, model-assisted damage scoring and agent-accessible cart tools. A company demonstration, not an independently tested checkout or a production-readiness claim.",
+      "publishedAt": "2026-11-27",
+      "coveredAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2126372238853112227",
+      "sourceName": "OpenAI Developers · original public post"
+    },
     {
       "accountId": "sama",
       "url": "https://x.com/sama/status/2125638790593274259",
@@ -16,10 +27,11 @@
       "url": "https://x.com/OpenAI/status/2125305606685053416",
       "title": "Candidate planets still need confirmation",
       "summary": "OpenAI describes two amateur astronomy searches using Codex and Astra with public telescope data. The signals are candidates for professional follow-up, not confirmed discoveries.",
-      "coveredAt": "2026-11-24",
-      "checkedAt": "2026-11-25",
-      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/",
-      "sourceName": "OpenAI · company account; post checked through public archive"
+      "checkedAt": "2026-11-29",
+      "sourceUrl": "https://x.com/OpenAI/status/2125305606685053416",
+      "sourceName": "OpenAI · original public post",
+      "publishedAt": "2026-11-24",
+      "coveredAt": "2026-11-24"
     },
     {
       "accountId": "OpenAI",
@@ -91,16 +103,6 @@
       "checkedAt": "2026-11-22",
       "sourceUrl": "https://openai.com/business/solutions/accounting/",
       "sourceName": "OpenAI · product page and stated controls"
-    },
-    {
-      "accountId": "sama",
-      "url": "https://x.com/sama/status/2122798039899263456",
-      "title": "Altman welcomes GPT-6.2 Astra and Sol",
-      "summary": "Sam Altman emphasizes token efficiency and Sol’s ultrafast option. This is the CEO’s assessment of the launch; the linked system card also describes remaining limitations.",
-      "coveredAt": "2026-11-17",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
-      "sourceName": "OpenAI · system card and limitations"
     },
     {
       "accountId": "OpenAIDevs",

@@ -501,15 +501,16 @@
     "provider": "PauseAI",
     "kind": "Advocacy",
     "description": "The case for pausing development of the most powerful AI systems, alongside policy proposals and ways to get involved. This is an advocacy organization.",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-11-29",
     "reviewEveryDays": 45,
     "safety": {
       "group": "policy",
       "audience": "Readers considering advocacy",
       "why": "A direct source for the argument to pause the development of the most powerful AI systems.",
-      "readFirst": "Read the proposal and its scope before deciding whether to support a campaign.",
+      "readFirst": "Read the April 5, 2026 proposal: its global training pause, proposed international approval agency and enforcement mechanisms. Consider those measures separately from the shorter superintelligence statement.",
       "limits": "An advocacy position. Its claims and proposed remedies should be assessed separately."
-    }
+    },
+    "sourceUrl": "https://pauseai.info/proposal"
   },
   {
     "id": "metr",
@@ -990,13 +991,13 @@
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
     "description": "Check eligibility, the purchase request and the merchant confirmation, then find the right route for an order problem or card dispute.",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Adults considering purchases through a dot",
       "why": "Explains where user approval, merchant acceptance and payment protections each enter the process.",
-      "readFirst": "Start with Approve a purchase. Check the seller, total and recurring-payment terms, then look for the merchant confirmation after checkout.",
+      "readFirst": "Check the seller, total and recurring-payment terms before approval. If checkout stalls or a charge is pending, confirm the order with the merchant before retrying; ask your card issuer about the hold.",
       "limits": "Company documentation. Gradual rollout to eligible US adults on Pro; supported cards and biometric approval are required. Approval is not merchant confirmation, and removing a card does not cancel recurring charges. Purchase and approval records are collected under the separate Wallet privacy notice."
     }
   },
@@ -1079,13 +1080,13 @@
     "provider": "Electronic Frontier Foundation · Google documentation",
     "kind": "Practical guidance",
     "description": "Review Siri app exclusions and Gemini’s screen-context controls before letting an assistant work with sensitive content. EFF explains the privacy tradeoffs; Google documents its screen settings.",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Phone users and people sharing sensitive messages",
       "why": "Encrypted messaging and permission for an assistant to read a device are separate privacy decisions.",
-      "readFirst": "For iOS 27.2, read EFF’s Excluded Apps steps. For Android, compare its guidance with Google’s current Screen context documentation and the settings available on your device.",
+      "readFirst": "For iOS 27.2, read EFF’s Excluded Apps steps. For Android, review Google’s Screen context switches and suggestion-chip auto-submit control; connected-app permissions and notification access are separate checks.",
       "limits": "Settings and availability vary by version. Excluding an app can remove assistant features, and screen controls do not cover every access path or the recipient’s device. Documentation review, not our own device test."
     }
   },
@@ -1114,14 +1115,14 @@
     "provider": "UK National Cyber Security Centre",
     "kind": "Government guidance",
     "description": "A November 24 assessment of faster automated attacks and the access mistakes they exploit, with questions for system owners.",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-11-29",
     "publishedAt": "2026-11-24",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Site owners · security teams",
       "why": "Connects an observed threat with concrete defensive work.",
-      "readFirst": "Start with exposed services and credential access, then work through the eight questions.",
+      "readFirst": "Start with exposed services and credential access. Check that bot challenges are enforced by the underlying API and that rate limits apply to accounts or tokens, then work through all eight questions.",
       "limits": "An incident-based assessment, not a complete global count or a guarantee of protection."
     }
   },
@@ -1214,5 +1215,24 @@
     "needs": "Some accounts enter the transition early. Instant chat does not draw from this allowance. Check your own account’s current settings.",
     "checkedAt": "2026-11-28",
     "reviewEveryDays": 7
+  },
+  {
+    "id": "crypto-migration",
+    "section": "safety",
+    "title": "Plan for changing cryptographic risks",
+    "url": "https://csrc.nist.gov/Projects/crypto-agility",
+    "sourceUrl": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+    "provider": "NIST",
+    "kind": "Technical guidance",
+    "description": "Understand crypto agility and the transition to quantum-resistant standards. A useful starting point for teams asking how their systems and suppliers could respond to changing cryptographic threats.",
+    "checkedAt": "2026-11-29",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "everyday",
+      "audience": "System owners · security teams",
+      "why": "Turns concern about AI and cryptography into a concrete question about dependencies and upgrade responsibility.",
+      "readFirst": "Read the overview, then NIST’s October transition explainer. Identify who owns the migration plan for your important services.",
+      "limits": "Quantum-resistant standards address a specific threat, not every possible AI-assisted attack. These overview pages are not a complete implementation plan or a security certification."
+    }
   }
 ]

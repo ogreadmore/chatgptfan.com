@@ -1213,6 +1213,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-11-29-crypto-preparation.png",
+      "brief": "2026-11-29",
+      "sha256": "49a782a02233c2f894c146deb0bf3b0251570bdbbbb0c8bd2b622bf24691d5a6",
+      "reviewedAt": "2026-11-29",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 1,
+      "observedVisibleHands": 1,
+      "notes": "Literal pixels, independently revisited after the context views: one technician leans toward a closed intact safe and holds a magnifier over its existing keyhole. The lens enlarges that real keyhole; a spare matching lock cylinder and screwdriver rest separately on the bench. Inspection plus a prepared replacement directly illustrates checking cryptographic dependencies and planning an upgrade, without depicting a demonstrated break-in or a completed security fix. Caption identifies a conceptual cartoon. One visible arm connects continuously from the near shoulder through the bent elbow, forearm and wrist to one hand gripping the lens handle. Folded fingers, joints and grip are coherent, with no extra hand or floating attachment; the other arm/hand is not visible behind the torso/bench. One expected and observed hand. Face, eyes and focused expression are coherent; head, hand, safe, lens and bench props are complete. Top hair margin is small but not clipped. Original final PNG inspected at full resolution, then re-inspected separately after desktop homepage/article, 390px mobile homepage/article and actual 1200x630 sharing-card views. At mobile and sharing size the intact lock, inspecting action and spare cylinder remain legible, without cropping or headline overlap. One candidate, no revision. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

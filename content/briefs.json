@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-11-29",
+    "slug": "2026-11-29",
+    "title": "The AI encryption scare calls for preparation",
+    "excerpt": "Separate undisclosed cryptographic claims from established risks—and ask who is responsible for your systems’ migration plan.",
+    "file": "2026-11-29.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "November 25 post and November 26 updates on AI mathematics and cryptography",
+        "publisher": "Scott Aaronson · Shtetl-Optimized",
+        "url": "https://scottaaronson.blog/?p=10379",
+        "publishedAt": "2026-11-25",
+        "kind": "Expert commentary; cryptographic claims unverified"
+      },
+      {
+        "title": "Financial Stability Report — November 2026, section 5.3",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026/",
+        "publishedAt": "2026-11-26",
+        "kind": "Official risk assessment"
+      },
+      {
+        "title": "NIST report provides guidelines for transition to post-quantum cryptography standards",
+        "publisher": "NIST",
+        "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+        "publishedAt": "2026-10-27",
+        "kind": "Government technical guidance"
+      },
+      {
+        "title": "Crypto Agility",
+        "publisher": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/Projects/crypto-agility",
+        "kind": "Technical guidance"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-11-29-crypto-preparation.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a technician inspecting an intact safe lock with a magnifying glass, with a spare cylinder and screwdriver ready on the bench.",
+      "credit": "AI-generated conceptual cartoon · Inspect the lock and prepare the upgrade",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-11-28",
     "slug": "2026-11-28",
     "title": "ChatGPT’s allowance is changing. Watch the meter.",
