@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-11-30",
+    "slug": "2026-11-30",
+    "title": "Who gets to see the AI safety evidence?",
+    "excerpt": "A parliamentary request puts a December 4 deadline on Anthropic’s response about redacted evaluation evidence. Access for researchers and accountability to the public are different tests.",
+    "file": "2026-11-30.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Letter to Anthropic requesting the unredacted METR assessment",
+        "publisher": "House of Commons · Business, Innovation, Science and Trade Committee",
+        "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+        "publishedAt": "2026-11-27",
+        "kind": "Official correspondence"
+      },
+      {
+        "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+        "publisher": "METR",
+        "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+        "publishedAt": "2026-11-05",
+        "kind": "Independent assessment · substantial redactions and uncertainty"
+      },
+      {
+        "title": "An update on independent evaluators",
+        "publisher": "Anthropic",
+        "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+        "publishedAt": "2026-10-15",
+        "kind": "Company description of a separate access program"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-11-30-redacted-evidence.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a frustrated reader leaning toward a report covered by six black redaction bars, supported on a desk stand.",
+      "credit": "AI-generated conceptual cartoon · Trying to read the missing evidence",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-11-29",
     "slug": "2026-11-29",
     "title": "The AI encryption scare calls for preparation",

@@ -1236,6 +1236,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-11-30-redacted-evidence.png",
+      "brief": "2026-11-30",
+      "sha256": "f4dfcdb484760325b2c1ab87ab6c47142b445e51bb3048bfb3a73d6b7dc276b4",
+      "reviewedAt": "2026-11-30",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal pixels, independently revisited after the context views: one gray-haired reader leans toward a report covered by six black redaction bars, supported by a wooden desk stand. His eyes point toward the report and his frustrated expression fits the visibly obstructed reading. The report and coherent triangular stand rest on a pale desktop. This directly illustrates public difficulty inspecting withheld evidence; the caption identifies a conceptual cartoon, not a named official or a real hearing. Zero visible hands, wrists or forearms. The two upper arms connect naturally to the shoulders and continue below the desk edge; no floating or duplicated limbs. Face, glasses, eyes and head are coherent and complete. The top hair margin is small but not clipped. Original final PNG inspected at full size, then separately re-inspected after desktop homepage/article, 390px mobile homepage/article and the actual 1200x630 sharing-card views. The reader, redaction bars and stand remain legible without headline overlap or lost props. One candidate, no revision. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

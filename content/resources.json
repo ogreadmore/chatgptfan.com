@@ -58,7 +58,7 @@
     "kind": "Course",
     "level": "Beginner",
     "description": "Hands-on practice in prompting, workplace tasks, and responsible use. A structured option for people who want a short course with a completion certificate.",
-    "checkedAt": "2026-11-09",
+    "checkedAt": "2026-11-30",
     "cost": "Paid course",
     "time": "Under 5 hours · provider estimate",
     "credential": "Google completion certificate; not a professional license.",
@@ -141,9 +141,9 @@
     "url": "https://huggingface.co/learn",
     "provider": "Hugging Face",
     "kind": "Courses",
-    "description": "Courses on language models, agents, robotics and audio, plus an open-source cookbook. Choose a subject and check the course prerequisites before starting.",
+    "description": "Courses on language models, context engineering, agents, robotics and audio, plus an open-source cookbook. Choose a subject and check its prerequisites before starting.",
     "level": "Developer",
-    "checkedAt": "2026-11-09",
+    "checkedAt": "2026-11-30",
     "cost": "Varies by course",
     "bestFor": "Exploring additional technical subjects",
     "reviewEveryDays": 30,
@@ -159,9 +159,9 @@
     "kind": "Developer guide",
     "level": "Developer",
     "description": "Learn how repeated API calls reuse the beginning of a prompt. Use the guide’s usage fields to check for cache hits and compare the cost of an initial write with later reads.",
-    "checkedAt": "2026-11-09",
+    "checkedAt": "2026-11-30",
     "cost": "Free documentation · paid API usage",
-    "needs": "An API integration with repeated context. Rates and cache behavior vary by model; a persistent session does not guarantee a cache hit.",
+    "needs": "An API integration with repeated context. Put reusable instructions and reference material first; keep changing content later. Check actual cache reads and writes in usage data. Write rates, lifetimes and supported controls vary by model; a persistent session does not guarantee a cache hit.",
     "bestFor": "Reducing avoidable latency and input costs",
     "reviewEveryDays": 30
   },
@@ -1100,7 +1100,7 @@
     "level": "Beginner",
     "learningStage": "start",
     "description": "The November 23 rollout brings a chat-tuned GPT-6.2 Sol to eligible paid plans. This update changes Chat; it does not change the models powering Work or Codex.",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-11-30",
     "publishedAt": "2026-11-23",
     "cost": "Free notes · eligible paid plan for the rollout",
     "needs": "Availability rolls out gradually. Enterprise access depends on administrator settings. Company evaluation results are not guarantees for your own tasks.",
@@ -1213,7 +1213,7 @@
     "level": "Beginner",
     "cost": "Free guide",
     "needs": "Some accounts enter the transition early. Instant chat does not draw from this allowance. Check your own account’s current settings.",
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-11-30",
     "reviewEveryDays": 7
   },
   {
@@ -1233,6 +1233,42 @@
       "why": "Turns concern about AI and cryptography into a concrete question about dependencies and upgrade responsibility.",
       "readFirst": "Read the overview, then NIST’s October transition explainer. Identify who owns the migration plan for your important services.",
       "limits": "Quantum-resistant standards address a specific threat, not every possible AI-assisted attack. These overview pages are not a complete implementation plan or a security certification."
+    }
+  },
+  {
+    "id": "parse-adaptation",
+    "section": "projects",
+    "title": "Adapt a document parser and compare the results",
+    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron/blob/main/docs/nemotron/parse/runtime.md",
+    "provider": "NVIDIA · Hugging Face",
+    "kind": "Model adaptation",
+    "description": "Generate fictional document pages, train Nemotron Parse, then compare the original and adapted checkpoints on held-out pages. The dental-form example makes labels, saved answers and grading criteria available to inspect.",
+    "bestFor": "Learning what a model-training result actually measures",
+    "publishedAt": "2026-11-26",
+    "checkedAt": "2026-11-30",
+    "reviewEveryDays": 14,
+    "level": "Advanced",
+    "cost": "Open recipe · substantial GPU compute",
+    "needs": "Linux, NVIDIA GPU, compatible CUDA drivers, Git and uv. The full-default setup recommends at least 80 GB GPU memory; that is not a validated minimum, and the authors report a 48 GB failure. Tiny profiles still need memory tuning. Synthetic dental results do not establish real-world accuracy. Article, runtime and workflow read; training not run."
+  },
+  {
+    "id": "parliament-redacted-evidence",
+    "section": "safety",
+    "title": "Follow Parliament’s request for the missing evidence",
+    "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+    "provider": "House of Commons · committee correspondence",
+    "kind": "Oversight correspondence",
+    "description": "The November 27 letter asks Anthropic to provide the unredacted METR assessment or omitted material and explain its redactions. It requests a response by December 4.",
+    "publishedAt": "2026-11-27",
+    "checkedAt": "2026-11-30",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "policy",
+      "audience": "Readers following independent AI oversight",
+      "why": "A concrete test of whether outside scrutiny can reach evidence withheld from public readers.",
+      "readFirst": "Read the one-page request, then check the inquiry’s correspondence for a response after the deadline.",
+      "limits": "A request for information, not a finding of wrongdoing, a new law or confirmation that evidence has been supplied."
     }
   }
 ]
