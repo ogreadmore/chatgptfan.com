@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-01",
+    "slug": "2026-12-01",
+    "title": "Anthropic delays training. The next test is accountability.",
+    "excerpt": "A six-week delay and a separate self-improvement experiment make frontier safety commitments more concrete. OpenAI proposes shared limits. Who checks the conditions for moving forward?",
+    "file": "2026-12-01.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "We must pace the frontier, part 2",
+        "publisher": "Dario Amodei · Anthropic CEO",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "publishedAt": "2026-11-30",
+        "kind": "Company commitments and policy proposals"
+      },
+      {
+        "title": "People must remain in control of the future",
+        "publisher": "OpenAI · Sam Altman and Greg Brockman",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "publishedAt": "2026-11-30",
+        "kind": "Company policy proposal"
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, self-improvement concerns",
+        "publisher": "Ars Technica · Kyle Orland",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "publishedAt": "2026-11-30",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Interpreting a recent acceleration in pretraining loss",
+        "publisher": "METR",
+        "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+        "publishedAt": "2026-11-24",
+        "kind": "Research analysis · uncertainty in capability forecasts"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-01-waiting-to-accelerate.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a helmeted driver waiting in a stationary race car behind a stop line, looking at a red pit-exit signal.",
+      "credit": "AI-generated conceptual cartoon · Waiting before accelerating",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-11-30",
     "slug": "2026-11-30",
     "title": "Who gets to see the AI safety evidence?",

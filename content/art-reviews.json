@@ -1259,6 +1259,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-01-waiting-to-accelerate.png",
+      "brief": "2026-12-01",
+      "sha256": "1762a54173c3270e32b1cbc08b53cda03bfd3fda8fcb81d1833afc4d2d04e45e",
+      "reviewedAt": "2026-12-01",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal pixels, revisited separately after the context views: one helmeted driver sits low in a stationary lavender racing car, looking toward an illuminated red signal. The car nose and front wing remain behind a pale transverse stop line. The dark green lamp and absence of motion reinforce waiting before acceleration, a concrete conceptual metaphor for the announced training delay, not a depiction of a real person or event. Zero visible hands, wrists or forearms. Two shoulders connect naturally to the torso and neck inside the cockpit, with arms below its edge; no duplicated or disconnected limbs. The face, eyes, helmet and harness are coherent. Two front wheels, front wing, visible suspension and grounded signal pole make spatial sense. Head and signal are fully framed. Original 1672x941 PNG inspected, then independently revisited after desktop homepage/article, 390px mobile homepage/article and the actual 1200x630 sharing card. Driver, stop line and red lamp remain legible; headline and caption do not overlap the art. One candidate, no revision. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2127474840118702200",
+      "title": "OpenAI proposes limits tied to human control",
+      "summary": "OpenAI calls for shared capability thresholds and evolving limits on superintelligence. The statement is a company proposal, not an agreed industry standard or evidence that an enforcement system is operating.",
+      "publishedAt": "2026-11-30",
+      "coveredAt": "2026-12-01",
+      "checkedAt": "2026-12-01",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-11-30",
+      "sourceName": "Public post archive · cross-checked against OpenAI’s original statement"
+    },
     {
       "accountId": "OpenAIDevs",
       "url": "https://x.com/OpenAIDevs/status/2126372238853112227",
@@ -52,17 +63,6 @@
       "checkedAt": "2026-11-24",
       "sourceUrl": "https://help.openai.com/en/articles/20001724-how-to-apply-to-openworks-and-follow-up-on-your-application",
       "sourceName": "OpenAI · program requirements; post checked through public archive"
-    },
-    {
-      "accountId": "sama",
-      "url": "https://x.com/sama/status/2124551594691932405",
-      "title": "Altman backs a discussion of common limits",
-      "summary": "Sam Altman endorses Pachocki’s proposal and hopes laboratories can agree on common limits. This is support for an approach, not evidence that a new limit has been agreed or implemented.",
-      "publishedAt": "2026-11-22",
-      "checkedAt": "2026-11-23",
-      "sourceUrl": "https://x.com/sama/status/2124551594691932405",
-      "sourceName": "Sam Altman · original public post",
-      "coveredAt": "2026-11-22"
     },
     {
       "accountId": "OpenAI",

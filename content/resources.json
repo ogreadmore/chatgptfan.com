@@ -222,7 +222,7 @@
     "kind": "Local models",
     "level": "Intermediate",
     "description": "Explore open models on your own computer through a desktop interface. Its Bionic agent also supports document and coding work.",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-12-01",
     "cost": "Free local use · paid cloud",
     "needs": "Hardware requirements depend on the model. Local inference is free; optional Bionic+ starts at US$20/month, with credits for cloud use beyond its allowance. Cloud models and web tools send data off your device, so check which mode you are using.",
     "bestFor": "Experimenting with local models",
@@ -237,7 +237,7 @@
     "provider": "OpenAI · Shopify App Store listing",
     "kind": "Marketing tools",
     "description": "Connect a Shopify catalog to ChatGPT Business Hub, manage business information and publish a Business Agent that answers product questions. The app also connects ad accounts and tracks campaigns.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-01",
     "level": "Business",
     "cost": "Free app · paid campaigns",
     "bestFor": "Merchants evaluating ChatGPT discovery and advertising",
@@ -519,17 +519,17 @@
     "url": "https://metr.org/",
     "provider": "METR",
     "kind": "Evaluation research",
-    "description": "Independent capability research. The November 24 analysis examines faster improvement on an internal code-prediction measure and asks how much it reveals about broader AI progress.",
-    "checkedAt": "2026-11-27",
+    "description": "Independent capability research. A November 30 pilot compares human-plus-AI and autonomous work on one script-optimization task, including runtime, costs and instruction-following failures.",
+    "checkedAt": "2026-12-01",
     "reviewEveryDays": 45,
     "safety": {
       "group": "frontier",
       "audience": "Technical readers",
       "why": "Empirical evaluations help distinguish measured capabilities from claims about what agents can do.",
-      "readFirst": "Read the measurement, alternative explanations and proposed follow-up tests together. Compare the code-prediction result with performance on other tasks.",
-      "limits": "The observed acceleration concerns one internal code dataset. It does not establish a sevenfold increase in general capability or prove recursive self-improvement. METR’s contributors disagree about its implications."
+      "readFirst": "Read the task and experimental setup before the results. Then inspect the appendix on instruction violations: a passing score did not always mean the instructions were followed.",
+      "limits": "This preliminary research note uses one task and fourteen analyzed participants who were not ML experts. The headline differences between models were not statistically significant. Different agent scaffolds and approximate expenditure comparisons limit generalization; this is not a measure of economy-wide productivity."
     },
-    "sourceUrl": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+    "sourceUrl": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
   },
   {
     "id": "apollo",
@@ -663,10 +663,10 @@
     "kind": "Agent guide",
     "level": "Intermediate",
     "description": "Check how workspace controls govern dots, app connections and actions. The admin guide separates access to a dot from access to a member’s local computer.",
-    "checkedAt": "2026-11-20",
+    "checkedAt": "2026-12-01",
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
-    "needs": "OpenAI’s admin guide lists November 18, 2026 as the default-availability transition for eligible Enterprise, Edu and Healthcare workspaces unless an admin opts out. Check effective workspace and role permissions, compatible Agent Security policies and separate cloud capabilities. Local-computer access remains off by default for Enterprise; enabling access does not create dots automatically.",
+    "needs": "Review workspace and role permissions, Agent Security policies, cloud capabilities and app authorizations separately. Local access requires the computer to remain online with ChatGPT open. Pausing a dot does not confirm that separately scheduled or delegated tasks have stopped; review those tasks as well.",
     "reviewEveryDays": 14,
     "sourceUrl": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
   },
@@ -1026,7 +1026,7 @@
     "kind": "Research access program",
     "level": "Researcher",
     "description": "Compare research access programs before applying. The announced academic round offers selected applicants three ChatGPT Plus seats; it does not include API credits.",
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-12-01",
     "reviewEveryDays": 7,
     "cost": "Free for accepted applicants",
     "needs": "OpenAI announced November 23 as the next application date. The application currently requires sign-in; we have not confirmed available places or completed an application. Check eligibility and the current round before applying. The separate API researcher-credit program has different terms.",
@@ -1064,8 +1064,8 @@
     "provider": "OpenAI",
     "kind": "Pages and presentations",
     "level": "All levels",
-    "description": "Create and collaborate on pages and presentations, including updates using connected apps. OpenAI announced the global Plus rollout on November 20 for adults.",
-    "checkedAt": "2026-11-24",
+    "description": "Organize and collaborate on editable pages. Check access inherited from parent pages or workspaces as well as the people listed directly on the page.",
+    "checkedAt": "2026-12-01",
     "reviewEveryDays": 14,
     "cost": "Eligible paid ChatGPT plan",
     "needs": "Check collaborator access and workspace sharing controls. Information copied from Memory or a connected file becomes visible on the shared page; an external file's own permissions remain separate. Each collaborator's training settings govern their own agent interactions, so your opt-out does not control theirs.",
@@ -1093,18 +1093,18 @@
   {
     "id": "chat-model-rollout",
     "section": "learn",
-    "title": "Understand the latest ChatGPT chat update",
+    "title": "Check the latest ChatGPT feature rollouts",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "provider": "OpenAI",
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The November 23 rollout brings a chat-tuned GPT-6.2 Sol to eligible paid plans. This update changes Chat; it does not change the models powering Work or Codex.",
-    "checkedAt": "2026-11-30",
-    "publishedAt": "2026-11-23",
-    "cost": "Free notes · eligible paid plan for the rollout",
-    "needs": "Availability rolls out gradually. Enterprise access depends on administrator settings. Company evaluation results are not guarantees for your own tasks.",
-    "bestFor": "Knowing which part of ChatGPT changed",
+    "description": "The November 30 notes introduce live-event search for concerts, sports, comedy and theater. Results link to ticket providers; seeing an event does not reserve a ticket.",
+    "checkedAt": "2026-12-01",
+    "publishedAt": "2026-11-30",
+    "cost": "Free notes · rollout eligibility varies",
+    "needs": "Live-event search is rolling out in the United States to free and paid users, excluding Teams, Business and Enterprise. Confirm event details and availability with the ticket provider; a purchase must be completed there. Other features in the notes have their own plan and region limits.",
+    "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
   {
@@ -1269,6 +1269,43 @@
       "why": "A concrete test of whether outside scrutiny can reach evidence withheld from public readers.",
       "readFirst": "Read the one-page request, then check the inquiry’s correspondence for a response after the deadline.",
       "limits": "A request for information, not a finding of wrongdoing, a new law or confirmation that evidence has been supplied."
+    }
+  },
+  {
+    "id": "docling-page-conversion",
+    "section": "projects",
+    "title": "Turn a document page into structured data",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "sourceUrl": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+    "provider": "IBM · Hugging Face",
+    "kind": "Document conversion",
+    "description": "Use Granite Docling V2 to convert page images into DocLang, then export Markdown, HTML or JSON. Compare tables, reading order and missing text against the original page before using the output.",
+    "bestFor": "Building a document-import workflow you can inspect",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "reviewEveryDays": 14,
+    "level": "Intermediate",
+    "cost": "Open weights · local compute or hosted service",
+    "needs": "The 500M model card provides a Python, CUDA and Transformers 5.23+ quick start; the release also links Apple-silicon options. Render PDF pages to images first. Use its exact task prompts: this converter is not a general question-answering model. Published speed measurements use an H100 80 GB setup, not a laptop benchmark or minimum-memory requirement. Documentation reviewed; conversion not run here."
+  },
+  {
+    "id": "lattice-assessment",
+    "section": "safety",
+    "title": "Read what the encryption result actually changes",
+    "url": "https://cirg.org/statements/1/",
+    "sourceUrl": "https://github.com/anthropics/formal-math/blob/lattice-papers/lattices/README.md",
+    "provider": "Cryptography Incident Review Group",
+    "kind": "Initial technical assessment",
+    "description": "The group distinguishes a theoretical quantum attack from a practical break of today’s ML-KEM and ML-DSA parameters. Its November 30 assessment recommends continuing the transition to post-quantum cryptography.",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "evidence",
+      "audience": "Readers trying to interpret claims that AI has broken encryption",
+      "why": "A technical assessment can prevent a theoretical result being mistaken for an immediate compromise of deployed systems.",
+      "readFirst": "Read the short assessment, then the research repository’s scope and limitations. Use the NIST migration guide for operational planning.",
+      "limits": "An initial assessment, not a final audit of every proof or an assurance about every cryptographic system. The published attack’s current-parameter cost exceeds existing attacks; it requires large-scale quantum computation."
     }
   }
 ]
