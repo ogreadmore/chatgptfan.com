@@ -276,7 +276,7 @@
     "needs": "Python 3.12 runs the scripted replay without an API key or microphone. Live calls require dependencies, headphones, and API access to the example’s GPT-Live and Terra models. Start with the linked companion’s local test store before adapting the workflow. Source and companion reviewed; example not run.",
     "sourceUrl": "https://github.com/openai/openai-cookbook/blob/b71327cc3713b87229eab2407c07ff8b95c9a00d/examples/audio/sop_voice_workflows/README.md",
     "section": "projects",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-02",
     "reviewEveryDays": 14
   },
   {
@@ -293,7 +293,7 @@
     "needs": "Isaac Sim 6.2, compatible hardware, the linked SimReady assets, and an agent able to use Isaac Sim skills. Check joint motion and contacts before running the full sequence. This scripted setup uses fixed positions and does not establish real-hardware safety or robustness. Source reviewed; simulation not run.",
     "sourceUrl": "https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/quickstart_index.html",
     "section": "projects",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-02",
     "reviewEveryDays": 14
   },
   {
@@ -344,7 +344,7 @@
     "needs": "The companion uses Python 3.12 and pinned NumPy/SciPy for local baseline checks. Its full comparison needs Harbor, an HF token with Jobs access, billing, and Inference Providers. Eight synthetic tasks are a development example, not proof of general reliability. Article and companion reviewed; evaluation not run.",
     "sourceUrl": "https://github.com/burtenshaw/raman-lab-evals",
     "section": "projects",
-    "checkedAt": "2026-11-25",
+    "checkedAt": "2026-12-02",
     "reviewEveryDays": 14
   },
   {
@@ -1099,11 +1099,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The November 30 notes introduce live-event search for concerts, sports, comedy and theater. Results link to ticket providers; seeing an event does not reserve a ticket.",
-    "checkedAt": "2026-12-01",
-    "publishedAt": "2026-11-30",
+    "description": "The December 1 notes introduce nearby movies and showtimes, with ticket purchases on Fandango, and a separate digital gift-card rollout. Finding a showtime does not buy a ticket or reserve a seat.",
+    "checkedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Live-event search is rolling out in the United States to free and paid users, excluding Teams, Business and Enterprise. Confirm event details and availability with the ticket provider; a purchase must be completed there. Other features in the notes have their own plan and region limits.",
+    "needs": "Movie search is rolling out gradually in the United States for Free, Go, Plus and signed-out users. No ticket-provider account is needed to search; purchases happen on Fandango. Gift-card buying is a separate US web/desktop rollout that appears in Settings when available. Check the notes for each feature’s own eligibility.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1307,5 +1307,22 @@
       "readFirst": "Read the short assessment, then the research repository’s scope and limitations. Use the NIST migration guide for operational planning.",
       "limits": "An initial assessment, not a final audit of every proof or an assurance about every cryptographic system. The published attack’s current-parameter cost exceeds existing attacks; it requires large-scale quantum computation."
     }
+  },
+  {
+    "id": "research-search-sandbox",
+    "section": "projects",
+    "title": "Build a local search sandbox for a research agent",
+    "url": "https://github.com/allenai/dr-tulu2",
+    "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "provider": "Ai2 · DR Tulu 2",
+    "kind": "Research tools",
+    "description": "Start a search service over a small bundled document collection, send an astronomy query, and inspect the returned title, URL and passage. The DR Tulu 2 repository separates this tool-service demo from running or training a model.",
+    "bestFor": "Understanding what an agent’s search and page-reading tools return",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
+    "reviewEveryDays": 14,
+    "level": "Developer",
+    "cost": "Local demo · GPU and API costs for full evaluations",
+    "needs": "The quick start uses Docker on Linux and a bundled demo corpus. The Python client uses Python 3.12. Full model evaluations require GPU-hosted vLLM; live-web runs need Serper and Jina credentials, and model-judged benchmarks use a paid OpenAI API. Keep services on loopback and use non-sensitive test data. Release and client guides reviewed; code not run here."
   }
 ]

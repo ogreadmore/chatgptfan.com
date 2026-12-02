@@ -1282,6 +1282,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-02-canada-data-breach.png",
+      "brief": "2026-12-02",
+      "sha256": "43f54a567c66d108547c2d8201568c34837b94287978d79a0a8537fbb9cda9e4",
+      "reviewedAt": "2026-12-02",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal pixels on a separate second pass: one worried clerk leans toward an open, empty filing drawer in a cabinet bearing a red maple leaf. A visibly broken padlock hangs from its front latch. The missing contents, damaged lock and reaction communicate discovering missing Canadian public records; this is a conceptual metaphor, not an image of an actual government office or evidence of physical theft. The revised lock has one intact shackle leg connected to its body and one broken leg; the first candidate had a floating body and was rejected. Drawer sides, base, rear panel and slide rails form a coherent open space. Zero visible hands, wrists, forearms or legs. The near upper arm connects to the shoulder and leaves the bottom edge; the far arm is obscured by the torso/cabinet angle, without unexplained attachments. Neck, face, eyes and worried expression are coherent. The full head has a narrow but intact top margin. Viewed the final 1672x941 PNG, desktop homepage/article, 390px homepage/article and actual 1200x630 split sharing card, then separately revisited the final PNG after those contexts. Empty drawer, maple leaf, lock and expression remain legible, with no headline overlap or loss of the essential action. One candidate plus one focused revision. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

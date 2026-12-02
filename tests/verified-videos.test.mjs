@@ -1,0 +1,21 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {mergeVerifiedVideos,videoId} from '../scripts/verified-videos.mjs';
+const now=Date.parse('2026-12-02T06:20:00Z'),id='LmvFi7__9fc',channel='UCXZCJLdBC09xxGZ6gcdrc6A';
+const feeds=[{id:'video',name:'Example',url:`https://www.youtube.com/feeds/videos.xml?channel_id=${channel}`,category:'Videos',topic:'Videos',type:'Company videos',maxItems:1,include:'AI'}];
+const snapshot={updatedAt:'old',sources:[{id:'video',status:'unavailable',lastSuccessAt:'2026-11-30',error:'HTTP 403'}],items:[]};
+const good=()=>({sourceId:'video',url:`https://youtu.be/${id}?si=tracking`,checkedAt:'2026-12-02T06:00:00Z',editorialReviewed:true,thumbnailInspected:true,rationale:'A useful demonstration with a distinct practical topic.',watch:{status:200,available:true,videoId:id,channelId:channel,title:'AI demo',author:'Example',publishedAt:'2026-12-01T13:29:07-08:00'},oembed:{status:200,title:'AI demo',author_name:'Example'},thumbnail:{status:200,decoded:true,contentType:'image/jpeg',width:1280,height:720,url:`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`}});
+test('retention preserves failed native-feed health and normalizes identity/timezone without mutating input',()=>{const copy=structuredClone(snapshot);const result=mergeVerifiedVideos(snapshot,feeds,[good()],now);assert.deepEqual(snapshot,copy);assert.deepEqual(result.sources,snapshot.sources);assert.equal(result.updatedAt,'old');assert.equal(result.items[0].url,`https://www.youtube.com/watch?v=${id}`);assert.equal(result.items[0].publishedAt,'2026-12-01T21:29:07.000Z');});
+for(const [name,change]of Object.entries({wrongChannel:r=>r.watch.channelId='UCaaaaaaaaaaaaaaaaaaaaaa',wrongId:r=>r.watch.videoId='bbbbbbbbbbb',future:r=>r.watch.publishedAt='2026-12-03T00:00:00Z',expired:r=>r.checkedAt='2026-12-01T06:00:00Z',old:r=>r.watch.publishedAt='2026-10-01T00:00:00Z',deleted:r=>r.watch.available=false,noOembed:r=>r.oembed.status=401,authorMismatch:r=>r.oembed.author_name='Other',titleMismatch:r=>r.oembed.title='Other',htmlThumbnail:r=>r.thumbnail.contentType='text/html',tinyThumbnail:r=>r.thumbnail.width=120,wrongThumbnail:r=>r.thumbnail.url='https://i.ytimg.com/vi/aaaaaaaaaaa/maxresdefault.jpg',noVisualReview:r=>r.thumbnailInspected=false,offTopic:r=>{r.watch.title='Unrelated';r.oembed.title='Unrelated';},sponsored:r=>{r.watch.title='AI demo #ad';r.oembed.title=r.watch.title;}}))test(`retention rejects ${name}`,()=>{const r=good();change(r);assert.throws(()=>mergeVerifiedVideos(snapshot,feeds,[r],now));});
+test('retention rejects canonical duplicate identities and source-cap overflow',()=>{const a=good(),b=good();b.url=`https://www.youtube.com/shorts/${id}`;assert.throws(()=>mergeVerifiedVideos(snapshot,feeds,[a,b],now),/Duplicate/);b.url='https://youtu.be/aaaaaaaaaaa';b.watch.videoId='aaaaaaaaaaa';b.thumbnail.url='https://i.ytimg.com/vi/aaaaaaaaaaa/maxresdefault.jpg';assert.throws(()=>mergeVerifiedVideos(snapshot,feeds,[a,b],now),/cap/);});
+test('URL validation rejects deceptive hosts and non-video paths',()=>{for(const url of ['https://youtube.com.evil.test/watch?v='+id,'http://youtube.com/watch?v='+id,'https://youtube.com/playlist?list='+id,'https://youtu.be/short'])assert.throws(()=>videoId(url));});
+
+test('retained Shorts preserve the configured homepage link and retain other native uploads up to the cap',()=>{
+ const r=good();r.url=`https://www.youtube.com/shorts/${id}`;
+ const other={title:'Another AI demonstration',sourceId:'video',url:'https://www.youtube.com/watch?v=aaaaaaaaaaa',publishedAt:'2026-11-30T12:00:00Z'};
+ const result=mergeVerifiedVideos({...snapshot,items:[other]},[{...feeds[0],maxItems:2}],[r],now);
+ assert.equal(result.items.find(x=>videoId(x.url)===id).url,r.url);assert.equal(result.items.length,2);assert.ok(result.items.includes(other));
+});
+test('a watch-page check preserves a native Shorts link without introducing a duplicate',()=>{
+ const r=good(),native={sourceId:'video',url:`https://www.youtube.com/shorts/${id}`,publishedAt:'2026-12-01T21:29:07Z'};
+ const result=mergeVerifiedVideos({...snapshot,items:[native]},feeds,[r],now);
+ assert.equal(result.items.length,1);assert.equal(result.items[0].url,native.url);
+});
