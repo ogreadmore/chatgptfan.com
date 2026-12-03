@@ -611,7 +611,7 @@
     "provider": "Electronic Frontier Foundation",
     "kind": "Practical guidance",
     "description": "A readable guide to what happens to your data in AI apps, integrations, and local or cloud tools. Covers privacy settings, retention, and the limits of “private” modes.",
-    "checkedAt": "2026-11-15",
+    "checkedAt": "2026-12-03",
     "reviewEveryDays": 30,
     "safety": {
       "group": "everyday",
@@ -662,11 +662,11 @@
     "provider": "OpenAI",
     "kind": "Agent guide",
     "level": "Intermediate",
-    "description": "Check how workspace controls govern dots, app connections and actions. The admin guide separates access to a dot from access to a member’s local computer.",
-    "checkedAt": "2026-12-01",
+    "description": "A workspace admin guide to dots, app connections and delegated work. Review effective role permissions and each app’s allowed actions; enabling dots does not grant every connection.",
+    "checkedAt": "2026-12-03",
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
-    "needs": "Review workspace and role permissions, Agent Security policies, cloud capabilities and app authorizations separately. Local access requires the computer to remain online with ChatGPT open. Pausing a dot does not confirm that separately scheduled or delegated tasks have stopped; review those tasks as well.",
+    "needs": "Check workspace roles, Agent Security policies, cloud capabilities and app authorizations separately. Local access requires the computer online with ChatGPT open. Cloud tasks do not inherit a local VPN or browser sign-in. Pausing a dot may leave separate scheduled or delegated work running; review it separately.",
     "reviewEveryDays": 14,
     "sourceUrl": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
   },
@@ -696,10 +696,10 @@
     "kind": "Cost control",
     "level": "Developer",
     "description": "A guide to setting a monthly project spending ceiling that pauses resources when reached. Useful for experiments that create cloud infrastructure; compare a real stop with a notification-only budget alert.",
-    "checkedAt": "2026-11-26",
+    "checkedAt": "2026-12-03",
     "cost": "Free guide · paid AWS usage",
     "bestFor": "Containing cloud costs during agent experiments",
-    "needs": "A supported AWS project on a Paid Plan, managed by its owner. The minimum is US$20 or a higher estimate based on usage. Limits apply to pre-tax charges and pause resources, which can interrupt a live service. Optional early controls can stop new launches or pause resources sooner. AWS says project data is deleted after 90 days without action following a pause; plan recovery and backups.",
+    "needs": "A supported AWS project on a Paid Plan, managed by its owner. The minimum is US$20 or a higher usage estimate; credits are excluded from the pre-tax limit. Reaching it pauses resources and can interrupt a live service. Optional early controls act sooner. US-number SMS alerts can be enabled per project at 90%, but do not replace email. After 90 days without action following a pause, AWS deletes project data; plan recovery and backups.",
     "reviewEveryDays": 14
   },
   {
@@ -795,11 +795,11 @@
     "provider": "OpenAI",
     "kind": "Cost planning",
     "description": "Eligible Pro and Business subscriptions can claim API credits for a linked API organization. Read the activation and expiry rules before budgeting an experiment; these credits do not raise ChatGPT or signed-in Codex usage limits.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-03",
     "level": "Developer",
     "cost": "Paid eligible subscription · included API credit benefit",
     "bestFor": "Using an existing subscription benefit for API experiments",
-    "needs": "An eligible paid subscription must be active for seven days; account email, API organization ownership and billing access matter. Business credits are pooled: up to $500 per monthly cycle or $6,000 per prepaid year. First grants are prorated; unused credits expire. A workspace seat alone gives no API project access. Paid credits or Auto Recharge can cover later usage. The benefit excludes Codex usage through API keys.",
+    "needs": "Eligible paid Pro or Business subscriptions must be active for seven days; Plus is excluded. Account email, API organization ownership and billing access matter. Business credits are pooled: up to $500 per monthly cycle or $6,000 per prepaid year. First grants are prorated and unused credits expire. A ChatGPT seat alone gives no API project access; paid credits or Auto Recharge can cover later usage. Codex API-key usage is excluded.",
     "reviewEveryDays": 14
   },
   {
@@ -991,14 +991,14 @@
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
     "description": "Check eligibility, the purchase request and the merchant confirmation, then find the right route for an order problem or card dispute.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-03",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Adults considering purchases through a dot",
       "why": "Explains where user approval, merchant acceptance and payment protections each enter the process.",
       "readFirst": "Check the seller, total and recurring-payment terms before approval. If checkout stalls or a charge is pending, confirm the order with the merchant before retrying; ask your card issuer about the hold.",
-      "limits": "Company documentation. Gradual rollout to eligible US adults on Pro; supported cards and biometric approval are required. Approval is not merchant confirmation, and removing a card does not cancel recurring charges. Purchase and approval records are collected under the separate Wallet privacy notice."
+      "limits": "Company documentation. Gradual rollout to eligible US adults on Plus or Pro; supported cards and biometric approval are required. Approval is not merchant confirmation, and removing a card does not cancel recurring charges. Purchase and approval records are collected under the separate Wallet privacy notice."
     }
   },
   {
@@ -1043,7 +1043,7 @@
     "description": "A November 2026 roadmap for independent audits, incident reporting and emergency intervention. Read pages 6–10 for the recommendations and limits.",
     "level": "All levels",
     "cost": "Free report",
-    "checkedAt": "2026-11-26",
+    "checkedAt": "2026-12-03",
     "bestFor": "Separating proposed public powers from company safety promises",
     "needs": "Recommendations for legislation, not newly enacted requirements. Reviewed the introduction and recommendation summary, not all 85 pages.",
     "safety": {
@@ -1099,11 +1099,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 1 notes introduce nearby movies and showtimes, with ticket purchases on Fandango, and a separate digital gift-card rollout. Finding a showtime does not buy a ticket or reserve a seat.",
-    "checkedAt": "2026-12-02",
-    "publishedAt": "2026-12-01",
+    "description": "The December 2 notes expand dots to eligible Plus users and Pro users in the EEA, UK and Switzerland. Activity tracking, website sign-in and a mobile redesign are also rolling out.",
+    "checkedAt": "2026-12-03",
+    "publishedAt": "2026-12-02",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Movie search is rolling out gradually in the United States for Free, Go, Plus and signed-out users. No ticket-provider account is needed to search; purchases happen on Fandango. Gift-card buying is a separate US web/desktop rollout that appears in Settings when available. Check the notes for each feature’s own eligibility.",
+    "needs": "Dots requires age 18 or older and a supported region. Check the personal workspace and current rollout notes; every announced feature has its own eligibility. Wallet is limited to eligible Plus and Pro users in the US. A dot’s own email address is still forthcoming.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1136,11 +1136,11 @@
     "kind": "Small-business support",
     "level": "All levels",
     "description": "A U.S. pilot pairs eligible independent small businesses with local AI practitioners. OpenAI says participation is free and includes three months of ChatGPT Business.",
-    "checkedAt": "2026-11-26",
+    "checkedAt": "2026-12-03",
     "publishedAt": "2026-11-23",
     "reviewEveryDays": 7,
     "cost": "Free business participation · selective partner program",
-    "needs": "Software/SaaS, venture-backed and private-equity-owned businesses are excluded. Partner applicants should expect at least four full days a month plus a workshop; the advertised monthly stipend is up to US$8,000. Amount, duration, acceptance and local availability are not guaranteed.",
+    "needs": "Independent US small businesses are eligible; nonprofits and faith-based organizations may apply. Software/SaaS, venture-backed and private-equity-owned businesses are excluded. Partners commit at least four full days monthly plus a workshop; the advertised monthly stipend is up to US$8,000. The exact award, duration, acceptance and local availability are not guaranteed. The help guide advises against submitting a duplicate application to change an answer.",
     "bestFor": "Finding hands-on local support or assessing a partner application"
   },
   {
@@ -1221,17 +1221,17 @@
     "section": "safety",
     "title": "Plan for changing cryptographic risks",
     "url": "https://csrc.nist.gov/Projects/crypto-agility",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
-    "provider": "NIST",
+    "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "provider": "NIST · NSA",
     "kind": "Technical guidance",
-    "description": "Understand crypto agility and the transition to quantum-resistant standards. A useful starting point for teams asking how their systems and suppliers could respond to changing cryptographic threats.",
-    "checkedAt": "2026-11-29",
+    "description": "Start with a cryptographic inventory and an upgrade plan. The NSA’s December 2 advisory urges national-security system operators to accelerate migration, including hard-to-update firmware signatures.",
+    "checkedAt": "2026-12-03",
     "reviewEveryDays": 30,
     "safety": {
       "group": "everyday",
       "audience": "System owners · security teams",
       "why": "Turns concern about AI and cryptography into a concrete question about dependencies and upgrade responsibility.",
-      "readFirst": "Read the overview, then NIST’s October transition explainer. Identify who owns the migration plan for your important services.",
+      "readFirst": "Start with NIST’s crypto-agility overview, then read the NSA’s December 2 advisory for national-security systems. Inventory dependencies and identify who owns each upgrade.",
       "limits": "Quantum-resistant standards address a specific threat, not every possible AI-assisted attack. These overview pages are not a complete implementation plan or a security certification."
     }
   },
@@ -1324,5 +1324,26 @@
     "level": "Developer",
     "cost": "Local demo · GPU and API costs for full evaluations",
     "needs": "The quick start uses Docker on Linux and a bundled demo corpus. The Python client uses Python 3.12. Full model evaluations require GPU-hosted vLLM; live-web runs need Serper and Jina credentials, and model-judged benchmarks use a paid OpenAI API. Keep services on loopback and use non-sensitive test data. Release and client guides reviewed; code not run here."
+  },
+  {
+    "id": "dots-consumer-evaluation",
+    "section": "safety",
+    "title": "Read the Dots consumer safety evaluation",
+    "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+    "provider": "OpenAI",
+    "kind": "Company evaluation",
+    "description": "The December 2 system card tests unauthorized or harmful actions in consumer and workplace tasks. Read the test conditions before interpreting a low failure rate.",
+    "publishedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
+    "reviewEveryDays": 14,
+    "level": "Intermediate",
+    "cost": "Free report",
+    "safety": {
+      "group": "evidence",
+      "audience": "People considering delegated AI tasks",
+      "why": "Makes the difference between successful completion and authorized behavior concrete.",
+      "readFirst": "Start with the consumer-task scope, then compare the adversarial workplace evaluation.",
+      "limits": "Developer-run tests, not an independent audit. The reported workplace rate comes from deliberately adversarial test runs and is not a measured real-world failure probability."
+    }
   }
 ]

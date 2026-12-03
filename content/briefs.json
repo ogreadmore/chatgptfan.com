@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-03",
+    "slug": "2026-12-03",
+    "title": "Dots reaches ChatGPT Plus. Keep control of the task.",
+    "excerpt": "OpenAI expands its proactive assistant. Check access, usage and approvals before handing it an ongoing job.",
+    "file": "2026-12-03.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Bringing dots to more people in ChatGPT",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "kind": "Company announcement",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "publisher": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "kind": "Independent reporting",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "Getting started with your dot",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "kind": "Product documentation; checked December 3"
+      },
+      {
+        "title": "Dots Privacy Center",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/security-and-privacy/dots-privacy/",
+        "kind": "Company privacy and control guidance; checked December 3"
+      },
+      {
+        "title": "Expanding Dots to ChatGPT Plus System Card",
+        "publisher": "OpenAI",
+        "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+        "kind": "Company safety evaluation",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "Making purchases with ChatGPT Wallet",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "kind": "Product documentation; checked December 3"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-03-dots-approval.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a woman considering an autonomous shopping cart stopped behind a lowered approval barrier.",
+      "credit": "AI-generated conceptual cartoon · A purchase waits for approval",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-02",
     "slug": "2026-12-02",
     "title": "Canada’s cyberattack is now a confirmed data breach",

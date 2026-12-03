@@ -1305,6 +1305,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-03-dots-approval.png",
+      "brief": "2026-12-03",
+      "sha256": "07dde89fb1dfe3b879eee2d1d643d3f5e5d66f5b689ff0358fa75f95088f86aa",
+      "reviewedAt": "2026-12-03",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal second-pass observation after the page and sharing-card checks: one thoughtful woman is looking toward a miniature autonomous shopping basket. The basket contains a taped parcel and a bagged loaf, sits on a wheeled chassis and waits behind a lowered striped barrier attached to a solid red-signal pedestal. The barrier visibly occupies the space in front of the cart rather than intersecting it. The camera/sensor on the basket, visible groceries and stop signal communicate a delegated purchase waiting at an approval checkpoint. This connects specifically to the brief’s Dots shopping/authorization discussion; it is a conceptual metaphor, not product UI or an assertion that every task is guaranteed to stop. Three wheels are fully visible and a fourth is partly hidden under the chassis; basket contents and handle remain coherent. One complete head with an intact top margin, coherent eyes/ears/neck and two natural shoulders. Both upper arms continue below the counter/frame; no visible forearms, hands, fingers or legs, and no unexplained attachments. Expected and observed hands: zero. Inspected the final 1672x941 PNG separately, desktop homepage and article, 390px homepage and article, and the actual 1200x630 split sharing PNG. Essential cart, gate, signal and expression remain legible without headline overlap. One candidate, no revision. Agent inspection, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

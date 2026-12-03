@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-02",
+  "reviewedAt": "2026-12-03",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -27,7 +27,7 @@
   "safetyFeature": "safety-report",
   "safety": [
     "eff-ai-privacy",
-    "incidents",
+    "dots-consumer-evaluation",
     "ai-now"
   ],
   "social": [
@@ -587,11 +587,12 @@
     "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2M5X0NjUnoyS1JtZTNJQUU5MVZTMVhyRUZFMXhoZU1FbDdaOUp3RmtrSVVwOGViaWZ6ZExOQ2NUeFJ2anAwbno3ZnJvcHBIdzF6d0g2SHVJd1VEZllZS01YSzRid1lIQ1Mta19TaXp5ZVJJU2NLTGFlSHRobnktT05LRmpCMUg2WjVfSnp2d0pRQUNXYWxqSkk0VENBanlaTmlxdk8yRTE1S1pI?oc=5",
-    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
     "https://www.youtube.com/watch?v=LmvFi7__9fc",
-    "https://www.youtube.com/watch?v=1u0hTd86_HU",
     "https://www.youtube.com/watch?v=p8lvQQebvpg",
     "https://www.youtube.com/shorts/w-ltt0Np2cY",
     "https://www.youtube.com/shorts/ZBXI-oytXv0",
