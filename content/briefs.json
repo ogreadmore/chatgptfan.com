@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-04",
+    "slug": "2026-12-04",
+    "title": "The AI buildout needs an honest energy account",
+    "excerpt": "A new European investigation estimates the cost of data-centre expansion. Read its assumptions before treating the scenario as a forecast.",
+    "file": "2026-12-04.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Europe’s data centre plans and their environmental footprint",
+        "publisher": "Investigate Europe and partners",
+        "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+        "kind": "Original investigation and modelled estimates",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "title": "How we investigated Europe’s data centre boom",
+        "publisher": "The Journal Investigates",
+        "url": "https://www.thejournal.ie/data-centre-investigation-methodology-7245767-Dec2026/",
+        "kind": "Investigation methodology; database dated December 3",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "Congressional Bill H.R. 2347 Signed into Law",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+        "kind": "Official signing notice",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "title": "Trump signs landmark energy permitting bill into law",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/03/trump-signs-energy-bill-fossil-fuels-renewables-climate",
+        "kind": "Independent reporting",
+        "publishedAt": "2026-12-03"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-04-data-centre-meter.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a server rack connected to a large electricity meter with its needle near the high end.",
+      "credit": "AI-generated conceptual cartoon · Measuring the server load",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-03",
     "slug": "2026-12-03",
     "title": "Dots reaches ChatGPT Plus. Keep control of the task.",

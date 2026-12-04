@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2128235894683648028",
+      "title": "Salesforce workflows reach ChatGPT in beta",
+      "summary": "OpenAI announces expanded sales, marketing and revenue workflows through its Salesforce plugin. Access depends on the workspace; the company says existing permissions and required approvals still apply. A company announcement, not an independently tested deployment.",
+      "publishedAt": "2026-12-02",
+      "coveredAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-03",
+      "sourceName": "Public post archive · checked against OpenAI’s partnership announcement"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2127474840118702200",
@@ -113,16 +124,6 @@
       "checkedAt": "2026-11-22",
       "sourceUrl": "https://x.com/OpenAIDevs/status/2122824859491205152",
       "sourceName": "OpenAI Developers · original announcement"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2122359930628063248",
-      "title": "Outside assessors get deeper access",
-      "summary": "OpenAI announces assessments with Apollo Research, METR, Transluce and Goodfire. Its protocols allow publication with confidentiality redactions and possible disclosure delays; these are planned assessments, not completed safety findings.",
-      "coveredAt": "2026-11-16",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
-      "sourceName": "OpenAI · assessment announcement"
     }
   ]
 }

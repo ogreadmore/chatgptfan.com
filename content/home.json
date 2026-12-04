@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-03",
+  "reviewedAt": "2026-12-04",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -12,10 +12,10 @@
     "hf-agents"
   ],
   "projects": [
-    "data-analyst",
-    "sop-voice",
+    "pillowfort-game-remix",
     "research-search-sandbox",
     "docling-page-conversion",
+    "sop-voice",
     "rumble-transcription",
     "agent-eval"
   ],
@@ -31,11 +31,11 @@
     "ai-now"
   ],
   "social": [
+    "https://x.com/OpenAI/status/2128235894683648028",
     "https://x.com/sama/status/2125638790593274259",
     "https://x.com/OpenAIDevs/status/2126372238853112227",
     "https://x.com/OpenAI/status/2127474840118702200",
     "https://x.com/OpenAI/status/2124922133545714160",
-    "https://x.com/gdb/status/2123225465762542044",
     "https://x.com/OpenAI/status/2125305606685053416"
   ],
   "excludeNewsUrls": [
@@ -588,14 +588,25 @@
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2M5X0NjUnoyS1JtZTNJQUU5MVZTMVhyRUZFMXhoZU1FbDdaOUp3RmtrSVVwOGViaWZ6ZExOQ2NUeFJ2anAwbno3ZnJvcHBIdzF6d0g2SHVJd1VEZllZS01YSzRid1lIQ1Mta19TaXp5ZVJJU2NLTGFlSHRobnktT05LRmpCMUg2WjVfSnp2d0pRQUNXYWxqSkk0VENBanlaTmlxdk8yRTE1S1pI?oc=5",
     "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+    "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+    "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
+    "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
+    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+    "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=XpP1A9elAGU",
     "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-    "https://www.youtube.com/watch?v=LmvFi7__9fc",
+    "https://www.youtube.com/watch?v=hAIsY_z8Z28",
     "https://www.youtube.com/watch?v=p8lvQQebvpg",
-    "https://www.youtube.com/shorts/w-ltt0Np2cY",
-    "https://www.youtube.com/shorts/ZBXI-oytXv0",
+    "https://www.youtube.com/watch?v=gXM2AlRmBH4",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]
 }

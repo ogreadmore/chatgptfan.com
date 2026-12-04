@@ -1328,6 +1328,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-04-data-centre-meter.png",
+      "brief": "2026-12-04",
+      "sha256": "c6c0267a50d89b0981270c7e60bd6f429b0b54686d66229ce8074052dc833c6e",
+      "reviewedAt": "2026-12-04",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal second-pass observation of the final 1672x941 PNG: a large analog meter stands at left and a six-unit server rack stands at right. One orange cable can be followed continuously from the socket on the meter to the socket on the rack. Both objects stand on grounded bases. The meter has a single central pivot and a single needle pointing into its orange high-load segment. This clearly communicates measuring the electricity demanded by servers, the subject of the article. It is a conceptual cartoon, not a technical circuit diagram, actual meter reading or measured forecast. There are no people, faces, arms, hands, fingers or legs; expected and observed hands are zero, with no unexplained bodily attachments. All essential objects and the cable fit in the frame. Approved purple reference inspected before generation; one candidate, no revision. Final pixels inspected separately twice, plus desktop and 390px homepage/article and the actual 1200x630 split sharing PNG. Meter needle, server rack and connecting cable remain readable; headline and artwork do not overlap. Agent inspection, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
