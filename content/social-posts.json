@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2128227206942146744",
+      "title": "Brockman points to on-premises deployments with AWS",
+      "summary": "Greg Brockman highlights OpenAI’s announced support for on-premises deployments through its AWS partnership. This is an executive’s announcement, not an independent assessment of availability or security.",
+      "publishedAt": "2026-12-02",
+      "coveredAt": "2026-12-05",
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-04",
+      "sourceName": "Public post archive · executive announcement"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2128235894683648028",

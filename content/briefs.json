@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-05",
+    "slug": "2026-12-05",
+    "title": "Anthropic withholds the report. Parliament asks again.",
+    "excerpt": "MPs now want the unredacted AI research assessment confidentially. The exchange tests whether protecting sensitive information can coexist with meaningful oversight.",
+    "file": "2026-12-05.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Anthropic’s response on the METR assessment",
+        "publisher": "Anthropic · published by the House of Commons",
+        "url": "https://committees.parliament.uk/publications/56190/standard/pdf/",
+        "publishedAt": "2026-12-04",
+        "kind": "Company response to the committee"
+      },
+      {
+        "title": "Request for confidential disclosure of the unredacted report",
+        "publisher": "House of Commons · Business, Innovation, Science and Trade Committee",
+        "url": "https://committees.parliament.uk/publications/56191/standard/pdf/",
+        "publishedAt": "2026-12-04",
+        "kind": "Committee chair’s follow-up letter"
+      },
+      {
+        "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+        "publisher": "METR",
+        "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+        "publishedAt": "2026-11-05",
+        "kind": "Original assessment with disclosed redactions"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-05-confidential-evidence.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a concerned reader examining a report with four broad black redaction bars.",
+      "credit": "AI-generated conceptual cartoon · Reading around the redactions",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-04",
     "slug": "2026-12-04",
     "title": "The AI buildout needs an honest energy account",

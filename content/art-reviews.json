@@ -1351,6 +1351,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-05-confidential-evidence.png",
+      "brief": "2026-12-05",
+      "sha256": "2e51b12edde997c09a943a2d6d09f4e1cc0809a408a76a64dc86ac1f12f25fc4",
+      "reviewedAt": "2026-12-05",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Second-pass literal inspection of the final 1672x941 PNG: a short-haired woman at right leans toward a page on a separate desk stand at left. Her pupils point toward the page; furrowed eyebrows and a frown convey difficulty. Four broad black redaction bars interrupt thin gray printed lines, so she is examining obscured information rather than a blank sheet. The stand base rests on the desk and its ledge supports the page. This concrete obstruction connects to the refusal to disclose the full assessment; it is conceptual, not an actual MP or document. One head and two shoulders; each visible upper-arm contour joins its own shoulder and disappears behind the desk. Zero hands, forearms, legs or extra body attachments are visible. Face, ears, gaze, page edges and prop contact are coherent. Complete head and report within margins. Final pixels inspected twice, separately, and the desktop homepage, 390px homepage, 390px article and actual 1200x630 sharing card inspected. All four redaction bars and the reader’s expression survive the delivered sizes; the split share headline is legible and does not overlap art. One candidate. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

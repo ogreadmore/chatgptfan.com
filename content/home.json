@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-04",
+  "reviewedAt": "2026-12-05",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -15,14 +15,14 @@
     "pillowfort-game-remix",
     "research-search-sandbox",
     "docling-page-conversion",
-    "sop-voice",
+    "qwen-local-sandbox",
     "rumble-transcription",
     "agent-eval"
   ],
   "money": [
     "openworks-pilot",
     "ai-business-value",
-    "aws-project-spend-limit"
+    "stripe-pricing"
   ],
   "safetyFeature": "safety-report",
   "safety": [
@@ -35,7 +35,7 @@
     "https://x.com/sama/status/2125638790593274259",
     "https://x.com/OpenAIDevs/status/2126372238853112227",
     "https://x.com/OpenAI/status/2127474840118702200",
-    "https://x.com/OpenAI/status/2124922133545714160",
+    "https://x.com/gdb/status/2128227206942146744",
     "https://x.com/OpenAI/status/2125305606685053416"
   ],
   "excludeNewsUrls": [
@@ -599,12 +599,14 @@
     "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
     "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
     "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
-    "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast"
+    "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+    "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=XpP1A9elAGU",
+    "https://www.youtube.com/watch?v=la8wDFOcAbM",
     "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-    "https://www.youtube.com/watch?v=hAIsY_z8Z28",
+    "https://www.youtube.com/watch?v=HyOg_PdrvGg",
     "https://www.youtube.com/watch?v=p8lvQQebvpg",
     "https://www.youtube.com/watch?v=gXM2AlRmBH4",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
