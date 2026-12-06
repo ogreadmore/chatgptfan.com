@@ -1374,6 +1374,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-06-encryption-weakness.png",
+      "brief": "2026-12-06",
+      "sha256": "c5e4b41cdf16d0054683fbe02669b828311e27261d0cda3c85d22cf39cafe8eb",
+      "reviewedAt": "2026-12-06",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Second-pass literal inspection of the final 1672x941 PNG: one concerned short-haired woman at left leans and looks toward a closed padlock at right. A branching crack crosses the lock body near the shackle, while the keyhole is separate and the U-shaped shackle remains closed. The lock rests on the desk with a grounded shadow. The visible action is examining a weakness before a lock opens, a conceptual illustration rather than a claim that all encryption has failed. One head and torso, two correctly attached shoulders and upper arms. Zero visible hands or forearms; arms disappear naturally behind the desk, with no extra limbs or detached attachments. Eyes, gaze and expression are coherent. Hair remains inside the image; no essential prop is clipped. Final pixels inspected twice separately, desktop homepage and article, 390px homepage and article, and actual 1200x630 split sharing card inspected. The crack and concerned expression remain clear at mobile size, and share text does not overlap the art. One generated candidate. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

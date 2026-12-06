@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-06",
+    "slug": "2026-12-06",
+    "title": "AI’s encryption warning needs a practical response",
+    "excerpt": "The labs say newly found weaknesses pose no immediate public threat. Their disclosure adds urgency to a migration whose dependencies and deadlines need close scrutiny.",
+    "file": "2026-12-06.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Joint statement on recent advances in cryptography",
+        "publisher": "OpenAI and Anthropic",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "publishedAt": "2026-12-05",
+        "kind": "Company disclosure"
+      },
+      {
+        "title": "Joint statement on cryptographic and cybersecurity capabilities",
+        "publisher": "ONCD · NSA · CISA",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "publishedAt": "2026-12-02",
+        "kind": "Government assessment"
+      },
+      {
+        "title": "Implications of recent research on cryptographic security",
+        "publisher": "NIST",
+        "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+        "publishedAt": "2026-12-03",
+        "kind": "Standards agency guidance"
+      },
+      {
+        "title": "Immediate transition advice for national-security systems",
+        "publisher": "NSA",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "publishedAt": "2026-12-02",
+        "kind": "Guidance for a specified audience"
+      },
+      {
+        "title": "AI labs confirm encryption flaws and coordinate with government",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+        "publishedAt": "2026-12-05",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-06-encryption-weakness.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a concerned engineer examining a closed padlock with a visible crack in its body.",
+      "credit": "AI-generated conceptual cartoon · Finding a weakness before the lock fails",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-05",
     "slug": "2026-12-05",
     "title": "Anthropic withholds the report. Parliament asks again.",

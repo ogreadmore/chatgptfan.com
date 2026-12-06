@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-05",
+  "reviewedAt": "2026-12-06",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -17,7 +17,7 @@
     "docling-page-conversion",
     "qwen-local-sandbox",
     "rumble-transcription",
-    "agent-eval"
+    "datasette-analysis"
   ],
   "money": [
     "openworks-pilot",
@@ -601,7 +601,14 @@
     "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
     "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
     "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
   "videos": [
     "https://www.youtube.com/watch?v=la8wDFOcAbM",
