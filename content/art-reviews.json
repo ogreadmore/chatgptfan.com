@@ -1397,6 +1397,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-07-app-builder-move.png",
+      "brief": "2026-12-07",
+      "sha256": "f1fca1b7db25db234984f453faf8808299180803285668df2a7bea9d3ce1d737",
+      "reviewedAt": "2026-12-07",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 2,
+      "observedVisibleHands": 2,
+      "notes": "Second-pass literal inspection of final 1672x941 PNG: one concerned woman carries an open cardboard moving box holding a closed laptop and binder beside a closed rolling shutter. The box is supported at its lower corners by two hands. Her viewer-right shoulder, upper arm, elbow, forearm and wrist connect naturally; the opposite arm is occluded by the box, with its sleeve and wrist joining the visible hand at the left corner. Visible fingers curl around the box; occluded digits are not invented or counted as extra limbs. One head, torso and pair of shoulders; no extra or detached hands or limbs. Torso and trousers continue naturally to the bottom edge. Gaze and concerned expression fit a closure; this is a conceptual move from a closed workspace, not a depiction of an identified employee or a claim that one host destroyed all work. Head, hands, box and contents are inside the frame. Final pixels inspected in separate passes, plus desktop and 390px homepage and article, and the actual 1200x630 split sharing card. The box, closed shutter and expression remain clear on mobile; share text does not overlap art. Candidate 1 rejected for cropped fingers; candidate 2 rejected for a floating torso/window-like composition; candidate 3 corrects both. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

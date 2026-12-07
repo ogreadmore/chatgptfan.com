@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-06",
+  "reviewedAt": "2026-12-07",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -12,11 +12,11 @@
     "hf-agents"
   ],
   "projects": [
+    "app-migration-rehearsal",
     "pillowfort-game-remix",
     "research-search-sandbox",
     "docling-page-conversion",
     "qwen-local-sandbox",
-    "rumble-transcription",
     "datasette-analysis"
   ],
   "money": [
@@ -608,7 +608,9 @@
     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5",
+    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing"
   ],
   "videos": [
     "https://www.youtube.com/watch?v=la8wDFOcAbM",

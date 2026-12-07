@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-07",
+    "slug": "2026-12-07",
+    "title": "Can your AI-built app survive its builder?",
+    "excerpt": "Anything is winding down its app builder. Separate editing, hosting and export deadlines make portability a practical task for people who rely on it.",
+    "file": "2026-12-07.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Anything is closing",
+        "publisher": "Anything",
+        "url": "https://www.anything.com/docs/closure",
+        "kind": "Company closure and migration notice"
+      },
+      {
+        "title": "A change in direction for Skydive",
+        "publisher": "Skydive",
+        "url": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
+        "publishedAt": "2026-12-04",
+        "kind": "Company wind-down notice"
+      },
+      {
+        "title": "Anything shuts down its AI app builder",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "publishedAt": "2026-12-06",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-07-app-builder-move.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a concerned business owner carrying a box with her laptop and binder beside a closed rolling shutter.",
+      "credit": "AI-generated conceptual cartoon · Moving your work when the builder closes",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-06",
     "slug": "2026-12-06",
     "title": "AI’s encryption warning needs a practical response",
