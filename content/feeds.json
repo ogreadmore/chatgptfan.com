@@ -103,6 +103,20 @@
     ]
   },
   {
+    "id": "simon-youtube",
+    "name": "Simon Willison on YouTube",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPzGwk1N5ea7sV3S2c2x1kg",
+    "site": "https://www.youtube.com/channel/UCPzGwk1N5ea7sV3S2c2x1kg",
+    "type": "Independent developer demonstrations · YouTube",
+    "topic": "Videos",
+    "category": "Videos",
+    "description": "Source-linked demonstrations of local AI, transcription and inspectable data-analysis tools.",
+    "notes": "Practitioner demonstrations, not independent benchmarks or security certification. Compare the linked source and prerequisites; selected AI-related uploads only.",
+    "maxItems": 6,
+    "reviewedAt": "2026-12-08",
+    "include": "\\b(AI|LLM|agents?|Cohere|transcrib|Datasette)"
+  },
+  {
     "id": "404",
     "name": "404 Media",
     "url": "https://www.404media.co/tag/ai/rss/",

@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-08",
+    "slug": "2026-12-08",
+    "title": "What would make an AI pause enforceable?",
+    "excerpt": "Senator Elissa Slotkin calls for a frontier-AI pause and an independent regulator. The proposal puts testing, rights and accountability on the agenda; it does not put them into law.",
+    "file": "2026-12-08.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Slotkin rolls out AI oversight plan",
+        "publisher": "Senator Elissa Slotkin",
+        "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+        "publishedAt": "2026-12-07",
+        "kind": "Official policy proposal"
+      },
+      {
+        "title": "AI Plan Fact Sheet",
+        "publisher": "Senator Elissa Slotkin",
+        "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf",
+        "publishedAt": "2026-12-07",
+        "kind": "Primary proposal · PDF"
+      },
+      {
+        "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
+        "publisher": "Michigan Public · MPRN",
+        "url": "https://www.michiganpublic.org/politics-government/2026-12-07/elissa-slotkin-ai-moratorium",
+        "publishedAt": "2026-12-07",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Slotkin calls for pause on advanced AI development, chip sales to China",
+        "publisher": "TIME",
+        "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
+        "publishedAt": "2026-12-07",
+        "kind": "Independent interview"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-08-ai-pause-lever.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a serious woman pulling a red lever on a conveyor carrying a server cabinet.",
+      "credit": "AI-generated conceptual cartoon · Calling for a brake on frontier development",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-07",
     "slug": "2026-12-07",
     "title": "Can your AI-built app survive its builder?",

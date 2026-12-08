@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-07",
+  "reviewedAt": "2026-12-08",
   "resources": [
     "academy",
     "chat-model-rollout",
@@ -12,11 +12,11 @@
     "hf-agents"
   ],
   "projects": [
+    "cohere-transcript-comparison",
     "app-migration-rehearsal",
     "pillowfort-game-remix",
     "research-search-sandbox",
     "docling-page-conversion",
-    "qwen-local-sandbox",
     "datasette-analysis"
   ],
   "money": [
@@ -31,12 +31,12 @@
     "ai-now"
   ],
   "social": [
+    "https://x.com/OpenAI/status/2129265016436334731",
+    "https://x.com/sama/status/2129644484980085159",
     "https://x.com/OpenAI/status/2128235894683648028",
     "https://x.com/sama/status/2125638790593274259",
     "https://x.com/OpenAIDevs/status/2126372238853112227",
-    "https://x.com/OpenAI/status/2127474840118702200",
-    "https://x.com/gdb/status/2128227206942146744",
-    "https://x.com/OpenAI/status/2125305606685053416"
+    "https://x.com/OpenAI/status/2127474840118702200"
   ],
   "excludeNewsUrls": [
     "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
@@ -610,13 +610,20 @@
     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5",
-    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing"
+    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+    "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+    "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
   ],
   "videos": [
     "https://www.youtube.com/watch?v=la8wDFOcAbM",
-    "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
+    "https://www.youtube.com/watch?v=Zru_YHvgCFM",
     "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-    "https://www.youtube.com/watch?v=p8lvQQebvpg",
+    "https://www.youtube.com/watch?v=rS0mS78XcGY",
     "https://www.youtube.com/watch?v=gXM2AlRmBH4",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]

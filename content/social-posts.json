@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "title": "OpenAI shares the joint cryptography statement",
+      "summary": "OpenAI links its December 5 statement with Anthropic. The labs say their findings do not affect NIST’s post-quantum standards and are not an immediate public threat; methods remain undisclosed. This is the companies’ account, not an independent technical review.",
+      "publishedAt": "2026-12-05",
+      "coveredAt": "2026-12-08",
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
+      "sourceName": "Public post archive · cross-checked with the original joint statement"
+    },
+    {
+      "accountId": "sama",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "title": "Altman suggests asking a dot to find savings",
+      "summary": "Sam Altman suggests using a dot to identify unused subscriptions, refunds and lower rates. His claim that savings could exceed a subscription’s cost is promotional opinion, not a demonstrated or guaranteed return. Review any proposed account change before authorizing it.",
+      "publishedAt": "2026-12-06",
+      "coveredAt": "2026-12-08",
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
+      "sourceName": "Public post archive · executive opinion"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2128227206942146744",
@@ -105,36 +127,6 @@
       "checkedAt": "2026-11-22",
       "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
       "sourceName": "OpenAI Developers · model documentation"
-    },
-    {
-      "accountId": "OpenAIDevs",
-      "url": "https://x.com/OpenAIDevs/status/2123129469447880885",
-      "title": "File access and network access are separate choices",
-      "summary": "OpenAI Developers explains the Codex sandbox’s filesystem and network boundaries. The engineering article also describes its limitations; sandboxing is one protection, not a guarantee against every harmful action.",
-      "coveredAt": "2026-11-18",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://openai.com/index/inside-the-codex-sandbox/",
-      "sourceName": "OpenAI · engineering explanation"
-    },
-    {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2123225465762542044",
-      "title": "Brockman shares ChatGPT for Accounting",
-      "summary": "Greg Brockman highlights the new accounting workflow. OpenAI’s examples prepare invoices and reconciliation material for review; people still need to check records, calculations and coding before approval.",
-      "coveredAt": "2026-11-18",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://openai.com/business/solutions/accounting/",
-      "sourceName": "OpenAI · product page and stated controls"
-    },
-    {
-      "accountId": "OpenAIDevs",
-      "url": "https://x.com/OpenAIDevs/status/2122824859491205152",
-      "title": "An updated view of API usage and errors",
-      "summary": "OpenAI Developers says the Analytics dashboard now surfaces spending, rate-limited requests and errors by model, project or API key. Useful for investigating usage; a dashboard view is not a spending cap.",
-      "coveredAt": "2026-11-17",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2122824859491205152",
-      "sourceName": "OpenAI Developers · original announcement"
     }
   ]
 }

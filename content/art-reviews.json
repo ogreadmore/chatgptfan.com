@@ -1420,6 +1420,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-08-ai-pause-lever.png",
+      "brief": "2026-12-08",
+      "sha256": "6c16d38f4540f1a4bf5280c4352f3eeaea79f338d54a6651eb2d8897f2147565",
+      "reviewedAt": "2026-12-08",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 1,
+      "observedVisibleHands": 1,
+      "notes": "Literal final-pixel observation in two separate passes: one serious woman grips a large red mechanical lever attached by a pivot and base to the side of a short conveyor carrying one upright server cabinet. Her visible shoulder leads to a jacketed upper arm, elbow, forearm, wrist and one hand; the opposite arm is behind her body, not a floating or cropped extra hand. Four curled finger shapes wrap the handle; the thumb is occluded on the opposite side of the grip. Expected and observed visible hands: one. No duplicated limbs, malformed face or detached props. The lever has a coherent pivot on the conveyor and the cabinet rests on the belt. The action depicts applying a brake to advanced computing, directly connecting to the proposed development pause; it is explicitly conceptual and does not claim a shutdown has been enacted or portray a named lawmaker. Complete head, grip, lever and cabinet remain visible, with the body naturally continuing at the bottom edge. Inspected original 1672x941 PNG, desktop homepage and article, 390px homepage and full article, and actual 1200x630 split sharing card. The action remains legible at small sizes and share text is separate from the art. Single candidate passed; no owner approval claimed.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
