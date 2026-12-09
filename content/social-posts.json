@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "items": [
+    {
+      "accountId": "ChatGPT",
+      "url": "https://x.com/ChatGPT/status/2130424188087533570",
+      "title": "ChatGPT introduces email addresses for dots",
+      "summary": "The ChatGPT account announces Dotmail. OpenAI’s guide says a dot can reply to people you include in To or Cc, sometimes without another approval. Forward only to the dot when you want a private draft. This is a product announcement, not an independently tested workflow.",
+      "publishedAt": "2026-12-08",
+      "coveredAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+      "sourceName": "9to5Mac embedded announcement · cross-checked with OpenAI’s email guide"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2129265016436334731",
@@ -107,26 +118,6 @@
       "checkedAt": "2026-11-24",
       "sourceUrl": "https://help.openai.com/en/articles/20001724-how-to-apply-to-openworks-and-follow-up-on-your-application",
       "sourceName": "OpenAI · program requirements; post checked through public archive"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2123862344422088794",
-      "title": "OpenAI explains its anti-distillation safeguards",
-      "summary": "OpenAI describes defenses against extracting protected reasoning and copying capabilities into other models. Its reported improvements come from internal evaluations; they do not establish that extraction or misuse is impossible.",
-      "coveredAt": "2026-11-20",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation/",
-      "sourceName": "OpenAI · research and internal evaluation"
-    },
-    {
-      "accountId": "OpenAIDevs",
-      "url": "https://x.com/OpenAIDevs/status/2123506733524136446",
-      "title": "GPT-Live-1.1 reaches the API",
-      "summary": "OpenAI Developers announces the voice model’s API release and a lower-cost standby option for WebRTC calls. Standby still incurs charges, and backend model and tool usage is billed separately.",
-      "coveredAt": "2026-11-19",
-      "checkedAt": "2026-11-22",
-      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
-      "sourceName": "OpenAI Developers · model documentation"
     }
   ]
 }

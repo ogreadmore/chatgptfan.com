@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-09",
+    "slug": "2026-12-09",
+    "title": "AI safety rules need someone who can say no",
+    "excerpt": "Microsoft proposes government testing and legal power to delay dangerous model releases. The question is whether public oversight can turn a safety promise into an enforceable limit.",
+    "file": "2026-12-09.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "AI safety can’t wait",
+        "publisher": "Microsoft · Brad Smith",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "publishedAt": "2026-12-08",
+        "kind": "Company policy proposal"
+      },
+      {
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "publisher": "Anthropic",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "publishedAt": "2026-12-08",
+        "kind": "Company policy update"
+      },
+      {
+        "title": "OpenAI, Anthropic unveil AI speedometers as industry races ahead",
+        "publisher": "AFP · Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-openai-anthropic-unveil-ai-speedometers.html",
+        "publishedAt": "2026-12-08",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-09-release-barrier.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a serious inspector lowering a striped barrier across the path of a server cabinet on wheels.",
+      "credit": "AI-generated conceptual cartoon · The power to stop a release",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-08",
     "slug": "2026-12-08",
     "title": "What would make an AI pause enforceable?",

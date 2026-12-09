@@ -56,5 +56,14 @@
     "reference": "https://help.openai.com/en/articles/11725090-verifying-communications-from-openai",
     "url": "https://x.com/OpenAIDevs",
     "checkedAt": "2026-09-18"
+  },
+  {
+    "id": "ChatGPT",
+    "name": "ChatGPT",
+    "role": "Product announcements",
+    "group": "Official accounts",
+    "reference": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+    "url": "https://x.com/ChatGPT",
+    "checkedAt": "2026-12-09"
   }
 ]

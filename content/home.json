@@ -1,8 +1,8 @@
 {
-  "reviewedAt": "2026-12-08",
+  "reviewedAt": "2026-12-09",
   "resources": [
     "academy",
-    "chat-model-rollout",
+    "dotmail-recipient-control",
     "wharton-gail",
     "shared-usage-allowance",
     "gpt6-model-guide",
@@ -12,8 +12,8 @@
     "hf-agents"
   ],
   "projects": [
-    "cohere-transcript-comparison",
     "app-migration-rehearsal",
+    "cohere-transcript-comparison",
     "pillowfort-game-remix",
     "research-search-sandbox",
     "docling-page-conversion",
@@ -27,14 +27,14 @@
   "safetyFeature": "safety-report",
   "safety": [
     "eff-ai-privacy",
-    "dots-consumer-evaluation",
+    "study-ad-evidence",
     "ai-now"
   ],
   "social": [
+    "https://x.com/ChatGPT/status/2130424188087533570",
     "https://x.com/OpenAI/status/2129265016436334731",
     "https://x.com/sama/status/2129644484980085159",
     "https://x.com/OpenAI/status/2128235894683648028",
-    "https://x.com/sama/status/2125638790593274259",
     "https://x.com/OpenAIDevs/status/2126372238853112227",
     "https://x.com/OpenAI/status/2127474840118702200"
   ],
@@ -622,7 +622,22 @@
     "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million"
+    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVVVbFgtQlNGdkQzWXhlQTE0QkNzdVNvZTBZMlk2RVozRDJVODE3eVJjNE9NaU5iWDdnZ0w0VXJTamhTenQ1SEVkY2d2UVB1a2Z0V0k1TF9JZG93NUVuYXJOTlR0WFJwcTk0MW1meEw2TWVHYnU4OVI1RmlIVkc5dXUtekR3d2ZaTWYzQmpyVEl4SXNtN0pNSzV2NDJjUmR2dW9Wa0FScng5c1B2SFF3eQ?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+    "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+    "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjFnXzlhN2ozM25jaDFzQUtwYWlidlpqcE11R1oyU2RDenE4QWtuUU9MSE02d3dobzJ3dVVNclRkTzBnSlFPVGZKZXJfdmFwT3gwYkNMSHNSenVFRkpNdVZTNFYxUkYxbWRPWS1TdFRnOW8xWW8zUkItN2FKa0F4RFdBdURBNkFLZTB4LVExb2hzTlAtcG80SUxrOWQ3RE1BZG9DOEg2em9PZW8?oc=5",
+    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+    "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
+    "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+    "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project",
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
   ],
   "videos": [
     "https://www.youtube.com/watch?v=la8wDFOcAbM",

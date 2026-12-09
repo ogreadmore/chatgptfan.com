@@ -1,5 +1,43 @@
 [
   {
+    "id": "dotmail-recipient-control",
+    "section": "tools",
+    "title": "Dotmail: choose who gets the reply",
+    "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+    "provider": "OpenAI",
+    "kind": "Email permissions",
+    "level": "Beginner",
+    "description": "Send a task or forwarded thread to your dot without connecting an inbox. Check To and Cc carefully: the dot can reply to those recipients without another approval. Send only to the dot when you want a private draft.",
+    "cost": "Free guide · eligible paid plan",
+    "bestFor": "Using email with an assistant without surprising recipients",
+    "needs": "Rolling out to Pro and Business; Plus is planned. Enterprise is off by default during preview. Only the account owner’s email can issue tasks. Check memory and model-training settings before forwarding other people’s information. Documentation reviewed; no email sent or account setup tested.",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "reviewEveryDays": 7
+  },
+  {
+    "id": "study-ad-evidence",
+    "section": "safety",
+    "title": "When an AI study ad promises a grade",
+    "url": "https://www.asa.org.uk/rulings/turbolearn-llc.html",
+    "provider": "UK Advertising Standards Authority",
+    "kind": "Advertising ruling",
+    "level": "All levels",
+    "description": "A December 9 ruling upheld complaints about undisclosed influencer advertising and unsupported exam-result claims for Turbolearn. Read the evidence and the advertiser’s response; this concerns specific ads, not proof that every AI study tool is ineffective.",
+    "cost": "Free",
+    "bestFor": "Separating a study-tool demonstration from evidence of learning",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "evidence",
+      "audience": "Students, parents and people choosing study tools",
+      "why": "Shows the difference between persuasive marketing and supported claims about learning.",
+      "readFirst": "Read the two issues, the advertiser’s response and the ASA’s assessment.",
+      "limits": "A ruling about three specific ads. It does not measure the tool’s overall educational effectiveness or establish that all AI study aids fail."
+    }
+  },
+  {
     "id": "academy",
     "section": "learn",
     "title": "Getting started with ChatGPT",
@@ -41,7 +79,7 @@
     "kind": "Prompt library",
     "description": "Reusable prompts with guidance for testing and adapting them. Includes an idea-challenging “Devil’s Advocate” example and a practical checklist for evaluating outputs.",
     "level": "All levels",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-09",
     "cost": "Free resource",
     "bestFor": "Improving a prompt you actually use",
     "needs": "Test prompts with your own tasks and model. Reusing the library’s prompts requires attribution to Ethan and Lilach Mollick under CC BY 4.0.",
@@ -92,9 +130,9 @@
     "kind": "Code & guides",
     "level": "Developer",
     "description": "A 21-lesson curriculum with Python and TypeScript examples: chat, search, images, retrieval, agents, and application security.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-09",
     "cost": "Free lessons · usage extra",
-    "needs": "Python or TypeScript fundamentals. Foundry Local offers an offline route without a cloud subscription. Cloud examples may incur usage charges; the course directs former GitHub Models exercises to Microsoft Foundry Models. Follow its setup guide.",
+    "needs": "Python or TypeScript fundamentals. Foundry Local offers an offline route; cloud examples may incur usage charges. Lesson 17 has its own Python 3.11+ or .NET 8+ setup, Microsoft Foundry project and Entra ID sign-in. Follow each lesson’s current dependencies; older videos may use earlier frameworks. README reviewed; lessons not executed.",
     "bestFor": "Building a foundation through working examples",
     "reviewEveryDays": 30,
     "learningStage": "build"
@@ -246,6 +284,22 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "app-migration-rehearsal",
+    "section": "projects",
+    "title": "Rehearse moving an app before its host closes",
+    "url": "https://www.anything.com/docs/closure",
+    "sourceUrl": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
+    "provider": "ChatGPT Fan exercise · official migration notices",
+    "kind": "App continuity",
+    "level": "Intermediate",
+    "description": "Anything’s editor closes December 11, hosting January 4, and exports March 4. Rehearse exporting an existing app and restoring a separate test copy; check stored records and a complete user journey before moving the live service.",
+    "bestFor": "Keeping control of a project when its platform changes",
+    "checkedAt": "2026-12-07",
+    "reviewEveryDays": 7,
+    "cost": "Existing users · replacement hosting may cost extra",
+    "needs": "For existing Anything users: follow the dated shutdown notice. Keep credential-bearing archives private, use test data and payment test mode, and verify authentication, files and integrations. Get developer help where needed. Suggested exercise; migration not executed here."
+  },
+  {
     "id": "cohere-transcript-comparison",
     "section": "projects",
     "title": "Compare two local transcripts of the same recording",
@@ -261,22 +315,6 @@
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
     "needs": "Python 3.11+, uv and ffmpeg; the README currently requires Transformers from its main branch. Apple Silicon or an NVIDIA GPU is recommended; CPU is slower. Nano downloads about 0.9 GB; Full adds about 4.3 GB. Keep the default localhost binding. Live results can revise earlier words. Documentation reviewed; models not run here."
-  },
-  {
-    "id": "app-migration-rehearsal",
-    "section": "projects",
-    "title": "Rehearse moving an app before its host closes",
-    "url": "https://www.anything.com/docs/closure",
-    "sourceUrl": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
-    "provider": "ChatGPT Fan exercise · official migration notices",
-    "kind": "App continuity",
-    "level": "Intermediate",
-    "description": "Export an existing app, restore a separate test copy, and check a complete user journey. List missing dependencies and compare stored records before changing the live service.",
-    "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-07",
-    "reviewEveryDays": 7,
-    "cost": "Existing users · replacement hosting may cost extra",
-    "needs": "For existing Anything users: follow the dated shutdown notice. Keep credential-bearing archives private, use test data and payment test mode, and verify authentication, files and integrations. Get developer help where needed. Suggested exercise; migration not executed here."
   },
   {
     "id": "pillowfort-game-remix",
@@ -377,7 +415,7 @@
     "needs": "Python with PyTorch, Transformers and Accelerate, plus hardware that can load the model. Apache 2.0 weights. Choose whether to retain fillers and use verbatim output; the default removes fillers. Compare the result with an authorized sample recording. Hosted API use is separate. Source and model card reviewed; transcription not run.",
     "sourceUrl": "https://huggingface.co/Reson8/Rumble-2-Flash",
     "section": "projects",
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-12-09",
     "reviewEveryDays": 14
   },
   {
@@ -1299,7 +1337,7 @@
     "needs": "Python 3.14+, uv, an OpenAI API key, and your own PostgreSQL-compatible warehouse with a read-only role. Use data approved for model processing. The local demo serves one analyst; a shared deployment needs authentication and separate user memory. Source reviewed; example not run.",
     "sourceUrl": "https://github.com/openai/openai-cookbook/tree/main/examples/agents_api/apps/data_analyst",
     "section": "projects",
-    "checkedAt": "2026-11-25",
+    "checkedAt": "2026-12-09",
     "reviewEveryDays": 14
   },
   {
@@ -1425,11 +1463,11 @@
     "description": "Generate fictional document pages, train Nemotron Parse, then compare the original and adapted checkpoints on held-out pages. The dental-form example makes labels, saved answers and grading criteria available to inspect.",
     "bestFor": "Learning what a model-training result actually measures",
     "publishedAt": "2026-11-26",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-09",
     "reviewEveryDays": 14,
     "level": "Advanced",
     "cost": "Open recipe · substantial GPU compute",
-    "needs": "Linux, NVIDIA GPU, compatible CUDA drivers, Git and uv. The full-default setup recommends at least 80 GB GPU memory; that is not a validated minimum, and the authors report a 48 GB failure. Tiny profiles still need memory tuning. Synthetic dental results do not establish real-world accuracy. Article, runtime and workflow read; training not run."
+    "needs": "Linux, NVIDIA GPU, compatible CUDA drivers, Git and uv 0.12.12+. Full defaults recommend at least 80 GB GPU memory; this is not a validated minimum, and a 48 GB setup failed. Tiny profiles still need memory tuning. Dental rendering requires Pillow with Raqm. Synthetic results do not establish real-world accuracy. Article and runtime reviewed; training not run."
   },
   {
     "id": "data-centre-footprint",

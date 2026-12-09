@@ -1443,6 +1443,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-09-release-barrier.png",
+      "brief": "2026-12-09",
+      "sha256": "77d301ce50bcd8745ab60b5b76ea2dcda9a5e45b9e48a88a2c08b8267ad50524",
+      "reviewedAt": "2026-12-09",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 1,
+      "observedVisibleHands": 1,
+      "notes": "Literal final-pixel inspection in two separate passes: one serious woman at left places her hand on a lowered striped barrier; an upright server cabinet on four wheels stands behind it. The visible shoulder, jacketed upper arm, elbow, forearm and wrist connect naturally to one hand. Four fingers lie over the barrier; the thumb is partly occluded near the palm. The other arm is behind the torso. One head and torso; no detached hands, extra limbs or malformed face. The pivot and bolted base support the barrier; the cabinet wheels meet the ground. The concrete obstruction depicts authority to block a release, not an enacted regulation or a named official. Complete head, hand, pivot and cabinet fit within the frame. Original 1672x941 pixels, desktop homepage and article, 390px homepage and article, and actual 1200x630 split sharing card inspected. Barrier, expression and hand remain legible at delivered sizes; headline does not overlap art. One candidate. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
