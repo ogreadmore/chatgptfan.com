@@ -1,5 +1,40 @@
 [
   {
+    "id": "mazda-system-evaluation",
+    "section": "money",
+    "title": "Check whether a local improvement helps the whole product",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "provider": "OpenAI · Mazda collaboration",
+    "kind": "Engineering case study",
+    "level": "Business",
+    "cost": "Free case study",
+    "description": "OpenAI describes AI-assisted vehicle simulations with Mazda. One panel-level improvement worsened total drag when tested on the whole car: a useful lesson in choosing the right measure of success.",
+    "bestFor": "Planning end-to-end checks for an AI-assisted workflow",
+    "needs": "Company-reported simulations, not independently verified physical-car results. Treat surrogate predictions and production outcomes separately. The general lesson is to test the complete workflow before calling a narrow metric a business gain.",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "reviewEveryDays": 30
+  },
+  {
+    "id": "ai-energy-measurement",
+    "section": "safety",
+    "title": "Read beyond an AI query’s energy headline",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "provider": "OpenAI · company disclosure",
+    "kind": "Environmental measurement",
+    "description": "OpenAI’s December 9 summary measures a July sample of ChatGPT and Codex requests. It distinguishes typical and average queries, direct cooling water and electricity-related water.",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "evidence",
+      "audience": "Everyday & policy readers",
+      "why": "Shows why a per-query estimate cannot answer every question about AI’s environmental cost.",
+      "readFirst": "Read the limitations before comparing figures. The headline measures exclude training, API traffic, chip manufacturing and building data centers.",
+      "limits": "Company-reported study, not an independent audit. A one-month sample does not establish the total footprint or local community impacts; grid-water and emissions figures cover U.S. sites only."
+    }
+  },
+  {
     "id": "dotmail-recipient-control",
     "section": "tools",
     "title": "Dotmail: choose who gets the reply",
@@ -79,7 +114,7 @@
     "kind": "Prompt library",
     "description": "Reusable prompts with guidance for testing and adapting them. Includes an idea-challenging “Devil’s Advocate” example and a practical checklist for evaluating outputs.",
     "level": "All levels",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "cost": "Free resource",
     "bestFor": "Improving a prompt you actually use",
     "needs": "Test prompts with your own tasks and model. Reusing the library’s prompts requires attribution to Ethan and Lilach Mollick under CC BY 4.0.",
@@ -162,7 +197,7 @@
     "kind": "Course",
     "level": "Developer",
     "description": "Learn agent concepts, work with established frameworks, and build an evaluated final project. Includes retrieval, observability, and a game-playing example.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-10",
     "cost": "Free course",
     "needs": "Basic Python and LLM knowledge; a Hugging Face account for publishing projects. Course reading and certificates are free; hosting or model use can have separate costs. Check current Spaces access before attempting a hosted assignment.",
     "time": "3–4 hours per chapter · provider estimate",
@@ -294,7 +329,7 @@
     "level": "Intermediate",
     "description": "Anything’s editor closes December 11, hosting January 4, and exports March 4. Rehearse exporting an existing app and restoring a separate test copy; check stored records and a complete user journey before moving the live service.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-10",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
     "needs": "For existing Anything users: follow the dated shutdown notice. Keep credential-bearing archives private, use test data and payment test mode, and verify authentication, files and integrations. Get developer help where needed. Suggested exercise; migration not executed here."
@@ -370,19 +405,19 @@
   {
     "id": "datasette-analysis",
     "section": "projects",
-    "title": "Inspect an AI analysis of a small SQLite database",
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "sourceUrl": "https://github.com/datasette/datasette-agent",
+    "title": "Analyze a small database with a local model",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "sourceUrl": "https://github.com/datasette/datasette-llama-server",
     "provider": "Simon Willison · Datasette",
     "kind": "Data analysis",
     "level": "Intermediate",
-    "description": "Follow the December 5 walkthrough of Datasette Agent. Ask a question about public SQLite data, inspect the SQL and chart, and check the answer against the underlying rows.",
+    "description": "Follow Simon Willison’s new local-model walkthrough. Ask a question about a public SQLite database, inspect the SQL and underlying rows, then try a small dashboard. Choose the local model explicitly.",
     "bestFor": "Learning to verify AI-assisted data analysis",
-    "publishedAt": "2026-12-05",
-    "checkedAt": "2026-12-06",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "reviewEveryDays": 14,
-    "cost": "Open source · model or cloud usage may cost extra",
-    "needs": "Alpha software: current package needs Python 3.11+, Datasette 1.0a44+ and a configured tool-capable model. Hosted preview requires GitHub sign-in. Start with non-sensitive sample data; cloud models receive supplied context. Saving queries and write SQL require approval; earlier writes are not rolled back if a later statement fails. Documentation reviewed, not run here."
+    "cost": "Open source · local hardware and model downloads",
+    "needs": "The llama-server plugin supports macOS and Linux, not Windows. Install Datasette Agent and a recent llama-server; Apple Silicon has a companion package. Allow disk and memory for the chosen model. Use non-sensitive sample data and inspect generated queries. Local inference can work offline after setup; added network tools can still send data out. Documentation reviewed, not run here."
   },
   {
     "id": "qwen-local-sandbox",
@@ -427,11 +462,12 @@
     "kind": "Business planning",
     "level": "All levels",
     "description": "Market research, business-plan examples, startup costs, and break-even planning in one reference. Use it to define a customer and a deliverable before investing in an AI service.",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-10",
     "cost": "Free resource",
     "bestFor": "Validating a service or product idea",
     "featured": true,
-    "reviewEveryDays": 30
+    "reviewEveryDays": 30,
+    "needs": "Compare a lean plan with the fuller traditional format. Separate fixed and variable costs, and validate demand with prospective customers. A break-even estimate depends on its assumptions; it is not a promised return."
   },
   {
     "id": "stripe-pricing",
@@ -456,7 +492,7 @@
     "provider": "OpenAI · vendor-published case study",
     "kind": "Business example",
     "description": "A vendor case study on splitting email assistance into smaller jobs, testing drafts against real tasks, and using edits as feedback. Useful product-design lessons; retention and revenue figures are company-reported.",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-10",
     "cost": "Free case study",
     "level": "Business",
     "bestFor": "Studying a focused subscription product",
@@ -628,15 +664,16 @@
     "provider": "UK Department for Science, Innovation and Technology",
     "kind": "Government research",
     "description": "Government research on advanced AI capabilities, public safety, and risk mitigations, alongside evaluation tools and technical reports.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-10",
     "reviewEveryDays": 45,
     "safety": {
       "group": "frontier",
       "audience": "Policy & technical readers",
       "why": "Offers government-led evaluations and research on advanced AI capabilities and safeguards.",
-      "readFirst": "Compare a capability study’s tasks, model access and limits. The open-weight cyber analysis distinguishes short tasks from longer simulated networks; those ranges lack some real-world defenses.",
+      "readFirst": "Read the December 8 Kimi K3.1 Pro comparison with Mythos 5. Check initial access, deliberate attack paths and absent active defenders before interpreting the cyber-range results. Neither model completed the hardest range.",
       "limits": "A UK government perspective. Evaluation results depend on access, methods, and the systems tested."
-    }
+    },
+    "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
   },
   {
     "id": "mit-risk",
@@ -682,7 +719,7 @@
     "provider": "Electronic Frontier Foundation",
     "kind": "Practical guidance",
     "description": "A readable guide to what happens to your data in AI apps, integrations, and local or cloud tools. Covers privacy settings, retention, and the limits of “private” modes.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-10",
     "reviewEveryDays": 30,
     "safety": {
       "group": "everyday",
@@ -734,7 +771,7 @@
     "kind": "Agent guide",
     "level": "Intermediate",
     "description": "A workspace admin guide to dots, app connections and delegated work. Review effective role permissions and each app’s allowed actions; enabling dots does not grant every connection.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-10",
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
     "needs": "Review role grants, Agent Security policies and app authorizations separately. Cloud browser, network, desktop and password-manager controls are distinct. Local work requires the computer online with ChatGPT open. Pausing or deleting a dot does not confirm that separate scheduled work stopped or that third-party access was revoked.",
@@ -852,7 +889,7 @@
     "kind": "Development research",
     "level": "All levels",
     "description": "An overview of AI adoption, local needs, infrastructure and supplier dependence in developing economies. A broader lens for judging where an AI service could be useful.",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-10",
     "cost": "Free report",
     "bestFor": "Assessing local needs and adoption constraints",
     "needs": "Start with chapter 3 on adapting tools to local conditions. Ask what local data, language coverage and infrastructure a service needs. The overview gives the Bank’s recommendations, not a guarantee of returns.",
@@ -1170,11 +1207,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 4 notes explain optional composer predictions for eligible adult Pro users. Earlier December updates cover dots, plugin editing and Tax Checkup; availability still depends on your account.",
-    "checkedAt": "2026-12-05",
-    "publishedAt": "2026-12-04",
+    "description": "The December 9 notes introduce lab-result connections and appointment discovery for eligible U.S. users. December 8 adds Dotmail and a real-estate plugin. Check the date and eligibility of the feature you want.",
+    "checkedAt": "2026-12-10",
+    "publishedAt": "2026-12-09",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Suggestions can be edited or ignored. Generating them does not consume credits; sending a message uses normal limits and billing. Expansion to Work and cloud threads is gradual. Other December features have their own plan, region, age and permission requirements.",
+    "needs": "The health updates are rolling out to U.S. Free, Go, Plus and Pro accounts; appointment booking continues on the provider’s website. Dotmail has different plan and admin requirements. Read each feature’s linked guide before sharing information or assuming access.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1391,7 +1428,7 @@
     "needs": "Choose the standard Inkling 2 Mini model and a supported runtime. The model card recommends 32 GB or more of unified memory or VRAM; Hugging Face’s suggested 4-bit variant fits that class of hardware. Weights use Apache 2.0. Check generated answers and code yourself. Source and model card reviewed; model not run.",
     "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "section": "projects",
-    "checkedAt": "2026-11-25",
+    "checkedAt": "2026-12-10",
     "reviewEveryDays": 14
   },
   {

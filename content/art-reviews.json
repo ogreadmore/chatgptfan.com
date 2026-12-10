@@ -1466,6 +1466,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-10-service-counter.png",
+      "brief": "2026-12-10",
+      "sha256": "cc93a16148147cf0fe2f96c6a985e85b9e75e6c4a8b35094f76c82a59a692515",
+      "reviewedAt": "2026-12-10",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Literal final pixels inspected in separate passes: one concerned man waits beside a fully closed service-counter shutter and looks toward it and its clock. The shutter reaches the counter and prevents service; the clock gives the waiting action a coherent setting. This directly depicts the loss of access to an essential service, not a particular office or a documented event. One complete head, neck, torso, two shoulders and jacketed upper arms continuing below the frame. Zero visible hands or forearms; no detached or extra limbs. Face, gaze, shutter rails, countertop perspective and complete wall clock are coherent. Original pixels, desktop homepage and article, 390px mobile homepage and article, and actual 1200x630 split sharing card inspected. Concerned expression and closed counter remain legible, clock and head remain complete, text stays separate. One candidate, no hidden anatomy repairs. Agent reviewed, not owner approved.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

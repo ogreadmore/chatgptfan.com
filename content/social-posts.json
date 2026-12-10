@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
+      "title": "OpenAI publishes estimates of query energy and water use",
+      "summary": "OpenAI shares its study of a July sample of ChatGPT and Codex queries. The company’s summary distinguishes typical and average use and excludes training and infrastructure construction from the headline measures. These figures do not establish its total footprint or local community impacts.",
+      "publishedAt": "2026-12-09",
+      "coveredAt": "2026-12-10",
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-10",
+      "sourceName": "Public post archive · cross-checked with OpenAI’s study summary"
+    },
     {
       "accountId": "ChatGPT",
       "url": "https://x.com/ChatGPT/status/2130424188087533570",
@@ -66,17 +77,6 @@
       "checkedAt": "2026-12-01",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-11-30",
       "sourceName": "Public post archive · cross-checked against OpenAI’s original statement"
-    },
-    {
-      "accountId": "OpenAIDevs",
-      "url": "https://x.com/OpenAIDevs/status/2126372238853112227",
-      "title": "A voice-operated store demonstration",
-      "summary": "OpenAI Developers demonstrates a store combining spoken delivery estimates, model-assisted damage scoring and agent-accessible cart tools. A company demonstration, not an independently tested checkout or a production-readiness claim.",
-      "publishedAt": "2026-11-27",
-      "coveredAt": "2026-11-27",
-      "checkedAt": "2026-11-29",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2126372238853112227",
-      "sourceName": "OpenAI Developers · original public post"
     },
     {
       "accountId": "sama",

@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-10",
+    "slug": "2026-12-10",
+    "title": "AI defenses must keep services working",
+    "excerpt": "New cyber evaluations and Britain’s action plan put resilience in focus. Protecting essential services must include a tested way to keep helping people when systems go offline.",
+    "file": "2026-12-10.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "AI-linked attacks disrupt state unemployment systems",
+        "publisher": "Associated Press · via the Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "publishedAt": "2026-12-09",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "publisher": "UK AI Security Institute",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "publishedAt": "2026-12-08",
+        "kind": "Primary evaluation"
+      },
+      {
+        "title": "National Cyber Action Plan",
+        "publisher": "UK Government",
+        "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+        "publishedAt": "2026-12-09",
+        "kind": "Government policy plan"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-10-service-counter.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a concerned person waiting beside a closed service counter beneath a clock.",
+      "credit": "AI-generated conceptual cartoon · When the service window closes",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-09",
     "slug": "2026-12-09",
     "title": "AI safety rules need someone who can say no",

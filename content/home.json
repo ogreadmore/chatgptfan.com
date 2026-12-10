@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-09",
+  "reviewedAt": "2026-12-10",
   "resources": [
     "academy",
     "dotmail-recipient-control",
@@ -20,9 +20,9 @@
     "datasette-analysis"
   ],
   "money": [
-    "openworks-pilot",
+    "mazda-system-evaluation",
     "ai-business-value",
-    "stripe-pricing"
+    "sba-plan"
   ],
   "safetyFeature": "safety-report",
   "safety": [
@@ -31,11 +31,11 @@
     "ai-now"
   ],
   "social": [
+    "https://x.com/OpenAI/status/2130769873542205743",
     "https://x.com/ChatGPT/status/2130424188087533570",
     "https://x.com/OpenAI/status/2129265016436334731",
     "https://x.com/sama/status/2129644484980085159",
     "https://x.com/OpenAI/status/2128235894683648028",
-    "https://x.com/OpenAIDevs/status/2126372238853112227",
     "https://x.com/OpenAI/status/2127474840118702200"
   ],
   "excludeNewsUrls": [
@@ -637,12 +637,21 @@
     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
     "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
     "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+    "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGV5dVlNSnhfTS1nNzU3Y2U4clB0eUphaVFqUlhQNVplQ29UNkV5anJGTWVrYzlpVGxZQXcxNVRrQ1l6VXdLNWM1M2lqbkNhYy13NndBcnFPbEszdEl2WkVHZEs2V3hZdXYxV3hnZVVXMmNiUG00U0dTNndCVUdnZ0hJczBnQzlzbEdZelFqZVlacWR1OXFQTExTSldiRnhjV1ZscW45SUc?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjBxU1hNNXNUZ0RRMDQtZm5XV0daOUtUaGEzcFpvVVZVbU43bU05dE9pd3NGWDhhQW9IN1hYWEdqWWctYy1FcFpjSk5ramk5d2JuTHA1bU13SGQ4TVg0NG1PQTdGOTVaWHdYcV83NVBzYVBxa1FNZlh4dEprd1JRN082SDNzMTNqT0N0TWt5SUhrdmpkNVBGN1RrME9ydmlSX1FjdlBzRQ?oc=5"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=la8wDFOcAbM",
+    "https://www.youtube.com/watch?v=_cUd4W6HMXI",
+    "https://www.youtube.com/watch?v=8Goad9DKtM0",
     "https://www.youtube.com/watch?v=Zru_YHvgCFM",
-    "https://www.youtube.com/watch?v=HyOg_PdrvGg",
     "https://www.youtube.com/watch?v=rS0mS78XcGY",
     "https://www.youtube.com/watch?v=gXM2AlRmBH4",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
