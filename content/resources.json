@@ -1,5 +1,24 @@
 [
   {
+    "id": "aisi-testable-practices",
+    "section": "safety",
+    "title": "Ask what would falsify an AI safety claim",
+    "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "provider": "UK AI Security Institute",
+    "kind": "Draft technical practices",
+    "description": "A December 10 proposal connects internal monitoring, progress measurement and risk documentation to independent scrutiny.",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "frontier",
+      "audience": "Readers examining developer safety commitments",
+      "why": "Turns broad promises into questions an outside reviewer can test.",
+      "readFirst": "Look for measurable claims, evidence access and an accountable decision-maker before consequential activities.",
+      "limits": "Voluntary discussion proposals, not binding rules or certification. This review covers the overview, not every linked technical PDF."
+    }
+  },
+  {
     "id": "mazda-system-evaluation",
     "section": "money",
     "title": "Check whether a local improvement helps the whole product",
@@ -81,7 +100,7 @@
     "kind": "Guide",
     "level": "Beginner",
     "description": "Start a conversation, choose a useful first task, and learn when to move from a quick chat to a larger task in Work. Includes voice basics and a route into the AI Foundations course.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-11",
     "cost": "Free guide",
     "bestFor": "Your first conversations with ChatGPT",
     "needs": "No programming required.",
@@ -327,9 +346,9 @@
     "provider": "ChatGPT Fan exercise · official migration notices",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "Anything’s editor closes December 11, hosting January 4, and exports March 4. Rehearse exporting an existing app and restoring a separate test copy; check stored records and a complete user journey before moving the live service.",
+    "description": "Anything lists December 11 as its editor cutoff, January 4 for hosting and March 4 for exports. Export an existing app and restore a separate test copy; check stored records and a complete user journey before moving the live service.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
     "needs": "For existing Anything users: follow the dated shutdown notice. Keep credential-bearing archives private, use test data and payment test mode, and verify authentication, files and integrations. Get developer help where needed. Suggested exercise; migration not executed here."
@@ -346,7 +365,7 @@
     "description": "Run a local web interface, transcribe an authorized sample recording, then compare the Nano and Full models. Listen back to uncertain words and inspect timestamps before exporting subtitles.",
     "bestFor": "Checking transcription quality on your own audio",
     "publishedAt": "2026-12-07",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
     "needs": "Python 3.11+, uv and ffmpeg; the README currently requires Transformers from its main branch. Apple Silicon or an NVIDIA GPU is recommended; CPU is slower. Nano downloads about 0.9 GB; Full adds about 4.3 GB. Keep the default localhost binding. Live results can revise earlier words. Documentation reviewed; models not run here."
@@ -756,9 +775,9 @@
     "kind": "Vendor guide",
     "level": "Intermediate",
     "description": "A practical approach to comparing AI use with delivery time, quality and business outcomes. Includes review and correction time, setup and support costs; its ROI example is illustrative, not a measured earnings result.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-11",
     "cost": "Free guide · product access varies",
-    "needs": "For team leads with access to administrator analytics. Pick one recurring task, record its current cost and quality, and compare results after including setup, support and correction time.",
+    "needs": "For team leads with administrator analytics. Compare one recurring task against a baseline, including setup, review and correction costs. The guide’s hypothetical capacity value is not cash savings or a measured earnings result.",
     "bestFor": "Evaluating a workflow before expanding it",
     "reviewEveryDays": 30
   },
@@ -787,7 +806,7 @@
     "kind": "Developer guide",
     "level": "Developer",
     "description": "Current GPT-6.2 guidance for model choice, task completion and migration. Covers changes to conversation history, instruction caching and supported API parameters.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-11",
     "cost": "Free guide · model usage extra",
     "needs": "Basic API experience. Tool calling requires Responses. GPT-6.2 does not support Flex processing; review background-mode completion windows separately. Keep stable instructions at the start of input for caching, then compare cost and correction time on your own tasks before migrating.",
     "bestFor": "Choosing a model for a real workload",
@@ -852,7 +871,7 @@
     "provider": "CERT-In",
     "kind": "Government guidance",
     "description": "Practical guidance for keeping agent evaluations away from live systems, protecting credentials and detecting unauthorized activity.",
-    "checkedAt": "2026-11-13",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 30,
     "level": "Technical teams",
     "cost": "Free advisory",
@@ -861,7 +880,7 @@
       "group": "everyday",
       "audience": "Developers and security teams",
       "why": "Connects reported failures to specific controls.",
-      "readFirst": "Find the deployment controls for a single agent run. Give it a short-lived identity, allow only required network destinations and log actions affecting production or data.",
+      "readFirst": "Enforce permitted network destinations in the environment, not just the prompt. Use disposable test infrastructure and synthetic credentials; stop a run that reaches real third-party systems or credentials.",
       "limits": "The advisory does not name affected providers or organizations. Guidance is not proof of universal protection."
     }
   },
@@ -1080,14 +1099,14 @@
     "provider": "Plaintiffs’ counsel · Platkin LLP",
     "kind": "Civil complaint · PDF",
     "description": "Four nonprofits ask a San Francisco judge to limit more capable systems and autonomous AI research. Read the two requests in the plaintiffs’ own filing.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 14,
     "safety": {
       "group": "policy",
       "audience": "Readers following AI regulation through the courts",
       "why": "Lets readers check the scope of a proposed freeze against the actual language submitted by the plaintiffs.",
       "readFirst": "Turn to page 61, items A and B. Compare the proposed capability ceiling with the separate restriction on who can direct research.",
-      "limits": "A pleading states one side’s claims. Check subsequent orders for any enforceable restriction."
+      "limits": "A pleading states one side’s claims, not a court order. This source review covers the requested relief; later court orders have not been verified."
     }
   },
   {
@@ -1151,7 +1170,7 @@
     "description": "A November 2026 roadmap for independent audits, incident reporting and emergency intervention. Read pages 6–10 for the recommendations and limits.",
     "level": "All levels",
     "cost": "Free report",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-11",
     "bestFor": "Separating proposed public powers from company safety promises",
     "needs": "Recommendations for legislation, not newly enacted requirements. Reviewed the introduction and recommendation summary, not all 85 pages.",
     "safety": {
@@ -1159,7 +1178,7 @@
       "why": "Makes proposed independent oversight and shutdown authority concrete.",
       "limits": "Government policy recommendations; implementation, enforcement and broader harms remain open questions.",
       "group": "policy",
-      "readFirst": "Read the recommendation summary, especially shutdown limits on pages 8–10."
+      "readFirst": "Read pages 8–10: proposed containment covers several intervention points, responsible people and restoration criteria, rather than a single on-off switch. Note the limits where others host open models."
     },
     "reviewEveryDays": 7
   },
@@ -1207,11 +1226,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 9 notes introduce lab-result connections and appointment discovery for eligible U.S. users. December 8 adds Dotmail and a real-estate plugin. Check the date and eligibility of the feature you want.",
-    "checkedAt": "2026-12-10",
-    "publishedAt": "2026-12-09",
+    "description": "The December 10 notes add shopping for merchandise made from newly generated Instant images, rolling out in the U.S. Check eligibility and the linked guide; the earlier health and Dotmail updates have different requirements.",
+    "checkedAt": "2026-12-11",
+    "publishedAt": "2026-12-10",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "The health updates are rolling out to U.S. Free, Go, Plus and Pro accounts; appointment booking continues on the provider’s website. Dotmail has different plan and admin requirements. Read each feature’s linked guide before sharing information or assuming access.",
+    "needs": "The image feature sends checkout and fulfilment to Fourthwall. Existing images need to be recreated through the new flow. Check delivery estimates and product availability before ordering; access is rolling out, not universal.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1386,14 +1405,14 @@
     "kind": "Oversight correspondence",
     "description": "After Anthropic declined to supply the unredacted METR report, the committee’s December 4 follow-up asks to receive it confidentially by December 11.",
     "publishedAt": "2026-12-04",
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
       "audience": "Readers following independent AI oversight",
       "why": "A concrete test of whether outside scrutiny can reach evidence withheld from public readers.",
       "readFirst": "Compare the committee’s follow-up with Anthropic’s response, which cites commercially sensitive information that could accelerate other developers. Confidential committee access is a separate question from public publication.",
-      "limits": "The letters document a refusal and a renewed request, not proof of misconduct or confirmation that the committee has received the full report."
+      "limits": "The December 11 deadline is a request, not confirmation of receipt. The follow-up letter was reviewed; the current publication index was inaccessible, so later correspondence remains unverified."
     },
     "sourceUrl": "https://committees.parliament.uk/publications/56190/standard/pdf/"
   },
@@ -1462,11 +1481,11 @@
     "description": "Give IVE a page image and a yes/no relevance question, then use its scores to rank candidate pages. The release includes Python examples and an HTTP server; compare its decisions with a small set you label yourself.",
     "bestFor": "Adding a reviewable step to document retrieval",
     "publishedAt": "2026-11-23",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-11",
     "reviewEveryDays": 14,
     "level": "Advanced",
     "cost": "Open weights · local GPU",
-    "needs": "Python 3.10+, CUDA PyTorch and the model repository’s package. The model card estimates about 9 GB of GPU memory for bf16 weights, plus extra for inputs. Mostly English training; weaker on long reasoning and multiple-answer questions. Read the supplied code before installing. Source and model card reviewed; example not run."
+    "needs": "Python 3.10+, CUDA PyTorch and the repository’s custom package; the model card specifies Transformers 5.7–5.x and flash-linear-attention 0.5.2. About 9 GB of GPU memory for bf16 weights, plus inputs. Mostly English training; weaker on long reasoning and multiple-answer questions. Read the code before installing. Source and model card reviewed; example not run."
   },
   {
     "id": "dots-consumer-evaluation",

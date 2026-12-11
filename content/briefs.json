@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-11",
+    "slug": "2026-12-11",
+    "title": "Make AI slowdowns measurable",
+    "excerpt": "Anthropic delays its next frontier pretraining while other research continues. New UK proposals show what outside scrutiny should be able to test.",
+    "file": "2026-12-11.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "publisher": "Anthropic",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "publishedAt": "2026-12-10",
+        "kind": "Company risk disclosure"
+      },
+      {
+        "title": "Towards safer frontier AI development: our first technical best practices",
+        "publisher": "UK AI Security Institute",
+        "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+        "publishedAt": "2026-12-10",
+        "kind": "Draft technical practices"
+      },
+      {
+        "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+        "publisher": "UK Government",
+        "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+        "publishedAt": "2026-12-10",
+        "kind": "Government announcement"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-11-stop-control.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a serious engineer pressing a red stop button beside a server cabinet.",
+      "credit": "AI-generated conceptual cartoon · The decision to stop",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-10",
     "slug": "2026-12-10",
     "title": "AI defenses must keep services working",

@@ -1489,6 +1489,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-11-stop-control.png",
+      "brief": "2026-12-11",
+      "sha256": "b9de6e949c596ef5e93b61d4c0829ad9d01f59accdf8f3c590becefca515cdbb",
+      "reviewedAt": "2026-12-11",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 1,
+      "observedVisibleHands": 1,
+      "notes": "Two separate final-pixel inspections: one woman presses a red mushroom stop control on a solid base beside a server cabinet. Her hand makes clear contact; the action reads as exercising a stop control, directly tied to the lead’s question of constraining capability development. This is conceptual, not a depiction of an actual company shutdown. Two coherent arms; exactly one visible hand with thumb and four fingers, connected through wrist, sleeve and forearm to shoulder. Other arm descends naturally below the table. No floating limbs, malformed props or extra fingers. Serious face, complete crown and margin. Revised candidate fixes original crown framing. Desktop homepage and article, 390px mobile homepage and article, and actual 1200x630 split sharing PNG inspected after preview build: full readable action, complete control/head, no clipping or overflow. Real single-hand action is an intentional exception to the usual no-hands composition.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
