@@ -48,6 +48,7 @@
       "question": "What is happening, and how do we know?",
       "description": "Start with the research overview, then inspect reported incidents and the wider map of risks. Distinguish documented harm from a possible future scenario.",
       "resources": [
+        "astra-warning-evaluation",
         "ai-energy-measurement",
         "study-ad-evidence",
         "data-centre-footprint",

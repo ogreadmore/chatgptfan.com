@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-11",
+  "reviewedAt": "2026-12-12",
   "resources": [
     "academy",
     "dotmail-recipient-control",
@@ -15,7 +15,7 @@
     "app-migration-rehearsal",
     "cohere-transcript-comparison",
     "pillowfort-game-remix",
-    "research-search-sandbox",
+    "video-observation-check",
     "docling-page-conversion",
     "datasette-analysis"
   ],
@@ -34,7 +34,7 @@
     "https://x.com/OpenAI/status/2130769873542205743",
     "https://x.com/ChatGPT/status/2130424188087533570",
     "https://x.com/OpenAI/status/2129265016436334731",
-    "https://x.com/sama/status/2129644484980085159",
+    "https://x.com/sama/status/2131470192236515461",
     "https://x.com/OpenAI/status/2128235894683648028",
     "https://x.com/OpenAI/status/2127474840118702200"
   ],
@@ -654,13 +654,18 @@
     "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
     "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
     "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-    "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates"
+    "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
+    "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+    "https://www.youtube.com/watch?v=jgPRijtENYI",
+    "https://www.youtube.com/watch?v=3t8vW4eu6eM",
     "https://www.youtube.com/watch?v=i5L_-FbDGIc",
-    "https://www.youtube.com/watch?v=_cUd4W6HMXI",
-    "https://www.youtube.com/watch?v=8Goad9DKtM0",
+    "https://www.youtube.com/watch?v=2JThQ9PPw7s",
     "https://www.youtube.com/watch?v=Zru_YHvgCFM",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]

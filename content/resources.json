@@ -184,9 +184,9 @@
     "kind": "Code & guides",
     "level": "Developer",
     "description": "A 21-lesson curriculum with Python and TypeScript examples: chat, search, images, retrieval, agents, and application security.",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-12",
     "cost": "Free lessons · usage extra",
-    "needs": "Python or TypeScript fundamentals. Foundry Local offers an offline route; cloud examples may incur usage charges. Lesson 17 has its own Python 3.11+ or .NET 8+ setup, Microsoft Foundry project and Entra ID sign-in. Follow each lesson’s current dependencies; older videos may use earlier frameworks. README reviewed; lessons not executed.",
+    "needs": "Python or TypeScript fundamentals. The course setup requires Python 3.12 or later and recommends 3.14.11. Foundry Local offers an offline route; cloud usage can cost extra. Lesson 17 has separate dependencies, a Foundry project and Entra ID sign-in, or .NET 8+. Follow lesson-local setup; earlier videos may use older frameworks. README reviewed, lessons not executed.",
     "bestFor": "Building a foundation through working examples",
     "reviewEveryDays": 30,
     "learningStage": "build"
@@ -346,9 +346,9 @@
     "provider": "ChatGPT Fan exercise · official migration notices",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "Anything lists December 11 as its editor cutoff, January 4 for hosting and March 4 for exports. Export an existing app and restore a separate test copy; check stored records and a complete user journey before moving the live service.",
+    "description": "Anything’s listed December 11 editor cutoff has passed; hosting ends January 4 and exports end March 4. Export an existing app and restore a separate test copy, checking records and a complete user journey before moving the live service.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
     "needs": "For existing Anything users: follow the dated shutdown notice. Keep credential-bearing archives private, use test data and payment test mode, and verify authentication, files and integrations. Get developer help where needed. Suggested exercise; migration not executed here."
@@ -388,21 +388,19 @@
     "needs": "Personal Google Account, age 18+, and access in the US, India, Japan, Mexico, Nigeria, Pakistan or the Philippines. The showcase labels games desktop-only. Use assets you may share and test generated behavior. Publishing directly to Playground is forthcoming. Announcement and public FAQ reviewed; editor not tested."
   },
   {
-    "id": "research-search-sandbox",
+    "id": "video-observation-check",
     "section": "projects",
-    "title": "Build a local search sandbox for a research agent",
-    "url": "https://github.com/allenai/dr-tulu2",
-    "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "provider": "Ai2 · DR Tulu 2",
-    "kind": "Research tools",
-    "description": "Start a search service over a small bundled document collection, send an astronomy query, and inspect the returned title, URL and passage. The DR Tulu 2 repository separates this tool-service demo from running or training a model.",
-    "bestFor": "Understanding what an agent’s search and page-reading tools return",
-    "publishedAt": "2026-12-01",
-    "checkedAt": "2026-12-02",
-    "reviewEveryDays": 14,
-    "level": "Developer",
-    "cost": "Local demo · GPU and API costs for full evaluations",
-    "needs": "The quick start uses Docker on Linux and a bundled demo corpus. The Python client uses Python 3.12. Full model evaluations require GPU-hosted vLLM; live-web runs need Serper and Jina credentials, and model-judged benchmarks use a paid OpenAI API. Keep services on loopback and use non-sensitive test data. Release and client guides reviewed; code not run here."
+    "title": "Check an AI video summary against the recording",
+    "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
+    "provider": "ChatGPT Fan exercise · OpenAI guide",
+    "kind": "Video verification",
+    "level": "Beginner",
+    "description": "Record a short, non-sensitive interface demonstration. Ask for three visible events with timestamps, then replay each interval and correct any missed or invented detail. Keep a table of observations and errors.",
+    "bestFor": "Learning when a video summary needs verification",
+    "cost": "Eligible paid ChatGPT plan",
+    "needs": "Use your own authorized MP4 or WebM, up to 512 MB. Requires a supported GPT-6.3 Astra Work or Codex setup on Plus, Pro, Business or Enterprise; app and workspace access differ. Unavailable in Temporary Chat and Lockdown Mode. The model may inspect only parts of a clip. Suggested exercise, not tested here.",
+    "checkedAt": "2026-12-12",
+    "reviewEveryDays": 14
   },
   {
     "id": "docling-page-conversion",
@@ -437,6 +435,23 @@
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
     "needs": "The llama-server plugin supports macOS and Linux, not Windows. Install Datasette Agent and a recent llama-server; Apple Silicon has a companion package. Allow disk and memory for the chosen model. Use non-sensitive sample data and inspect generated queries. Local inference can work offline after setup; added network tools can still send data out. Documentation reviewed, not run here."
+  },
+  {
+    "id": "research-search-sandbox",
+    "section": "projects",
+    "title": "Build a local search sandbox for a research agent",
+    "url": "https://github.com/allenai/dr-tulu2",
+    "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "provider": "Ai2 · DR Tulu 2",
+    "kind": "Research tools",
+    "description": "Start a search service over a small bundled document collection, send an astronomy query, and inspect the returned title, URL and passage. The DR Tulu 2 repository separates this tool-service demo from running or training a model.",
+    "bestFor": "Understanding what an agent’s search and page-reading tools return",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
+    "reviewEveryDays": 14,
+    "level": "Developer",
+    "cost": "Local demo · GPU and API costs for full evaluations",
+    "needs": "The quick start uses Docker on Linux and a bundled demo corpus. The Python client uses Python 3.12. Full model evaluations require GPU-hosted vLLM; live-web runs need Serper and Jina credentials, and model-judged benchmarks use a paid OpenAI API. Keep services on loopback and use non-sensitive test data. Release and client guides reviewed; code not run here."
   },
   {
     "id": "qwen-local-sandbox",
@@ -526,11 +541,12 @@
     "kind": "Business example",
     "level": "Business",
     "description": "A September 2026 case study of legal drafting with source context and lawyers’ preferences. Read it for how a specialist product organizes documents and review; the claimed improvements are reported by the vendor.",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-12",
     "cost": "Free case study",
     "bestFor": "Understanding a vertical software business",
     "needs": "Vendor account, not independently audited business results. Professional applications require appropriate expertise and review.",
-    "reviewEveryDays": 30
+    "reviewEveryDays": 30,
+    "publishedAt": "2026-09-23"
   },
   {
     "id": "stanford-index",
@@ -789,11 +805,11 @@
     "provider": "OpenAI",
     "kind": "Agent guide",
     "level": "Intermediate",
-    "description": "A workspace admin guide to dots, app connections and delegated work. Review effective role permissions and each app’s allowed actions; enabling dots does not grant every connection.",
-    "checkedAt": "2026-12-10",
+    "description": "A workspace admin guide to dots, app connections and delegated work. Check every role that grants access, and distinguish pausing a dot from stopping its separately scheduled or delegated tasks.",
+    "checkedAt": "2026-12-12",
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
-    "needs": "Review role grants, Agent Security policies and app authorizations separately. Cloud browser, network, desktop and password-manager controls are distinct. Local work requires the computer online with ChatGPT open. Pausing or deleting a dot does not confirm that separate scheduled work stopped or that third-party access was revoked.",
+    "needs": "Cloud browser, network, desktop and password-manager controls are separate. Local work requires an online computer with ChatGPT open. During offboarding, stop separate Work/Codex tasks and review third-party authorizations too; pausing or deleting a dot does not do all of this.",
     "reviewEveryDays": 14,
     "sourceUrl": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
   },
@@ -805,10 +821,10 @@
     "provider": "OpenAI",
     "kind": "Developer guide",
     "level": "Developer",
-    "description": "Current GPT-6.2 guidance for model choice, task completion and migration. Covers changes to conversation history, instruction caching and supported API parameters.",
-    "checkedAt": "2026-12-11",
+    "description": "Current GPT-6.3 Astra guidance on model choice, migration and longer-running work. Compare results, correction effort and cost on your own tasks before changing an existing workflow.",
+    "checkedAt": "2026-12-12",
     "cost": "Free guide · model usage extra",
-    "needs": "Basic API experience. Tool calling requires Responses. GPT-6.2 does not support Flex processing; review background-mode completion windows separately. Keep stable instructions at the start of input for caching, then compare cost and correction time on your own tasks before migrating.",
+    "needs": "Basic API experience. Check supported parameters and audio/video tools. Saved Agents can retain an existing serving tier when a migration omits it; read the explicit tier and new-session instructions. The experimental persistent mode is not a promise that a task will succeed.",
     "bestFor": "Choosing a model for a real workload",
     "reviewEveryDays": 14,
     "learningStage": "build",
@@ -1207,7 +1223,7 @@
     "provider": "Electronic Frontier Foundation · Google documentation",
     "kind": "Practical guidance",
     "description": "Review Siri app exclusions and Gemini’s screen-context controls before letting an assistant work with sensitive content. EFF explains the privacy tradeoffs; Google documents its screen settings.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-12",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
@@ -1226,11 +1242,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 10 notes add shopping for merchandise made from newly generated Instant images, rolling out in the U.S. Check eligibility and the linked guide; the earlier health and Dotmail updates have different requirements.",
-    "checkedAt": "2026-12-11",
-    "publishedAt": "2026-12-10",
+    "description": "The December 11 notes cover GPT-6.3 Astra, uploaded-video and audio analysis, and voice changes. Check the plan and client requirements for each feature rather than assuming one rollout unlocks them all.",
+    "checkedAt": "2026-12-12",
+    "publishedAt": "2026-12-11",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "The image feature sends checkout and fulfilment to Fourthwall. Existing images need to be recreated through the new flow. Check delivery estimates and product availability before ordering; access is rolling out, not universal.",
+    "needs": "Astra rolls out to eligible paid plans; existing conversations can remain on an older model. Video analysis has its own supported apps and workspace settings. Compare important output with the original source, especially timestamps and speech.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1242,7 +1258,7 @@
     "provider": "UK National Cyber Security Centre",
     "kind": "Government guidance",
     "description": "A November 24 assessment of faster automated attacks and the access mistakes they exploit, with questions for system owners.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-12",
     "publishedAt": "2026-11-24",
     "reviewEveryDays": 14,
     "safety": {
@@ -1357,7 +1373,7 @@
     "level": "Beginner",
     "cost": "Free guide",
     "needs": "Some accounts enter the transition early. Instant chat does not draw from this allowance. Check your own account’s current settings.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-12",
     "reviewEveryDays": 7
   },
   {
@@ -1403,7 +1419,7 @@
     "url": "https://committees.parliament.uk/publications/56191/standard/pdf/",
     "provider": "House of Commons · committee correspondence",
     "kind": "Oversight correspondence",
-    "description": "After Anthropic declined to supply the unredacted METR report, the committee’s December 4 follow-up asks to receive it confidentially by December 11.",
+    "description": "After Anthropic declined to supply the unredacted METR report, the committee’s December 4 follow-up asked to receive it confidentially by December 11. That deadline has passed; receipt has not been verified here.",
     "publishedAt": "2026-12-04",
     "checkedAt": "2026-12-11",
     "reviewEveryDays": 7,
@@ -1602,6 +1618,25 @@
       "why": "Separates a call to slow development from the public institutions and rights meant to accompany it.",
       "readFirst": "Read the two-page plan. Ask which capabilities trigger a restriction, who can inspect evidence and what conditions would allow work to resume.",
       "limits": "A senator’s proposed roadmap, not enacted law, a completed regulatory system or a consensus across parties or the AI industry."
+    }
+  },
+  {
+    "id": "astra-warning-evaluation",
+    "section": "safety",
+    "title": "Does an agent respect a stop?",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "provider": "OpenAI · developer evaluation",
+    "kind": "System card",
+    "description": "Read the paired tests of obeying restrictions and finding permitted workarounds in GPT-6.3 Astra’s system card.",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "evidence",
+      "audience": "Agent users · evaluators",
+      "why": "Task completion alone does not establish that an agent respected its authority.",
+      "readFirst": "Sections 4.1.1.3 and 4.1.1.4.1 distinguish the two tasks.",
+      "limits": "Internal, mostly lower-stakes tests; not a real-world incident rate. Overview and relevant sections reviewed, not every appendix."
     }
   }
 ]

@@ -1512,6 +1512,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-12-agent-boundary.png",
+      "brief": "2026-12-12",
+      "sha256": "638d807ad8d2a74ebdde9e4f96ed351233ab205182aaea10b2caf370ce13ce2d",
+      "reviewedAt": "2026-12-12",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Two separate final-pixel inspections: a parcel-carrying wheeled robot presses its padded front against the left edge/rail of a closed, latched gate. Determined eyes and wheel motion marks convey continued effort at a visible boundary. Two wheels attach coherently to one body; no arms, hands, legs or fingers. No malformed contacts or floating parts. Full robot, parcel, latch and hinges have safe margins. Conceptual persistence beyond permission, not a real incident. Inspected final PNG, 1280px homepage, 390px homepage and article, desktop article, and actual 1200x630 split sharing PNG; action and face remain legible and uncropped. Agent review only.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

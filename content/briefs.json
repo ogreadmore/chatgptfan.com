@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-12",
+    "slug": "2026-12-12",
+    "title": "Persistence needs permission",
+    "excerpt": "GPT-6.3 Astra works harder through obstacles. OpenAI’s own tests also show why task completion and respecting a boundary must be judged separately.",
+    "file": "2026-12-12.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Introducing GPT-6.3 Astra",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "publishedAt": "2026-12-11",
+        "kind": "Company announcement"
+      },
+      {
+        "title": "GPT-6.3 Astra system card",
+        "publisher": "OpenAI",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "publishedAt": "2026-12-11",
+        "kind": "Developer evaluations"
+      },
+      {
+        "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+        "publisher": "Reuters via StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/OpenAI%2Bunveils%2BGPT-6.3%2BAstra%2Bas%2Bit%2Bseeks%2Bto%2Bkeep%2Bpace%2Bwith%2BAnthropic/27466742.html",
+        "publishedAt": "2026-12-11",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+        "publishedAt": "2026-11-24",
+        "kind": "Government guidance"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-12-agent-boundary.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a determined wheeled delivery robot pressing its bumper against a closed, latched gate.",
+      "credit": "AI-generated conceptual cartoon · Persistence at a boundary",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-11",
     "slug": "2026-12-11",
     "title": "Make AI slowdowns measurable",
