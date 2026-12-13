@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-13",
+    "slug": "2026-12-13",
+    "title": "Protecting data, interrupting benefits",
+    "excerpt": "A federal data cutoff adds pressure to state unemployment systems. Maryland’s notices show why protecting records and keeping services usable need separate scrutiny.",
+    "file": "2026-12-13.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+        "publisher": "Associated Press via KNOE",
+        "url": "https://www.knoe.com/2026/12/12/social-security-administration-cuts-off-some-computer-connections-states-amid-cyberattacks/",
+        "publishedAt": "2026-12-12",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "BEACON cybersecurity incident FAQs",
+        "publisher": "Maryland Department of Labor",
+        "url": "https://labor.md.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+        "publishedAt": "2026-12-12",
+        "kind": "Official service status"
+      },
+      {
+        "title": "Governor Moore declares state of emergency",
+        "publisher": "Governor of Maryland",
+        "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+        "publishedAt": "2026-12-11",
+        "kind": "Government announcement"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-13-service-access.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a concerned woman waiting at a service counter with a closed, padlocked shutter.",
+      "credit": "AI-generated conceptual cartoon · Waiting for service",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-12",
     "slug": "2026-12-12",
     "title": "Persistence needs permission",

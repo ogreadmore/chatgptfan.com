@@ -1535,6 +1535,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-13-service-access.png",
+      "brief": "2026-12-13",
+      "sha256": "c7b63c5f8792c19a14fbc3cac8555c2b2560acfe5ef34e3a5adbcf74b554d60d",
+      "reviewedAt": "2026-12-13",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Separate inspections of generated final pixels and copied final PNG: one concerned woman waits at a service counter, looking toward a closed rolling shutter. The revised hasp spans the shutter bottom and fixed sill; the padlock restrains that connection. No unattached hardware. Head, neck and two shoulders connect naturally; both arms continue down behind the counter, with zero visible hands, forearms or fingers. No extra limbs. Complete face, shutter, counter and lock have safe margins. A coherent conceptual interruption of service, not an actual claimant or office. Inspected desktop homepage and article, 390px homepage and article, and actual 1200x630 split sharing PNG: face, closed hatch and lock remain clear and uncropped. Initial candidate rejected for a lock mounted only to the moving shutter; it is not used. Agent review only.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
