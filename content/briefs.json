@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-14",
+    "slug": "2026-12-14",
+    "title": "Who gets to test the locks?",
+    "excerpt": "Cryptographers want controlled access to advanced AI models. Their appeal raises a practical question: how can safeguards leave room for independent security research?",
+    "file": "2026-12-14.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "A Statement from Cryptography Researchers",
+        "publisher": "Cryptography researchers · open letter",
+        "url": "https://cryptography-letter.ai/",
+        "publishedAt": "2026-12-11",
+        "kind": "Research-community proposal"
+      },
+      {
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "publisher": "Anthropic",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "publishedAt": "2026-12-08",
+        "kind": "Company policy"
+      },
+      {
+        "title": "Joint statement on recent advances in cryptography",
+        "publisher": "Anthropic and OpenAI",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "publishedAt": "2026-12-05",
+        "kind": "Company statement"
+      },
+      {
+        "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+        "publisher": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+        "publishedAt": "2026-12-11",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-14-cryptography-review.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a focused researcher examining a padlock through a stand-mounted magnifying glass.",
+      "credit": "AI-generated conceptual cartoon · Examining the lock",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-13",
     "slug": "2026-12-13",
     "title": "Protecting data, interrupting benefits",

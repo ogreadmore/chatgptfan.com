@@ -168,7 +168,7 @@
     "kind": "Learning path",
     "level": "Beginner",
     "description": "A beginner learning path with seven modules covering core AI concepts, generative AI and agents, language, speech, vision, information extraction, and retrieval-augmented generation. Assumes basic computing and math knowledge.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-14",
     "cost": "Free learning material",
     "bestFor": "Technical beginners who want a guided AI overview",
     "reviewEveryDays": 30,
@@ -200,7 +200,7 @@
     "kind": "Code & guides",
     "level": "Developer",
     "description": "Practical examples and guides for building with the OpenAI API. Start with a use case and work through the accompanying code.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-14",
     "cost": "Free examples · API usage extra",
     "bestFor": "Finding an implementation pattern",
     "needs": "Coding experience; examples are mostly Python. API examples require an OpenAI account, API key and any billed model usage.",
@@ -418,6 +418,22 @@
     "level": "Intermediate",
     "cost": "Open weights · local compute or hosted service",
     "needs": "The 500M model card provides a Python, CUDA and Transformers 5.23+ quick start; the release also links Apple-silicon options. Render PDF pages to images first. Use its exact task prompts: this converter is not a general question-answering model. Published speed measurements use an H100 80 GB setup, not a laptop benchmark or minimum-memory requirement. Documentation reviewed; conversion not run here."
+  },
+  {
+    "id": "record-browser-walkthrough",
+    "section": "projects",
+    "title": "Record a repeatable browser walkthrough",
+    "url": "https://shot-scraper.datasette.io/en/stable/video.html",
+    "sourceUrl": "https://shot-scraper.datasette.io/en/stable/installation.html",
+    "provider": "Simon Willison · shot-scraper",
+    "kind": "Browser recording",
+    "level": "Intermediate",
+    "description": "Write a short YAML storyboard that opens a demo page, performs a few actions and records a WebM. Compare the recording with the intended steps before sharing it. An agent can draft the storyboard; you decide what it may execute.",
+    "bestFor": "Showing and reviewing a small web project",
+    "checkedAt": "2026-12-14",
+    "reviewEveryDays": 30,
+    "cost": "Free documentation · Local setup",
+    "needs": "Requires Python/pip and shot-scraper’s Playwright browser installation; MP4 conversion also needs ffmpeg. Storyboards can run shell, Python and page code: inspect them first and use a disposable demo without private data or signed-in accounts. Documentation reviewed; exercise not executed here."
   },
   {
     "id": "datasette-analysis",
@@ -807,10 +823,10 @@
     "kind": "Agent guide",
     "level": "Intermediate",
     "description": "A workspace admin guide to dots, app connections and delegated work. Check every role that grants access, and distinguish pausing a dot from stopping its separately scheduled or delegated tasks.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-14",
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
-    "needs": "Cloud browser, network, desktop and password-manager controls are separate. Local work requires an online computer with ChatGPT open. During offboarding, stop separate Work/Codex tasks and review third-party authorizations too; pausing or deleting a dot does not do all of this.",
+    "needs": "Cloud browser, network, desktop and password-manager controls are separate. Cloud work does not automatically inherit your local VPN, browser sign-ins or device policies. Local work requires an online computer with ChatGPT open. During offboarding, stop separate Work/Codex tasks and review third-party authorizations; pausing a dot does not do all of this.",
     "reviewEveryDays": 14,
     "sourceUrl": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
   },
@@ -1076,17 +1092,18 @@
   {
     "id": "images-first-edit",
     "section": "learn",
-    "title": "Make your first image edit in ChatGPT",
-    "url": "https://www.youtube.com/watch?v=CrrpfvbNyMw",
-    "provider": "OpenAI",
-    "kind": "Video walkthrough",
+    "title": "Make a precise image edit",
+    "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+    "provider": "OpenAI Help Center",
+    "kind": "Editing guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "Watch three ways to start: describe a new picture, refine it in conversation, or edit a photo. Try changing one detail at a time so you can see what else changes.",
-    "cost": "Free to watch · product limits vary",
+    "description": "Open an image, identify one detail and describe the change. The current guide covers web comments and mobile editing. Compare the whole result with the original: an edit can change more than the selected area.",
+    "cost": "Free guide · Image limits vary by plan",
     "bestFor": "Making one deliberate visual change",
-    "checkedAt": "2026-11-12",
-    "reviewEveryDays": 30
+    "checkedAt": "2026-12-14",
+    "reviewEveryDays": 30,
+    "needs": "Use an image you may edit. Workspace permissions can limit access. Review the final image for unintended changes; a precise prompt does not guarantee a precise result."
   },
   {
     "id": "paris-ai-declaration",
@@ -1374,7 +1391,7 @@
     "level": "Beginner",
     "cost": "Free guide",
     "needs": "Some accounts enter the transition early. Instant chat does not draw from this allowance. Check your own account’s current settings.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-14",
     "reviewEveryDays": 7
   },
   {
@@ -1638,6 +1655,25 @@
       "why": "Task completion alone does not establish that an agent respected its authority.",
       "readFirst": "Sections 4.1.1.3 and 4.1.1.4.1 distinguish the two tasks.",
       "limits": "Internal, mostly lower-stakes tests; not a real-world incident rate. Overview and relevant sections reviewed, not every appendix."
+    }
+  },
+  {
+    "id": "cryptography-research-access",
+    "section": "safety",
+    "title": "Examine the case for controlled research access",
+    "url": "https://cryptography-letter.ai/",
+    "provider": "Cryptography researchers · open letter",
+    "kind": "Research-community proposal",
+    "description": "Researchers ask OpenAI and Anthropic for advanced-model access with narrow safeguards. Read their case for enabling defensive research alongside restrictions on misuse.",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-14",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "policy",
+      "audience": "Readers evaluating independent AI scrutiny",
+      "why": "Makes access to evidence a concrete governance question.",
+      "readFirst": "Compare the requested access with the labs’ published policies.",
+      "limits": "Signers act personally, not for their employers. An advocacy statement, not proof that a particular access scheme is safe or that encryption has failed."
     }
   }
 ]

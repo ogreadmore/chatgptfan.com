@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-14",
   "items": [
     {
       "accountId": "sama",
@@ -8,7 +8,7 @@
       "summary": "Sam Altman promotes GPT-6.3 Astra’s release. OpenAI’s announcement describes higher usage allowances for several paid plans. This is an executive’s launch reaction, not independent validation of performance or safety.",
       "publishedAt": "2026-12-11",
       "coveredAt": "2026-12-12",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-12",
       "sourceName": "Public post archive · cross-checked with OpenAI’s launch and safety disclosures"
     },
@@ -19,7 +19,7 @@
       "summary": "OpenAI shares its study of a July sample of ChatGPT and Codex queries. The company’s summary distinguishes typical and average use and excludes training and infrastructure construction from the headline measures. These figures do not establish its total footprint or local community impacts.",
       "publishedAt": "2026-12-09",
       "coveredAt": "2026-12-10",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-10",
       "sourceName": "Public post archive · cross-checked with OpenAI’s study summary"
     },
@@ -30,7 +30,7 @@
       "summary": "The ChatGPT account announces Dotmail. OpenAI’s guide says a dot can reply to people you include in To or Cc, sometimes without another approval. Forward only to the dot when you want a private draft. This is a product announcement, not an independently tested workflow.",
       "publishedAt": "2026-12-08",
       "coveredAt": "2026-12-09",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
       "sourceName": "9to5Mac embedded announcement · cross-checked with OpenAI’s email guide"
     },
@@ -41,7 +41,7 @@
       "summary": "OpenAI links its December 5 statement with Anthropic. The labs say their findings do not affect NIST’s post-quantum standards and are not an immediate public threat; methods remain undisclosed. This is the companies’ account, not an independent technical review.",
       "publishedAt": "2026-12-05",
       "coveredAt": "2026-12-08",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
       "sourceName": "Public post archive · cross-checked with the original joint statement"
     },
@@ -74,7 +74,7 @@
       "summary": "OpenAI announces expanded sales, marketing and revenue workflows through its Salesforce plugin. Access depends on the workspace; the company says existing permissions and required approvals still apply. A company announcement, not an independently tested deployment.",
       "publishedAt": "2026-12-02",
       "coveredAt": "2026-12-03",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-03",
       "sourceName": "Public post archive · checked against OpenAI’s partnership announcement"
     },
@@ -85,7 +85,7 @@
       "summary": "OpenAI calls for shared capability thresholds and evolving limits on superintelligence. The statement is a company proposal, not an agreed industry standard or evidence that an enforcement system is operating.",
       "publishedAt": "2026-11-30",
       "coveredAt": "2026-12-01",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-11-30",
       "sourceName": "Public post archive · cross-checked against OpenAI’s original statement"
     },

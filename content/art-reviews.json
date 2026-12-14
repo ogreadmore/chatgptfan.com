@@ -1558,6 +1558,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-14-cryptography-review.png",
+      "brief": "2026-12-14",
+      "sha256": "7b7c0e802776fa56e6d926bf4ec66fb3f79ed9c292c3032e63000ed57395d3d7",
+      "reviewedAt": "2026-12-14",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Generated candidate and copied final PNG inspected separately. One focused researcher leans toward a single padlock resting on a bench behind a stand-mounted magnifier. The lens is connected through a joint and upright to its bench base; the same lock continues below the lens rim. No separate floating or duplicate lock. Natural head, neck and two shoulders; arms disappear behind the bench, with zero visible hands, fingers or forearms. Complete face, lock and stand have safe margins. A conceptual depiction of examining security, not a real researcher or claim of broken encryption. Desktop homepage/article, 390px homepage/article and actual 1200x630 split sharing PNG inspected: gaze, lock and stand remain readable with no awkward crop. Initial candidate rejected for a disconnected duplicate lock in the lens. Agent review, not owner approval.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
