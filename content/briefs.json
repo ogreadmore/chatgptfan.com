@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-15",
+    "slug": "2026-12-15",
+    "title": "When a voice command becomes a computer action",
+    "excerpt": "Skydive brings live computer control to eligible Mac users. Learn the difference between taking over, stopping an action and ending background listening.",
+    "file": "2026-12-15.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Meet Skydive",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive/",
+        "publishedAt": "2026-12-14",
+        "kind": "Company announcement"
+      },
+      {
+        "title": "Skydive",
+        "publisher": "ChatGPT Learn",
+        "url": "https://learn.chatgpt.com/docs/features/skydive",
+        "kind": "Operating guide"
+      },
+      {
+        "title": "Understanding ChatGPT and Codex shared usage limits",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+        "kind": "Usage documentation"
+      },
+      {
+        "title": "The AI tool that finally lets computers speak human",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+        "publishedAt": "2026-12-14",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Meet the new Gemini agent, built to stay steps ahead",
+        "publisher": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "publishedAt": "2026-12-14",
+        "kind": "Company announcement"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-15-voice-computer.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Conceptual cartoon of a woman speaking into a desk microphone as a cursor finishes drawing a sunflower on her monitor; the mouse sits unused.",
+      "credit": "AI-generated conceptual cartoon · Drawing by voice",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-14",
     "slug": "2026-12-14",
     "title": "Who gets to test the locks?",

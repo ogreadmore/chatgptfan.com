@@ -1581,6 +1581,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-15-voice-computer.png",
+      "brief": "2026-12-15",
+      "sha256": "b6602da7d8b74559be667f91bbb7fd4a2f12075ea3807bd027be3591e9ec5019",
+      "reviewedAt": "2026-12-15",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Two separate final-pixel inspections: one woman speaks toward a desk-mounted microphone while watching a monitor. Sound marks connect the speech to the microphone; a visible pointer touches the end of a curved green sunflower stem on the screen, while the mouse is unused. The coherent action is drawing by voice, a conceptual illustration rather than an actual Skydive interface or reported demonstration. One complete head, neck, torso and two naturally connected shoulders; both arms descend out of sight behind the desk. Zero visible hands, fingers or forearms; no extra or detached limbs. Face, microphone joint and stand, monitor base and mouse are coherent. Complete head and meaningful props remain inside the frame. Desktop homepage/article, 390px mobile homepage/article and actual 1200x630 split sharing card inspected: readable action and expression, no harmful crop or text overlap. One candidate. Agent reviewed, not owner approved.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

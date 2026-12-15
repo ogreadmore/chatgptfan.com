@@ -1,8 +1,8 @@
 {
-  "reviewedAt": "2026-12-14",
+  "reviewedAt": "2026-12-15",
   "resources": [
     "academy",
-    "dotmail-recipient-control",
+    "skydive-controls",
     "wharton-gail",
     "shared-usage-allowance",
     "gpt6-model-guide",
@@ -31,12 +31,12 @@
     "ai-now"
   ],
   "social": [
+    "https://x.com/gdb/status/2132558714838389209",
     "https://x.com/OpenAI/status/2130769873542205743",
     "https://x.com/ChatGPT/status/2130424188087533570",
     "https://x.com/OpenAI/status/2129265016436334731",
     "https://x.com/sama/status/2131470192236515461",
-    "https://x.com/OpenAI/status/2128235894683648028",
-    "https://x.com/OpenAI/status/2127474840118702200"
+    "https://x.com/OpenAI/status/2128235894683648028"
   ],
   "excludeNewsUrls": [
     "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
@@ -666,10 +666,17 @@
     "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
     "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
-    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+    "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "https://openai.com/index/meet-skydive",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+    "https://www.youtube.com/watch?v=suIHOhNhgao",
     "https://www.youtube.com/watch?v=jvSoHC_Phfg",
     "https://www.youtube.com/watch?v=i5L_-FbDGIc",
     "https://www.youtube.com/watch?v=2JThQ9PPw7s",

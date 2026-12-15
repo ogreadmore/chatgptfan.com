@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2132558714838389209",
+      "title": "Brockman introduces live computer control",
+      "summary": "Greg Brockman describes Skydive as fast, real-time computer use and praises early testing. This is an executive’s launch reaction; the operating guide is the place to check controls and eligibility.",
+      "publishedAt": "2026-12-14",
+      "coveredAt": "2026-12-15",
+      "checkedAt": "2026-12-15",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-14",
+      "sourceName": "Public post archive · cross-checked with OpenAI’s Skydive documentation"
+    },
     {
       "accountId": "sama",
       "url": "https://x.com/sama/status/2131470192236515461",
@@ -119,16 +130,6 @@
       "checkedAt": "2026-11-24",
       "sourceUrl": "https://openai.com/index/introducing-shirudo/",
       "sourceName": "OpenAI · announcement; post checked through public archive"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2124922133545714160",
-      "title": "OpenWorks offers local help through a U.S. pilot",
-      "summary": "OpenAI invites independent small businesses and local AI practitioners to apply. The pilot has eligibility and location limits; a partner stipend is a maximum offer, not guaranteed income.",
-      "coveredAt": "2026-11-23",
-      "checkedAt": "2026-11-24",
-      "sourceUrl": "https://help.openai.com/en/articles/20001724-how-to-apply-to-openworks-and-follow-up-on-your-application",
-      "sourceName": "OpenAI · program requirements; post checked through public archive"
     }
   ]
 }
