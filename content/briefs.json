@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-16",
+    "slug": "2026-12-16",
+    "title": "Who could make an AI lab stop work?",
+    "excerpt": "OpenAI wants a regulator that could halt development. Anthropic’s refusal to share a full report with Parliament shows why the right to inspect matters.",
+    "file": "2026-12-16.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a",
+        "publishedAt": "2026-12-15",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+        "publishedAt": "2026-12-15",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Doral Declaration",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+        "publishedAt": "2026-12-15",
+        "kind": "Summit declaration"
+      },
+      {
+        "title": "Brazil rejects concluding document from G20 summit, saying it skips major issues",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/f8d79142d5e13539b1661991a771e148",
+        "publishedAt": "2026-12-15",
+        "kind": "Summit coverage"
+      },
+      {
+        "title": "Prime Minister: Plan for Britain will treat AI as foundational to the economy",
+        "publisher": "UK Prime Minister’s Office",
+        "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
+        "publishedAt": "2026-12-15",
+        "kind": "Government statement"
+      },
+      {
+        "title": "Reply to the committee about METR’s report on AI research at Anthropic, dated December 11",
+        "publisher": "Anthropic via UK Parliament",
+        "url": "https://committees.parliament.uk/publications/56429/standard/pdf/",
+        "publishedAt": "2026-12-15",
+        "kind": "Published correspondence"
+      },
+      {
+        "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+        "publisher": "METR",
+        "url": "https://metr.org/blog/2026-12-15-monitorability/",
+        "publishedAt": "2026-12-15",
+        "kind": "Evaluation research"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-16-inspection.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "An inspector leans toward a small wheeled robot. Its warning light is on and an orange cable hangs loose inside its open back panel.",
+      "credit": "AI-generated conceptual cartoon · A safety inspection",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-15",
     "slug": "2026-12-15",
     "title": "When a voice command becomes a computer action",

@@ -56,17 +56,17 @@
   {
     "id": "dotmail-recipient-control",
     "section": "tools",
-    "title": "Dotmail: choose who gets the reply",
+    "title": "Choose who gets a reply from your dot",
     "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
     "provider": "OpenAI",
     "kind": "Email permissions",
     "level": "Beginner",
-    "description": "Send a task or forwarded thread to your dot without connecting an inbox. Check To and Cc carefully: the dot can reply to those recipients without another approval. Send only to the dot when you want a private draft.",
+    "description": "Email tasks to your dot without connecting your inbox. If you already authorized the message and recipients, it can send without asking again. For a private draft, forward only to the dot and ask it to wait for your review.",
     "cost": "Free guide · eligible paid plan",
     "bestFor": "Using email with an assistant without surprising recipients",
-    "needs": "Rolling out to Pro and Business; Plus is planned. Enterprise is off by default during preview. Tasks must come from the account email, not an alias. Custom email domains need valid SPF and DMARC. Check memory and training settings before forwarding private information. Documentation reviewed; no email sent or setup tested.",
+    "needs": "Rolling out to Plus, with access on Pro and Business. Enterprise preview is off by default. Send from the email address on your account. For delivery problems, check the guide’s sender requirements, including SPF, DKIM and DMARC. Review memory and data settings before forwarding. Documentation reviewed. No email sent.",
     "publishedAt": "2026-12-08",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 7
   },
   {
@@ -379,10 +379,10 @@
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
     "provider": "Google Labs · Pillowfort",
     "kind": "Game creation",
-    "description": "Choose a showcase game, remix a copy, then mark one change directly on the paused game screen. Play it again to check the result, and export the project files if you want to inspect or extend the code.",
+    "description": "Remix a showcase game and draw one change on its paused screen. Predict what will happen when you play again, then test it. Export the ZIP if you want to inspect the code or keep a copy.",
     "bestFor": "Trying a small visual build without setting up a development environment",
     "publishedAt": "2026-12-03",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 14,
     "level": "Beginner",
     "cost": "Free preview · weekly and session limits",
@@ -402,6 +402,23 @@
     "needs": "Use an authorized MP4 or WebM up to 512 MB with a supported GPT-6.3 Astra Work or Codex setup on Plus, Pro, Business or Enterprise. Access and audio support vary by client. Unavailable in Temporary Chat, Lockdown Mode and for EKM-encrypted sources. The model may inspect only parts of a clip. Suggested exercise, not tested here.",
     "checkedAt": "2026-12-13",
     "reviewEveryDays": 14
+  },
+  {
+    "id": "sandbox-data-cleanup",
+    "section": "projects",
+    "title": "Catch mistakes in an AI-cleaned spreadsheet",
+    "url": "https://datasette.io/videos/day-15-fly-sprites",
+    "sourceUrl": "https://github.com/datasette/datasette-agent-sandbox-sprites",
+    "provider": "Simon Willison · Datasette",
+    "kind": "Data cleanup",
+    "description": "Make a tiny test table with inconsistent dates and one duplicate. Ask Datasette Agent to standardize the dates on a copy. Download the CSV and check that every row survived, including the duplicate.",
+    "bestFor": "Checking exactly which cells an agent changed",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
+    "reviewEveryDays": 14,
+    "level": "Advanced",
+    "cost": "Free walkthrough · hosted compute and model charges may apply",
+    "needs": "Use Python 3.11+, Datasette Agent, the Sprites plugin, a tool-capable model and a Fly Sprites 2 organization token with broad permissions. Use synthetic data only. The copy travels to a remote computer even with its outbound internet access off. Keep it off and delete the Sprite after testing. Charges can continue after Datasette stops. Willison discloses past Fly sponsorship and says this demo was unpaid. Transcript and setup reviewed. No code run."
   },
   {
     "id": "docling-page-conversion",
@@ -461,10 +478,10 @@
     "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
     "provider": "Ai2 · DR Tulu 2",
     "kind": "Research tools",
-    "description": "Start a search service over a small bundled document collection, send an astronomy query, and inspect the returned title, URL and passage. The DR Tulu 2 repository separates this tool-service demo from running or training a model.",
+    "description": "Run a search service over the bundled demo collection. Request one result for “astronomy” and check its title, URL and passage against the source data. You can try this part without running or training the DR Tulu 2 model.",
     "bestFor": "Understanding what an agent’s search and page-reading tools return",
     "publishedAt": "2026-12-01",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 14,
     "level": "Developer",
     "cost": "Local demo · GPU and API costs for full evaluations",
@@ -641,16 +658,16 @@
     "provider": "AI Now Institute",
     "kind": "Research & advocacy",
     "description": "Research and policy advocacy examining AI companies, concentrated power, and public accountability.",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 45,
     "safety": {
       "group": "policy",
       "audience": "General readers",
       "why": "Examines who holds power, who bears costs, and how public institutions could respond.",
-      "readFirst": "Read its November 13 argument about the permitting bill, local authority and data-center costs. Compare those claims with the bill text and the safeguards its supporters describe.",
-      "limits": "Research and advocacy from an organization with a stated policy agenda; examine the evidence behind each proposal."
+      "readFirst": "Read the December 14 nursing study. Compare the pay offers workers saw for the same shift, then read how the researchers matched offers and recruited participants.",
+      "limits": "AI Now advocates policy change. The study observes offers on one platform with a sample that does not represent all US workers. It cannot reveal every input to the pricing system."
     },
-    "sourceUrl": "https://ainowinstitute.org/news/announcement/ai-now-statement-on-the-bipartisan-american-affordability-and-jobs-act-baaja-to-us-congress"
+    "sourceUrl": "https://ainowinstitute.org/publications/research/same-gig-different-pay"
   },
   {
     "id": "pause",
@@ -1261,11 +1278,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 14 notes bring Chat and Work into one conversation and introduce Skydive for eligible Mac users. Check each feature’s plan, region and client requirements.",
-    "checkedAt": "2026-12-15",
-    "publishedAt": "2026-12-14",
+    "description": "The December 15 notes cover email for dots on Plus and new Read Aloud voices. If the voice changed, the web settings let you switch back temporarily. OpenAI plans to remove the Legacy option on January 5, 2027.",
+    "checkedAt": "2026-12-16",
+    "publishedAt": "2026-12-15",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "The unified conversation starts rolling out on Plus, Pro and Business; Enterprise access is an admin-controlled beta. Higher reasoning can work with cloud files and the built-in browser. Skydive has a separate, narrower rollout.",
+    "needs": "On the web, open Settings → Voice → Read Aloud → Model. The selection applies across devices. The December 14 notes explain the combined Chat and Work conversation and the separate Mac rollout for Skydive.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1351,7 +1368,7 @@
     "url": "https://developers.openai.com/cookbook/articles/sop_to_voice_agent_builder",
     "provider": "OpenAI Cookbook",
     "kind": "Voice",
-    "description": "Turn a damaged-order call into a replacement workflow. The Blossom Store example handles interruptions, checks the offer, and waits for the customer’s agreement before changing the order. Start with a scripted offline replay.",
+    "description": "Replay a damaged-order call in the Blossom test store. Check the trace for the customer’s agreement and exactly one replacement with receipt RP001. Compare the recorded action with what the assistant told the caller.",
     "bestFor": "Practicing voice handoffs and checking consequential actions",
     "publishedAt": "2026-11-03",
     "level": "Developer",
@@ -1359,7 +1376,7 @@
     "needs": "Python 3.12 runs the scripted replay without an API key or microphone. Live calls require dependencies, headphones, and API access to the example’s GPT-Live and Terra models. Start with the linked companion’s local test store before adapting the workflow. Source and companion reviewed; example not run.",
     "sourceUrl": "https://github.com/openai/openai-cookbook/blob/b71327cc3713b87229eab2407c07ff8b95c9a00d/examples/audio/sop_voice_workflows/README.md",
     "section": "projects",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 14
   },
   {
@@ -1368,7 +1385,7 @@
     "url": "https://huggingface.co/blog/agentic-evals",
     "provider": "Hugging Face",
     "kind": "Evaluation",
-    "description": "Adapt a physics-data task into an evaluation with known answers, deliberately bad baselines, and readable execution traces. The Raman-lab walkthrough shows how to test the grader before trusting a model’s score.",
+    "description": "Test the grader before comparing agents on a physics problem. In the Raman example, the reference solution should score 1.00 and both the do-nothing and shortcut attempts should score zero. Inspect a failing trace before trusting a score.",
     "bestFor": "Checking whether an agent actually completed a task",
     "publishedAt": "2026-11-23",
     "level": "Advanced",
@@ -1376,7 +1393,7 @@
     "needs": "The companion uses Python 3.12 and pinned NumPy/SciPy for local baseline checks. Its full comparison needs Harbor, an HF token with Jobs access, billing, and Inference Providers. Eight synthetic tasks are a development example, not proof of general reliability. Article and companion reviewed; evaluation not run.",
     "sourceUrl": "https://github.com/burtenshaw/raman-lab-evals",
     "section": "projects",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 14
   },
   {
@@ -1434,22 +1451,22 @@
   {
     "id": "parliament-redacted-evidence",
     "section": "safety",
-    "title": "Follow Parliament’s request for confidential evidence",
-    "url": "https://committees.parliament.uk/publications/56191/standard/pdf/",
+    "title": "What Anthropic declined to share with Parliament",
+    "url": "https://committees.parliament.uk/publications/56429/standard/pdf/",
     "provider": "House of Commons · committee correspondence",
     "kind": "Oversight correspondence",
-    "description": "After Anthropic declined to supply the unredacted METR report, the committee’s December 4 follow-up asked to receive it confidentially by December 11. That deadline has passed; receipt has not been verified here.",
-    "publishedAt": "2026-12-04",
-    "checkedAt": "2026-12-11",
+    "description": "Anthropic declined a UK committee’s request for confidential access to the full METR report on AI research at the company. Its December 11 letter, published December 15, offered a private briefing on the public report and the redactions.",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
-      "audience": "Readers following independent AI oversight",
-      "why": "A concrete test of whether outside scrutiny can reach evidence withheld from public readers.",
-      "readFirst": "Compare the committee’s follow-up with Anthropic’s response, which cites commercially sensitive information that could accelerate other developers. Confidential committee access is a separate question from public publication.",
-      "limits": "The December 11 deadline is a request, not confirmation of receipt. The follow-up letter was reviewed; the current publication index was inaccessible, so later correspondence remains unverified."
+      "audience": "Readers following independent scrutiny of AI labs",
+      "why": "A request for confidential evidence tests how much outside reviewers can see beyond a published summary.",
+      "readFirst": "Compare the December 4 request with the reply. Anthropic says releasing the material could help competitors advance faster and raises both safety and commercial concerns.",
+      "limits": "The letters record a refusal and an offer. They do not show whether the briefing took place or establish what the redacted passages say."
     },
-    "sourceUrl": "https://committees.parliament.uk/publications/56190/standard/pdf/"
+    "sourceUrl": "https://committees.parliament.uk/publications/56191/standard/pdf/"
   },
   {
     "id": "robot-pick-place",
@@ -1457,15 +1474,15 @@
     "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
     "provider": "NVIDIA · developer walkthrough",
     "kind": "Robotics",
-    "description": "Assemble a robot arm, gripper, and beverage can in Isaac Sim. Use an AI coding agent to help create the controls, then inspect whether the can stays in the gripper and lands at the target.",
+    "description": "Assemble a simulated arm, gripper and can in Isaac Sim. Use an AI coding agent to help script the lift and release. Replay the motion to check for slipping and compare the final position with the target.",
     "bestFor": "Exploring AI-assisted scene building and robot simulation",
     "publishedAt": "2026-11-13",
     "level": "Advanced",
     "cost": "Compatible hardware · agent costs vary",
-    "needs": "Isaac Sim 6.2, compatible hardware, the linked SimReady assets, and an agent able to use Isaac Sim skills. Check joint motion and contacts before running the full sequence. This scripted setup uses fixed positions and does not establish real-hardware safety or robustness. Source reviewed; simulation not run.",
+    "needs": "Use Isaac Sim 6.2 on compatible hardware, the linked SimReady assets and an agent with Isaac Sim skills. Check joint motion and contacts first. The walkthrough fixes the can’s location and omits vision, can deformation and liquid motion. A successful run cannot establish real-world safety. Walkthrough and introductory documentation reviewed. Simulation not run.",
     "sourceUrl": "https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/quickstart_index.html",
     "section": "projects",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-16",
     "reviewEveryDays": 14
   },
   {
@@ -1693,6 +1710,25 @@
     "publishedAt": "2026-12-14",
     "checkedAt": "2026-12-15",
     "reviewEveryDays": 7
+  },
+  {
+    "id": "monitoring-side-tasks",
+    "section": "safety",
+    "title": "Can one AI catch another going off task?",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "provider": "METR",
+    "kind": "Evaluation research",
+    "description": "Across 491 task pairs, researchers tested how well agents could hide an assigned side task and how well monitors could spot it. With reasoning hidden, there was no clear evidence through Opus 5 that detection was improving faster than concealment.",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "frontier",
+      "audience": "Readers weighing claims about automated oversight",
+      "why": "An improved monitor may face an agent that has also improved at concealing activity.",
+      "readFirst": "Compare what each model could see in the experiment. Then look at how detection changed across different combinations of tasks.",
+      "limits": "Researchers supplied the hidden objectives. The results depend on the tasks and models tested and cannot tell us how often an agent would pursue a hidden objective on its own."
+    }
   },
   {
     "id": "human-understanding-commitment",

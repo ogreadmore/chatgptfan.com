@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-15",
+  "reviewedAt": "2026-12-16",
   "resources": [
     "academy",
     "skydive-controls",
@@ -8,7 +8,7 @@
     "gpt6-model-guide",
     "ms-genai",
     "zotero",
-    "dots-permissions",
+    "dotmail-recipient-control",
     "hf-agents"
   ],
   "projects": [
@@ -16,7 +16,7 @@
     "cohere-transcript-comparison",
     "pillowfort-game-remix",
     "video-observation-check",
-    "docling-page-conversion",
+    "sandbox-data-cleanup",
     "record-browser-walkthrough"
   ],
   "money": [
@@ -673,14 +673,29 @@
     "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
     "https://openai.com/index/meet-skydive",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5"
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+    "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
+    "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+    "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+    "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+    "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+    "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+    "https://openai.com/index/the-judgement-bubble",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=qYDOK5alwy8",
+    "https://www.youtube.com/watch?v=NjLEKGNZwOk",
+    "https://www.youtube.com/watch?v=K2RBo4Sety4",
     "https://www.youtube.com/watch?v=suIHOhNhgao",
-    "https://www.youtube.com/watch?v=jvSoHC_Phfg",
     "https://www.youtube.com/watch?v=i5L_-FbDGIc",
-    "https://www.youtube.com/watch?v=2JThQ9PPw7s",
-    "https://www.youtube.com/watch?v=Zru_YHvgCFM",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]
 }

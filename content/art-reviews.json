@@ -1604,6 +1604,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-16-inspection.png",
+      "brief": "2026-12-16",
+      "sha256": "519dfd54badaae0d85a89996830100b52023c74a695bfd60134cb397a8430aba",
+      "reviewedAt": "2026-12-16",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A woman in glasses leans in to inspect a stationary wheeled robot. A red beacon draws attention to its open hatch, where the orange lead loops from a fitting to a loose end beside an empty socket. Seeing inside the machine makes the question of an inspector’s access concrete. One complete head, coherent eyes, glasses, ear, jaw and neck. Two shoulders connect to the same torso, both upper sleeves disappear behind the workbench and no lower limbs, forearms, hands or fingers appear. Robot has wheels and a hinged door, no arms. Two full PNG passes and the revised 1280px and 390px home and article layouts plus actual 1200×630 sharing card preserve the head, warning lamp, wiring and hatch. No captions on the art or confusing overlaps. Second candidate after revising the gaze. Conceptual illustration reviewed by the agent.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

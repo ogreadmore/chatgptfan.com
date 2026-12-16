@@ -233,7 +233,8 @@
     "description": "Technical alignment arguments and discussion from researchers.",
     "notes": "Posts are not automatically peer-reviewed or representative of a scientific consensus.",
     "maxItems": 10,
-    "reviewedAt": "2026-09-18"
+    "maxBytes": 6000000,
+    "reviewedAt": "2026-12-16"
   },
   {
     "id": "status",
