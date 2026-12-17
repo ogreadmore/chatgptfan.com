@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2132580140375040288",
+      "title": "Steve Way describes trying Skydive",
+      "summary": "OpenAI shares Steve Way’s account of trying computer control in ChatGPT. He describes regaining an ability he thought he had lost. His experience is personal, and accessibility needs vary.",
+      "publishedAt": "2026-12-14",
+      "coveredAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-16",
+      "sourceName": "OpenAI on X · also in the December 16 public archive"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2132558714838389209",
@@ -120,16 +131,6 @@
       "sourceName": "OpenAI · original public post",
       "publishedAt": "2026-11-24",
       "coveredAt": "2026-11-24"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2124980590717911527",
-      "title": "A temporary shield while a Linux patch is prepared",
-      "summary": "OpenAI announces Shirudo with Cisco. Operators test and approve temporary protections for running Linux services; the company’s demonstration is not evidence that every workload is protected.",
-      "coveredAt": "2026-11-23",
-      "checkedAt": "2026-11-24",
-      "sourceUrl": "https://openai.com/index/introducing-shirudo/",
-      "sourceName": "OpenAI · announcement; post checked through public archive"
     }
   ]
 }

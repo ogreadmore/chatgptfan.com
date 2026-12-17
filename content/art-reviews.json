@@ -1627,6 +1627,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-17-gavel.png",
+      "brief": "2026-12-17",
+      "sha256": "3abd063a77d2d3f99ee4b1a4d4f3c6150d644243f0d22e0e88685791dcf08a41",
+      "reviewedAt": "2026-12-17",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "An orange race car is braking just short of a wooden gavel. The skid lines and smoke trail behind the rear wheel. The startled robot looks right toward the obstacle. The car still has a gap to the block, so the cartoon poses a possible court intervention in the AI race. One metal head inside the cockpit and two aligned eyes. No exposed body, arms, legs, hands or fingers. Two near wheels and a partly hidden far front wheel attach to the chassis. The gavel rests on its base and its handle runs out of frame. Two inspections of the final PNG and checks of the 1280px and 390px home and article presentations and 1200×630 card preserve the action, with no confusing overlaps, text in the art or stray limbs. Agent review of the first candidate.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

@@ -347,12 +347,29 @@
     "provider": "ChatGPT Fan exercise · official migration notices",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "Anything’s listed December 11 editor cutoff has passed; hosting ends January 4 and exports end March 4. Export an existing app and restore a separate test copy, checking records and a complete user journey before moving the live service.",
+    "description": "Moving an Anything domain to your own name.com account? Request it by December 21. Hosting ends January 4 and exports close March 4. Restore an export in a test environment and check records and one complete user journey before switching hosts.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-17",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
     "needs": "Existing Anything users: check the dated notice. Domain transfers to your own name.com account must be requested by December 21; transfers to another registrar should start by December 28 and require a domain at least 60 days old. Keep exports private, use test data and payment test mode, and test authentication and integrations; get developer help where needed. Release Stripe only after the replacement app works. Suggested exercise; migration not executed here."
+  },
+  {
+    "id": "weather-ensemble",
+    "section": "projects",
+    "title": "Map where eight wind forecasts disagree",
+    "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+    "sourceUrl": "https://huggingface.co/weathernext-community/weathernext2-mini",
+    "provider": "Hugging Face",
+    "kind": "Weather modeling",
+    "level": "Advanced",
+    "description": "Start eight forecasts from the same October 2024 weather data. Plot wind speeds six hours later and circle a region where the runs disagree. What would you miss if you saw only the average?",
+    "bestFor": "Seeing uncertainty in a forecast",
+    "publishedAt": "2026-12-14",
+    "checkedAt": "2026-12-17",
+    "reviewEveryDays": 30,
+    "cost": "Free guide and model · compute costs vary",
+    "needs": "Use Python, PyTorch, Transformers 5.26 or later, Earth2Studio 1.0 or later and the plotting packages in the guide. Download the 1° WeatherNext 2 mini model and sample data. A CPU works, though a GPU helps. This is a historical exercise. Use official forecasts for safety decisions. Guide and model card reviewed, code untested here."
   },
   {
     "id": "cohere-transcript-comparison",
@@ -590,7 +607,7 @@
     "provider": "Stanford HAI",
     "kind": "Economic evidence",
     "description": "The 2026 report brings together evidence on AI adoption, investment, capabilities and governance. Use the data and methods to test a market story; aggregate trends do not prove demand for your particular service.",
-    "checkedAt": "2026-11-21",
+    "checkedAt": "2026-12-17",
     "level": "All levels",
     "cost": "Free report",
     "bestFor": "Checking a market story against broader evidence",
@@ -874,7 +891,7 @@
     "kind": "Cost control",
     "level": "Developer",
     "description": "A guide to setting a monthly project spending ceiling that pauses resources when reached. Useful for experiments that create cloud infrastructure; compare a real stop with a notification-only budget alert.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-17",
     "cost": "Free guide · paid AWS usage",
     "bestFor": "Containing cloud costs during agent experiments",
     "needs": "A supported AWS project on a Paid Plan, managed by its owner. The minimum is US$20 or a higher usage estimate; credits are excluded from the pre-tax limit. Reaching it pauses resources and can interrupt a live service. Optional early controls act sooner. US-number SMS alerts can be enabled per project at 90%, but do not replace email. After 90 days without action following a pause, AWS deletes project data; plan recovery and backups.",
@@ -973,11 +990,11 @@
     "provider": "OpenAI",
     "kind": "Cost planning",
     "description": "Eligible Pro and Business subscriptions can claim API credits for a linked API organization. Read the activation and expiry rules before budgeting an experiment; these credits do not raise ChatGPT or signed-in Codex usage limits.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-17",
     "level": "Developer",
     "cost": "Paid eligible subscription · included API credit benefit",
     "bestFor": "Using an existing subscription benefit for API experiments",
-    "needs": "Eligible paid Pro or Business subscriptions must be active for seven days; Plus is excluded. Account email, API organization ownership and billing access matter. Business credits are pooled: up to $500 per monthly cycle or $6,000 per prepaid year. First grants are prorated and unused credits expire. A ChatGPT seat alone gives no API project access; paid credits or Auto Recharge can cover later usage. Codex API-key usage is excluded.",
+    "needs": "Eligible paid Pro or Business subscriptions must be active for seven days. A tier change can restart the wait. Plus is excluded. Use matching emails and check owner permissions on both accounts. Business pools $20 per paid Standard seat and $100 per paid Premium seat, capped at $500 monthly or $6,000 for a prepaid year. First grants are prorated and unused credits expire. A seat alone gives no API project access. Codex API-key usage is excluded.",
     "reviewEveryDays": 14
   },
   {
@@ -1164,20 +1181,20 @@
   {
     "id": "wallet-approval",
     "section": "safety",
-    "title": "Check a Wallet purchase before approving",
+    "title": "Check a Wallet order or pending charge",
     "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
     "sourceUrl": "https://openai.com/policies/chatgpt-wallet-privacy-notice/",
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
-    "description": "Check eligibility, the purchase request and the merchant confirmation, then find the right route for an order problem or card dispute.",
-    "checkedAt": "2026-12-03",
+    "description": "OpenAI reported Wallet temporarily unavailable on December 17. For an existing purchase, check the order with the merchant before trying again. Ask your card issuer about a pending charge.",
+    "checkedAt": "2026-12-17",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Adults considering purchases through a dot",
       "why": "Explains where user approval, merchant acceptance and payment protections each enter the process.",
       "readFirst": "Check the seller, total and recurring-payment terms before approval. If checkout stalls or a charge is pending, confirm the order with the merchant before retrying; ask your card issuer about the hold.",
-      "limits": "Company documentation. Gradual rollout to eligible US adults on Plus or Pro; supported cards and biometric approval are required. Approval is not merchant confirmation, and removing a card does not cancel recurring charges. Purchase and approval records are collected under the separate Wallet privacy notice."
+      "limits": "Check the Help Center for restored access. OpenAI documents support for eligible US adults on Plus or Pro using a dot, a supported card and biometric approval. The merchant still has to accept the order. Removing a card does not cancel recurring charges. The Wallet privacy notice covers purchase and approval records."
     }
   },
   {
@@ -1449,6 +1466,26 @@
     "reviewEveryDays": 14
   },
   {
+    "id": "four-state-motion",
+    "section": "safety",
+    "title": "Who decides which AI models need inspection?",
+    "url": "https://riag.ri.gov/media/9591/download",
+    "sourceUrl": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+    "provider": "Four state attorneys general",
+    "kind": "Federal court motion · PDF",
+    "description": "Four states want a court to require independent oversight of high-risk AI. A footnote gives the proposed monitor a say over which models qualify, including ones still in the lab.",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-17",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "policy",
+      "audience": "Readers comparing voluntary testing with court oversight",
+      "why": "Shows what access to staff, research models and near-miss reports could look like in practice.",
+      "readFirst": "Read footnote 8 on PDF page 7 for the definition of high risk. Then turn to page 70, especially footnote 296, for who would apply it.",
+      "limits": "This is the states’ request for temporary relief. It establishes neither a court finding nor a binding pause. New Mexico’s attorney general identifies five US companies as the immediate targets."
+    }
+  },
+  {
     "id": "parliament-redacted-evidence",
     "section": "safety",
     "title": "What Anthropic declined to share with Parliament",
@@ -1548,7 +1585,7 @@
     "kind": "Company evaluation",
     "description": "The December 2 system card tests unauthorized or harmful actions in consumer and workplace tasks. Read the test conditions before interpreting a low failure rate.",
     "publishedAt": "2026-12-02",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-17",
     "reviewEveryDays": 14,
     "level": "Intermediate",
     "cost": "Free report",
@@ -1556,7 +1593,7 @@
       "group": "evidence",
       "audience": "People considering delegated AI tasks",
       "why": "Makes the difference between successful completion and authorized behavior concrete.",
-      "readFirst": "Start with the consumer-task scope, then compare the adversarial workplace evaluation.",
+      "readFirst": "Compare the tests across about 120 consumer apps with the workplace trials. In the latter, researchers deliberately used ambiguous instructions and similar-looking records.",
       "limits": "Developer-run tests, not an independent audit. The reported workplace rate comes from deliberately adversarial test runs and is not a measured real-world failure probability."
     }
   },

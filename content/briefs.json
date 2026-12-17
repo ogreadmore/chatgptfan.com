@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-17",
+    "slug": "2026-12-17",
+    "title": "Four states ask a judge to slow the AI race",
+    "excerpt": "The states want independent monitors to inspect high-risk models even if the public never sees them. A footnote spells out who would decide which models qualify.",
+    "file": "2026-12-17.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Motion for a preliminary injunction and expedited hearing, pp. 7 and 69–73",
+        "publisher": "US District Court for the District of Rhode Island · filing by the states",
+        "url": "https://riag.ri.gov/media/9591/download",
+        "publishedAt": "2026-12-16",
+        "kind": "Motion · PDF"
+      },
+      {
+        "title": "Complaint, paragraph 13 and case caption",
+        "publisher": "Rhode Island, Kentucky, New Mexico and New Hampshire",
+        "url": "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+        "publishedAt": "2026-12-16",
+        "kind": "Complaint · PDF"
+      },
+      {
+        "title": "Scope of the request for immediate relief",
+        "publisher": "New Mexico Department of Justice",
+        "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+        "publishedAt": "2026-12-16",
+        "kind": "Plaintiffs’ statement"
+      },
+      {
+        "title": "Four states seek safety measures for high-risk models, with responses from OpenAI and Anthropic",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+        "publishedAt": "2026-12-16",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "States sue AI companies, seeking halt to new models",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+        "publishedAt": "2026-12-16",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-17-gavel.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A wide-eyed robot brakes an orange race car just short of a giant judge’s gavel on its wooden block.",
+      "credit": "AI-generated conceptual cartoon · A request to put the brakes on the AI race",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-16",
     "slug": "2026-12-16",
     "title": "Who could make an AI lab stop work?",

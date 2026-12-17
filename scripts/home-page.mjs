@@ -48,6 +48,8 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "weather-ensemble": '<path d="M48 94h64a16 16 0 1 0-16-16M36 110h112a23 23 0 1 0-18-37M60 126h72a18 18 0 1 1-18 18"/><circle cx="198" cy="110" r="6"/>' +
+    [40,60,80,100,120,140,160,180].map(y => `<path d="M204 110C290 110 321 ${y} 416 ${y}"/><circle cx="422" cy="${y}" r="4"/>`).join(''),
   "cohere-transcript-comparison": '<rect x="42" y="62" width="106" height="96" rx="10"/><path d="M59 102v16m14-35v54m14-66v78m14-52v26m14-40v54m14-35v16M148 110h38M186 67v86M186 67h50m-8-8 8 8-8 8M186 153h50m-8-8 8 8-8 8"/><rect x="254" y="30" width="168" height="74" rx="6"/><rect x="254" y="120" width="168" height="74" rx="6"/><path d="M273 51h129M273 70h80M273 89h112M273 141h129M273 160h58M273 179h112"/><rect x="360" y="64" width="42" height="12" rx="2"/><rect x="340" y="154" width="62" height="12" rx="2"/>',
   "pillowfort-game-remix": '<rect x="48" y="40" width="270" height="148" rx="10"/><path d="M48 66h270M67 53h3m10 0h3m10 0h3M68 166h68v-24h61v24h101M210 120h52"/><circle cx="124" cy="116" r="10"/><path d="M345 82h69v68h-69zM368 99l22 17-22 17zM318 116h27"/>',
   "research-search-sandbox": '<rect x="58" y="48" width="114" height="132" rx="6"/><path d="M79 72h72M79 91h60M79 110h72M79 129h48M79 148h59M191 110h48m-10-9 10 9-10 9"/><circle cx="314" cy="96" r="46"/><path d="m347 129 55 55m-47-63 55 55M291 80h46M291 96h34M291 112h39"/>',
