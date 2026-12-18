@@ -1,11 +1,11 @@
 {
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-18",
   "resources": [
     "academy",
     "skydive-controls",
     "wharton-gail",
     "shared-usage-allowance",
-    "gpt6-model-guide",
+    "chat-model-rollout",
     "ms-genai",
     "zotero",
     "dotmail-recipient-control",
@@ -15,7 +15,7 @@
     "app-migration-rehearsal",
     "weather-ensemble",
     "cohere-transcript-comparison",
-    "pillowfort-game-remix",
+    "plan-price-check",
     "video-observation-check",
     "sandbox-data-cleanup"
   ],
@@ -31,12 +31,12 @@
     "four-state-motion"
   ],
   "social": [
+    "https://x.com/OpenAI/status/2132963443158511930",
     "https://x.com/OpenAI/status/2132580140375040288",
+    "https://x.com/sama/status/2129644484980085159",
     "https://x.com/OpenAI/status/2130769873542205743",
     "https://x.com/ChatGPT/status/2130424188087533570",
-    "https://x.com/sama/status/2131470192236515461",
-    "https://x.com/OpenAI/status/2129265016436334731",
-    "https://x.com/sama/status/2129644484980085159"
+    "https://x.com/sama/status/2131470192236515461"
   ],
   "excludeNewsUrls": [
     "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
@@ -708,14 +708,17 @@
     "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
     "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm5HRWhxeGY3bmNPNEhjc0hZOWxpNzcyX0h4TURHMVV1N3UxaWIzLVpUOTVUS2w2S1MyQllfdnNfUk5NQjdhTHV5d2xId3dQVkZLRU4wUGhoX3dvUjVtZ2VvLVhrNWc3Nm1yTUpBYWVzQlpiTTNmbmdQMDhLSmQwaXZrWmpjQ3ViMHNQVHV3Y0R2WElQazVhM3JZcXY3dmsyd0ZqMHFoVTN3dHNHOXNPbmU0MzA?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNIYTlQdGdERzJJN21ZbDFKbmcwekR4U3hXMVQ1c0FTMlRHUzJlbm1XeUZQYjBnSXBhOHJKNzBHYXpMeE5UbF9TSllqVWdlcWFZa09GaE9DVExCZ0p6azFHVU9lbGY5VGR2LWtyNTg2dEtKUjBOTTlyMFdQUVNhSWpiM3lPN2tYZk1ZV3Y0bkE0NU40M1JLQTZYU0d1ajRjZFgwSDJn?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNIYTlQdGdERzJJN21ZbDFKbmcwekR4U3hXMVQ1c0FTMlRHUzJlbm1XeUZQYjBnSXBhOHJKNzBHYXpMeE5UbF9TSllqVWdlcWFZa09GaE9DVExCZ0p6azFHVU9lbGY5VGR2LWtyNTg2dEtKUjBOTTlyMFdQUVNhSWpiM3lPN2tYZk1ZV3Y0bkE0NU40M1JLQTZYU0d1ajRjZFgwSDJn?oc=5",
+    "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+    "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+    "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=UOM938uBhm0",
+    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "https://www.youtube.com/watch?v=c0lNaI0BaUM",
     "https://www.youtube.com/watch?v=WpLscCvXOCg",
+    "https://www.youtube.com/watch?v=UOM938uBhm0",
     "https://www.youtube.com/watch?v=i5L_-FbDGIc",
-    "https://www.youtube.com/watch?v=K2RBo4Sety4",
-    "https://www.youtube.com/watch?v=NjLEKGNZwOk",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]
 }

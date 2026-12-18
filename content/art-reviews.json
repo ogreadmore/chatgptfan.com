@@ -1650,6 +1650,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-18-vault.png",
+      "brief": "2026-12-18",
+      "sha256": "2fd142c9897f413f5760c7f50080af3006c42fe9a367c2221c99058174a68a31",
+      "reviewedAt": "2026-12-18",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A bow-tied tabletop robot tilts its head and looks up at a lit red padlock on a closed steel safe. Both eyes point toward it. Its ribbed neck joins the head to a continuous domed base. No arms, legs, fingers, hands or loose appendages. The safe and robot rest separately on the same surface. Two hinges attach at the right and the three wheel spokes meet the hub. The closed shackle makes refusal of access visible without the headline. Checked the final PNG twice, the 1280 and 390 home and article, and the 1200×630 sharing image. All preserve both silhouettes, expression, lock and separation. Agent review, first candidate.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

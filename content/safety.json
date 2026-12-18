@@ -28,6 +28,8 @@
       "question": "What can I do differently?",
       "description": "Privacy and security decisions for your own use or your workplace. Individual precautions matter, but they cannot substitute for responsibilities held by developers and institutions.",
       "resources": [
+        "bank-agent-access",
+        "wallet-approval",
         "camera-glasses-safety",
         "ncsc-agentic-defense",
         "crypto-migration",
@@ -38,8 +40,7 @@
         "parental-controls",
         "ncsc-ai-security",
         "nist",
-        "cert-agent-security",
-        "wallet-approval"
+        "cert-agent-security"
       ]
     },
     {
@@ -68,6 +69,7 @@
       "description": "Research on industry power and proposals for stronger public control, including a pause in frontier development. These sources make arguments you can examine and act on.",
       "resources": [
         "four-state-motion",
+        "frontier-injunction-complaint",
         "parliament-redacted-evidence",
         "cryptography-research-access",
         "slotkin-oversight-plan",
@@ -78,7 +80,6 @@
         "au-incident-reporting",
         "ny-raise-reporting",
         "paris-ai-declaration",
-        "frontier-injunction-complaint",
         "california-ai-oversight"
       ]
     },

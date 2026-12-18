@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2132963443158511930",
+      "title": "OpenAI describes a security test under heavy load",
+      "summary": "OpenAI says its model succeeded on a busy test server where a fixed script failed. The company argues that defenders should account for changing conditions when deciding which flaws to fix first. This was a controlled test.",
+      "publishedAt": "2026-12-15",
+      "coveredAt": "2026-12-18",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-17",
+      "sourceName": "OpenAI on X · also in the December 17 public archive"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2132580140375040288",

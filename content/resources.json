@@ -1,5 +1,25 @@
 [
   {
+    "id": "bank-agent-access",
+    "section": "safety",
+    "title": "Where an AI assistant has to stop at HSBC",
+    "url": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+    "sourceUrl": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
+    "provider": "HSBC",
+    "kind": "Bank notice",
+    "description": "HSBC bars third-party AI agents from accessing accounts through its digital banking services. The restriction also applies if all you want is a balance check.",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-18",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "everyday",
+      "audience": "Anyone considering giving an assistant access to banking",
+      "why": "A request to compare prices can lead to a request for access to far more information than the task requires.",
+      "readFirst": "Compare public offers using invented numbers. Keep your banking details, passwords, one-time passcodes and Secure Key codes away from AI agents and their developers.",
+      "limits": "This is HSBC’s policy. Check your own bank’s rules directly. The bank’s proposals for identifying agents and recording permissions describe a possible future system."
+    }
+  },
+  {
     "id": "aisi-testable-practices",
     "section": "safety",
     "title": "Ask what would falsify an AI safety claim",
@@ -347,12 +367,12 @@
     "provider": "ChatGPT Fan exercise · official migration notices",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "Moving an Anything domain to your own name.com account? Request it by December 21. Hosting ends January 4 and exports close March 4. Restore an export in a test environment and check records and one complete user journey before switching hosts.",
+    "description": "Anything’s editor has closed. Request a move to your own name.com account by December 21, even if the domain is under 60 days old. Hosting ends January 4 and exports close March 4. Test a restored copy before switching hosts.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
-    "needs": "Existing Anything users: check the dated notice. Domain transfers to your own name.com account must be requested by December 21; transfers to another registrar should start by December 28 and require a domain at least 60 days old. Keep exports private, use test data and payment test mode, and test authentication and integrations; get developer help where needed. Release Stripe only after the replacement app works. Suggested exercise; migration not executed here."
+    "needs": "For a domain bought through Anything, verify your name.com contact email and use the account code. A transfer to a different registrar requires a domain at least 60 days old and should start by December 28. Keep exports private. Test authentication, a full user journey and payment integrations with test data. Release Stripe only after the new app works. Suggested exercise, migration not performed here."
   },
   {
     "id": "weather-ensemble",
@@ -387,6 +407,22 @@
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
     "needs": "Python 3.11+, uv and ffmpeg; the README currently requires Transformers from its main branch. Apple Silicon or an NVIDIA GPU is recommended; CPU is slower. Nano downloads about 0.9 GB; Full adds about 4.3 GB. Keep the default localhost binding. Live results can revise earlier words. Documentation reviewed; models not run here."
+  },
+  {
+    "id": "plan-price-check",
+    "section": "projects",
+    "title": "Catch a disappearing phone discount",
+    "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+    "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "provider": "ChatGPT Fan exercise · OpenAI prompt guide",
+    "kind": "Price comparison",
+    "level": "Beginner",
+    "description": "Ask for a 12-month table comparing $35 a month with $25 a month plus a $60 setup fee. Now make the second plan jump to $40 after month six. Find the first month the recommendation changes.",
+    "bestFor": "Spotting a hidden assumption in a price comparison",
+    "cost": "Free tier within usage limits",
+    "needs": "Use a text chat and a calculator. Keep the prices fictional and omit taxes. Ask for cumulative totals for both plans. Both cost $210 after six months. In month seven the original offer is $10 cheaper, but the revised offer is $5 more expensive. At one year, compare $420 against $360 or $450. Arithmetic checked independently. The linked guide covers how to refine the prompt.",
+    "checkedAt": "2026-12-18",
+    "reviewEveryDays": 30
   },
   {
     "id": "pillowfort-game-remix",
@@ -905,7 +941,7 @@
     "provider": "Common Sense Media · Youth AI Safety Institute",
     "kind": "Product evaluation",
     "description": "An October 7 assessment of teen safeguards, with its testing methods and findings. Read the original evidence and stated limits; OpenAI disputes the evaluation.",
-    "checkedAt": "2026-11-20",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 30,
     "safety": {
       "group": "evidence",
@@ -1162,20 +1198,20 @@
   {
     "id": "frontier-injunction-complaint",
     "section": "safety",
-    "title": "Read the filing seeking a freeze on frontier AI",
-    "url": "https://www.platkinllp.com/2026/11/12/complaint-for-injunctive-relief-for-violations-of-the-unfair-competition-laws",
-    "sourceUrl": "https://apnews.com/article/03ece37b96979fe834f60976648504ba",
+    "title": "What would a California AI freeze cover?",
+    "url": "https://www.platkinllp.com/wp-content/uploads/2026/12/Application-for-OTSC-re-Preliminary-Injunction.pdf",
+    "sourceUrl": "https://secureainow.org/press-release/the-alliance-nonprofit-coalition-ask-court-to-immediately-freeze-advanced-ai-and-halt-recursive-self-improvement/",
     "provider": "Plaintiffs’ counsel · Platkin LLP",
-    "kind": "Civil complaint · PDF",
-    "description": "Four nonprofits ask a San Francisco judge to limit more capable systems and autonomous AI research. Read the two requests in the plaintiffs’ own filing.",
-    "checkedAt": "2026-12-11",
+    "kind": "Court application · PDF",
+    "description": "Four nonprofits asked a San Francisco court to set a hearing on a proposed AI freeze. Unlike the four states’ federal case, this proposal uses each developer’s most capable system on November 12 as its benchmark.",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 14,
     "safety": {
       "group": "policy",
       "audience": "Readers following AI regulation through the courts",
-      "why": "Lets readers check the scope of a proposed freeze against the actual language submitted by the plaintiffs.",
-      "readFirst": "Turn to page 61, items A and B. Compare the proposed capability ceiling with the separate restriction on who can direct research.",
-      "limits": "A pleading states one side’s claims, not a court order. This source review covers the requested relief; later court orders have not been verified."
+      "why": "The December 17 announcement describes two restrictions that could change how new models are built, even before anyone gets to use them.",
+      "readFirst": "Page 2 asks the court to restrict both development and deployment above the benchmark. Compare that with the separate request to stop handing more AI research tasks from people to AI.",
+      "limits": "This is the plaintiffs’ request. The application proposes briefing in February and March 2027. It does not show a court ruling or explain how to compare every model’s capabilities."
     }
   },
   {
@@ -1186,14 +1222,14 @@
     "sourceUrl": "https://openai.com/policies/chatgpt-wallet-privacy-notice/",
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
-    "description": "OpenAI reported Wallet temporarily unavailable on December 17. For an existing purchase, check the order with the merchant before trying again. Ask your card issuer about a pending charge.",
-    "checkedAt": "2026-12-17",
+    "description": "OpenAI listed Wallet as temporarily unavailable on December 18. “Ready to check out” means you approved a purchase. Check for a merchant confirmation before trying again.",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Adults considering purchases through a dot",
       "why": "Explains where user approval, merchant acceptance and payment protections each enter the process.",
-      "readFirst": "Check the seller, total and recurring-payment terms before approval. If checkout stalls or a charge is pending, confirm the order with the merchant before retrying; ask your card issuer about the hold.",
+      "readFirst": "Compare the seller, total and recurring terms with the order. Contact the merchant for returns and OpenAI Support for differences from what you approved. Report unfamiliar charges promptly to your card issuer through its official app or the number on the card.",
       "limits": "Check the Help Center for restored access. OpenAI documents support for eligible US adults on Plus or Pro using a dot, a supported card and biometric approval. The merchant still has to accept the order. Removing a card does not cancel recurring charges. The Wallet privacy notice covers purchase and approval records."
     }
   },
@@ -1239,7 +1275,7 @@
     "description": "A November 2026 roadmap for independent audits, incident reporting and emergency intervention. Read pages 6–10 for the recommendations and limits.",
     "level": "All levels",
     "cost": "Free report",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-18",
     "bestFor": "Separating proposed public powers from company safety promises",
     "needs": "Recommendations for legislation, not newly enacted requirements. Reviewed the introduction and recommendation summary, not all 85 pages.",
     "safety": {
@@ -1295,11 +1331,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 15 notes cover email for dots on Plus and new Read Aloud voices. If the voice changed, the web settings let you switch back temporarily. OpenAI plans to remove the Legacy option on January 5, 2027.",
-    "checkedAt": "2026-12-16",
-    "publishedAt": "2026-12-15",
+    "description": "The December 17 notes explain how to message or call a dot on Apple Watch. Regular ChatGPT conversations stay on your other devices. The December 15 entry covers email for dots on Plus and the temporary option to restore older Read Aloud voices.",
+    "checkedAt": "2026-12-18",
+    "publishedAt": "2026-12-17",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "On the web, open Settings → Voice → Read Aloud → Model. The selection applies across devices. The December 14 notes explain the combined Chat and Work conversation and the separate Mac rollout for Skydive.",
+    "needs": "Apple Watch requires an active dot, watchOS 26 or later and the latest ChatGPT app on the paired iPhone. Eligible Plus, Pro and Business users must be 18 or older. Workspaces requiring single sign-on and accounts using Advanced Account Security are excluded. Keep your security settings in place. OpenAI plans to retire the Legacy voice option on January 5, 2027.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1348,7 +1384,7 @@
     "kind": "Regulator assessment",
     "description": "A November 19 examination of six camera glasses identifies privacy, security and advice failures. The regulator advises against buying them for general use.",
     "publishedAt": "2026-11-19",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
@@ -1365,9 +1401,9 @@
     "url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
     "provider": "Australian Minister for Communications",
     "kind": "Government announcement",
-    "description": "The November 25 announcement confirms parliamentary passage of rules covering online services, including AI chatbots. Follow implementation and remedies separately from the promise of protection.",
+    "description": "Australia’s Parliament passed safety rules covering online services including AI chatbots on November 25. The department says the duty takes effect 12 months after royal assent.",
     "publishedAt": "2026-11-25",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 14,
     "level": "All levels",
     "cost": "Free announcement",
@@ -1375,9 +1411,10 @@
       "group": "policy",
       "audience": "Readers following online-service accountability",
       "why": "Connects platform design responsibilities with enforcement and routes to redress.",
-      "readFirst": "Read the scope and the 12-month implementation statement, then compare independent parliamentary reporting.",
+      "readFirst": "Compare the minister’s summary with the department’s timetable. Look for the separate obligations that apply to features used by people under 18.",
       "limits": "Government account of the legislation. The new duty is not operating immediately; this page does not establish how a particular claim would be decided."
-    }
+    },
+    "sourceUrl": "https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care"
   },
   {
     "id": "sop-voice",
@@ -1644,7 +1681,7 @@
     "kind": "Capability measurement",
     "description": "Anthropic’s December 4 analysis argues that pretraining metrics miss sources of capability growth. METR’s December 5 research note offers a tentative explanation for why perplexity and agentic benchmarks can show different trends.",
     "publishedAt": "2026-12-04",
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-18",
     "reviewEveryDays": 14,
     "safety": {
       "group": "frontier",

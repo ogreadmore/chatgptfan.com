@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-18",
+    "slug": "2026-12-18",
+    "title": "HSBC bars AI agents from customer accounts",
+    "excerpt": "ChatGPT can compare phone plans without your bank password. HSBC’s warning and the fine print on ChatGPT Wallet show where to draw the line.",
+    "file": "2026-12-18.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "HSBC’s warning on sharing banking credentials",
+        "publisher": "HSBC",
+        "url": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+        "publishedAt": "2026-12-16",
+        "kind": "Bank notice"
+      },
+      {
+        "title": "Why HSBC wants a record of who authorized each action",
+        "publisher": "David Rice · HSBC",
+        "url": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
+        "publishedAt": "2026-12-16",
+        "kind": "Bank executive’s position"
+      },
+      {
+        "title": "How the bank’s policy affects personal AI assistants",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "publishedAt": "2026-12-17",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Making purchases with ChatGPT Wallet",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "checkedAt": "2026-12-18",
+        "kind": "Product guide"
+      },
+      {
+        "title": "Who handles a dispute over an AI purchase?",
+        "publisher": "The Verge",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "publishedAt": "2026-12-17",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-18-vault.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A small robot in a bow tie looks up at a glowing red padlock on the closed door of a steel safe.",
+      "credit": "AI-generated conceptual cartoon · A bank keeps AI agents outside",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-17",
     "slug": "2026-12-17",
     "title": "Four states ask a judge to slow the AI race",
