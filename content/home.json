@@ -1,11 +1,11 @@
 {
-  "reviewedAt": "2026-12-18",
+  "reviewedAt": "2026-12-19",
   "resources": [
+    "chat-model-rollout",
     "academy",
     "skydive-controls",
     "wharton-gail",
     "shared-usage-allowance",
-    "chat-model-rollout",
     "ms-genai",
     "zotero",
     "dotmail-recipient-control",
@@ -15,9 +15,9 @@
     "app-migration-rehearsal",
     "weather-ensemble",
     "cohere-transcript-comparison",
+    "public-data-import",
     "plan-price-check",
-    "video-observation-check",
-    "sandbox-data-cleanup"
+    "qwen-local-sandbox"
   ],
   "money": [
     "aws-project-spend-limit",
@@ -31,12 +31,12 @@
     "four-state-motion"
   ],
   "social": [
+    "https://x.com/OpenAI/status/2133960979360985268",
     "https://x.com/OpenAI/status/2132963443158511930",
     "https://x.com/OpenAI/status/2132580140375040288",
     "https://x.com/sama/status/2129644484980085159",
     "https://x.com/OpenAI/status/2130769873542205743",
-    "https://x.com/ChatGPT/status/2130424188087533570",
-    "https://x.com/sama/status/2131470192236515461"
+    "https://x.com/ChatGPT/status/2130424188087533570"
   ],
   "excludeNewsUrls": [
     "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
@@ -711,13 +711,21 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNIYTlQdGdERzJJN21ZbDFKbmcwekR4U3hXMVQ1c0FTMlRHUzJlbm1XeUZQYjBnSXBhOHJKNzBHYXpMeE5UbF9TSllqVWdlcWFZa09GaE9DVExCZ0p6azFHVU9lbGY5VGR2LWtyNTg2dEtKUjBOTTlyMFdQUVNhSWpiM3lPN2tYZk1ZV3Y0bkE0NU40M1JLQTZYU0d1ajRjZFgwSDJn?oc=5",
     "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
     "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
-    "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026"
+    "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+    "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+    "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+    "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=WRarB-E3Yyw",
     "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-    "https://www.youtube.com/watch?v=WpLscCvXOCg",
-    "https://www.youtube.com/watch?v=UOM938uBhm0",
+    "https://www.youtube.com/watch?v=oFLKMW2BvLA",
+    "https://www.youtube.com/watch?v=QPYTYjiotXQ",
     "https://www.youtube.com/watch?v=i5L_-FbDGIc",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]

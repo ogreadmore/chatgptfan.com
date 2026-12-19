@@ -3,6 +3,19 @@ import assert from 'node:assert/strict';
 import {dateLabel,readJSON} from '../scripts/lib.mjs';
 import {renderHome} from '../scripts/home-page.mjs';
 import {renderSafetyPage} from '../scripts/safety-page.mjs';
+import {renderSocialPage} from '../scripts/social-page.mjs';
+
+test('Social distinguishes the post date from coverage and never invents a posting date',()=>{
+  const account={id:'Publisher',name:'Publisher',role:'News',group:'Media',url:'https://x.com/Publisher'};
+  const item={accountId:account.id,title:'An announcement',summary:'A summary',url:account.url+'/status/123',sourceUrl:account.url,coveredAt:'2026-12-19'};
+  const render=post=>renderSocialPage([account],{newsUrl:'/news/',socialUrl:'/news/social/',posts:{updatedAt:item.coveredAt,items:[post]}});
+  const known=render({...item,publishedAt:'2026-12-18'});
+  assert.match(known,/datetime="2026-12-18">Posted Dec 18<\/time>/);
+  assert.match(known,/datetime="2026-12-19">Covered Dec 19<\/time>/);
+  const unknown=render(item);
+  assert.doesNotMatch(unknown,/>Posted /);
+  assert.equal(unknown.match(/>Covered Dec 19<\/time>/g)?.length,1);
+});
 test('Editorial dates stay fixed while feed timestamps follow daylight and standard time',()=>{
   assert.equal(dateLabel('2026-10-30T01:23:00Z',{timeZone:'America/New_York'}),'Oct 29, 2026');
   assert.equal(dateLabel('2026-12-01T04:30:00Z',{timeZone:'America/New_York'}),'Nov 30, 2026');

@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "title": "OpenAI brings live video to Voice",
+      "summary": "OpenAI says Live 1.2 can follow a camera view or a shared phone screen while you talk. The company also announced 15 new voices. Its release notes list mobile sharing for Plus and Pro as the rollout reaches each account.",
+      "publishedAt": "2026-12-18",
+      "coveredAt": "2026-12-19",
+      "checkedAt": "2026-12-19",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-18",
+      "sourceName": "OpenAI on X · public archive"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2132963443158511930",
@@ -22,17 +33,6 @@
       "checkedAt": "2026-12-17",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-16",
       "sourceName": "OpenAI on X · also in the December 16 public archive"
-    },
-    {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2132558714838389209",
-      "title": "Brockman introduces live computer control",
-      "summary": "Greg Brockman describes Skydive as fast, real-time computer use and praises early testing. This is an executive’s launch reaction; the operating guide is the place to check controls and eligibility.",
-      "publishedAt": "2026-12-14",
-      "coveredAt": "2026-12-15",
-      "checkedAt": "2026-12-16",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-14",
-      "sourceName": "Public post archive · cross-checked with OpenAI’s Skydive documentation"
     },
     {
       "accountId": "sama",
@@ -131,17 +131,6 @@
       "checkedAt": "2026-11-26",
       "sourceUrl": "https://openai.com/business/private-intelligence/",
       "sourceName": "OpenAI · product page; post checked through public archive"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2125305606685053416",
-      "title": "Candidate planets still need confirmation",
-      "summary": "OpenAI describes two amateur astronomy searches using Codex and Astra with public telescope data. The signals are candidates for professional follow-up, not confirmed discoveries.",
-      "checkedAt": "2026-11-29",
-      "sourceUrl": "https://x.com/OpenAI/status/2125305606685053416",
-      "sourceName": "OpenAI · original public post",
-      "publishedAt": "2026-11-24",
-      "coveredAt": "2026-11-24"
     }
   ]
 }

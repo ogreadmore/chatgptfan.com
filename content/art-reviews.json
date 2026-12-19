@@ -1673,6 +1673,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-19-oversight.png",
+      "brief": "2026-12-19",
+      "sha256": "2d793d5dc4607a2ae682d34bc2ebd18c50530944d1d3f364412896c501a00faa",
+      "reviewedAt": "2026-12-19",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A machine feeds a mountain photo from its slot into an open wire basket already holding two similar prints. A startled researcher looks down toward them. Her neck and both shoulders join the torso naturally. Both upper sleeves descend behind the desk. No visible hands, forearms, fingers, legs or stray limbs. Separate bin and machine rest on the tabletop. The repeated discard makes the missing category visible. A conceptual illustration of omission, without implying physical destruction. Two final PNG inspections and the 1280 and 390 home and article views plus 1200×630 share card preserve face, slot, prints and rim. First candidate, agent review.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

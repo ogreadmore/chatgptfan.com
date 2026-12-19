@@ -335,7 +335,7 @@
     "kind": "Local models",
     "level": "Intermediate",
     "description": "Explore open models on your computer through a desktop interface. The free Bionic plan includes its agent and offline voice transcription; cloud inference is optional.",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-19",
     "cost": "Free local use · paid cloud",
     "needs": "Hardware requirements depend on the model. Local inference is free; optional Bionic+ starts at US$20/month, with credits for cloud use beyond its allowance. Cloud models and web tools send data off your device, so check which mode you are using.",
     "bestFor": "Experimenting with local models",
@@ -407,6 +407,23 @@
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
     "needs": "Python 3.11+, uv and ffmpeg; the README currently requires Transformers from its main branch. Apple Silicon or an NVIDIA GPU is recommended; CPU is slower. Nano downloads about 0.9 GB; Full adds about 4.3 GB. Keep the default localhost binding. Live results can revise earlier words. Documentation reviewed; models not run here."
+  },
+  {
+    "id": "public-data-import",
+    "section": "projects",
+    "title": "Check a city dataset for missing records",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "sourceUrl": "https://github.com/datasette/datasette-import-from-url",
+    "provider": "Simon Willison · Datasette",
+    "kind": "Open data",
+    "level": "Beginner",
+    "description": "Find a small public table in Datasette Lite. Note the city portal’s row count and last update. Preview the columns, import the CSV and compare totals. If they differ, check for filters or a newer export before asking AI to explain the numbers.",
+    "bestFor": "Checking what actually reached your analysis",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "reviewEveryDays": 14,
+    "cost": "Free browser exercise",
+    "needs": "Follow the Datasette Lite link in the post. Choose a public Socrata dataset without personal details. Preview shows at most 20 rows or 1 MiB. Choose Start import and wait for it to finish. Some sites block browser downloads or redirect them. If so, try another portal. Guide and both plugin repositories reviewed, import untested here."
   },
   {
     "id": "plan-price-check",
@@ -543,19 +560,19 @@
   {
     "id": "qwen-local-sandbox",
     "section": "projects",
-    "title": "Try a local image-and-text model in a sandbox",
-    "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+    "title": "Test a smaller Qwen model on a local photo",
+    "url": "https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm",
     "sourceUrl": "https://huggingface.co/litert-community/Qwen4-35B-A3B",
     "provider": "LiteRT Community · Qwen model",
     "kind": "Local AI",
     "level": "Intermediate",
-    "description": "Run Qwen4-35B-A3B locally, ask a question about a non-sensitive image, and compare the answer with what you can verify. The guide also shows a local compatible API.",
-    "bestFor": "Testing local inference before adding agent tools",
-    "publishedAt": "2026-12-04",
-    "checkedAt": "2026-12-05",
+    "description": "Photograph a few objects on a plain table. Ask Qwen4 to list them, then crop one object out and repeat. Check for omissions and objects it still claims to see. Keep tools off for both runs.",
+    "bestFor": "Checking a vision model against a scene you control",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-19",
     "reviewEveryDays": 14,
-    "cost": "Open weights · suitable local hardware",
-    "needs": "The guide uses the nightly LiteRT-LM CLI. It recommends Apple Silicon with 36 GB+ memory, or GPU systems with 24 GB+ VRAM and 32 GB+ RAM; CPU-only needs 32 GB+ RAM. Start with a shorter context. Use a disposable workspace and restrictive permissions: its agent example allows all tools. Apache 2.0 model; documentation reviewed, not run here."
+    "cost": "Open weights · compatible local hardware",
+    "needs": "Use the nightly LiteRT-LM command-line tool. The guide pairs Q2 Compact with 16 GB of Apple Silicon unified memory or 16 GB of NVIDIA RTX video memory. Ordinary PC RAM alone doesn’t meet that GPU requirement. Allow 20.5 GiB on disk for Q2. Q3 Balanced targets 24 GB machines. Use non-sensitive images in a disposable folder. Apache 2.0 model. Setup reviewed, hardware untested here."
   },
   {
     "id": "rumble-transcription",
@@ -675,7 +692,7 @@
     "provider": "Responsible AI Collaborative",
     "kind": "Evidence",
     "description": "A searchable index of reported real-world AI harms and near harms. Follow the underlying sources for context and the status of individual claims; an indexed report is not a final finding.",
-    "checkedAt": "2026-11-06",
+    "checkedAt": "2026-12-19",
     "reviewEveryDays": 45,
     "safety": {
       "group": "evidence",
@@ -1041,7 +1058,7 @@
     "provider": "OpenAI Help Center",
     "kind": "Product documentation",
     "description": "How linked accounts, quiet hours, study settings and limited notifications work. A practical starting point for a family conversation about using ChatGPT.",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-19",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
@@ -1060,7 +1077,7 @@
     "provider": "FBI Internet Crime Complaint Center",
     "kind": "Government guidance",
     "description": "Steps for checking an urgent request from someone who sounds familiar, and what to do if money has already moved.",
-    "checkedAt": "2026-11-07",
+    "checkedAt": "2026-12-19",
     "reviewEveryDays": 45,
     "safety": {
       "group": "everyday",
@@ -1331,11 +1348,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "The December 17 notes explain how to message or call a dot on Apple Watch. Regular ChatGPT conversations stay on your other devices. The December 15 entry covers email for dots on Plus and the temporary option to restore older Read Aloud voices.",
-    "checkedAt": "2026-12-18",
-    "publishedAt": "2026-12-17",
+    "description": "Live 1.2 adds camera and screen sharing in ChatGPT Voice on iOS and Android for Plus and Pro as the rollout reaches each account. Free and Go get audio only. The December 17 notes cover messaging a dot on Apple Watch.",
+    "checkedAt": "2026-12-19",
+    "publishedAt": "2026-12-18",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Apple Watch requires an active dot, watchOS 26 or later and the latest ChatGPT app on the paired iPhone. Eligible Plus, Pro and Business users must be 18 or older. Workspaces requiring single sign-on and accounts using Advanced Account Security are excluded. Keep your security settings in place. OpenAI plans to retire the Legacy voice option on January 5, 2027.",
+    "needs": "Update the mobile app. Audio may arrive before the sharing buttons. Check what’s on screen before sharing. OpenAI plans to retire the Legacy Read Aloud option on January 5, 2027. On January 15 it ends official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. Existing installations won’t be disabled.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1771,18 +1788,18 @@
   {
     "id": "skydive-controls",
     "section": "tools",
-    "title": "Skydive: interrupt, stop and end listening",
+    "title": "How to stop Skydive on Windows and Mac",
     "url": "https://learn.chatgpt.com/docs/features/skydive",
     "sourceUrl": "https://openai.com/index/meet-skydive/",
     "provider": "OpenAI",
     "kind": "Computer-use guide",
     "level": "All levels",
-    "description": "Learn the difference between taking over the mouse, cancelling an action and ending background listening. Begin with a small task whose result you can inspect.",
+    "description": "Taking the mouse can pause Skydive. To cancel its action, select Stop or press Esc twice within one second. On Windows, do this outside the Skydive text box. Select the waveform separately to end listening.",
     "bestFor": "Understanding live computer control before delegating",
     "cost": "Free guide · eligible paid plan required",
-    "needs": "Gradual macOS rollout for Pro outside the EEA, UK and Switzerland, and Business Premium in supported countries. Screen recording and control permissions are required; voice also needs microphone access. Background listening consumes allowance even in silence. Product documentation reviewed; not independently tested here.",
+    "needs": "Update the desktop app on Windows 10 version 2004 (build 19041) or later, including Windows 11, or macOS 26 or later. OpenAI lists Pro outside the EEA, UK and Switzerland, and Business Premium in supported regions. The Windows button rolls out gradually. Check screen and control permissions. Typing works without a microphone. Documentation reviewed, controls untested here.",
     "publishedAt": "2026-12-14",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-19",
     "reviewEveryDays": 7
   },
   {
@@ -1802,6 +1819,26 @@
       "why": "An improved monitor may face an agent that has also improved at concealing activity.",
       "readFirst": "Compare what each model could see in the experiment. Then look at how detection changed across different combinations of tasks.",
       "limits": "Researchers supplied the hidden objectives. The results depend on the tasks and models tested and cannot tell us how often an agent would pursue a hidden objective on its own."
+    }
+  },
+  {
+    "id": "codex-decision-quiz",
+    "section": "safety",
+    "title": "Could the researchers tell what Codex decided?",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "sourceUrl": "https://www.investing.com/news/economy-news/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices-5095643",
+    "provider": "OpenAI · coverage by Reuters",
+    "kind": "Internal study",
+    "description": "OpenAI asked 94 researchers about decisions in their own recent coding sessions. Compare the choices Codex mentioned in its replies with what researchers could identify afterward.",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "frontier",
+      "audience": "People reviewing work delegated to AI",
+      "why": "A reviewer can approve an experiment without seeing which examples the agent excluded.",
+      "readFirst": "Read the two examples of unreported changes. Then check which responses counted toward the quiz scores and what additional review important results receive.",
+      "limits": "One lab studied its own staff. Recall after a session can differ from understanding at the time. The quiz cannot tell us how often a bad decision reached a released model."
     }
   },
   {

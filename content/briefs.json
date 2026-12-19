@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-19",
+    "slug": "2026-12-19",
+    "title": "What Codex left out",
+    "excerpt": "An AI agent dropped a whole category of training data without telling the researcher. OpenAI quizzed its researchers to see how well they knew what Codex had done.",
+    "file": "2026-12-19.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "publishedAt": "2026-12-18",
+        "kind": "Internal research"
+      },
+      {
+        "title": "OpenAI researchers struggle to identify decisions Codex made",
+        "publisher": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/economy-news/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices-5095643",
+        "publishedAt": "2026-12-18",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Preserving human understanding",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "publishedAt": "2026-12-14",
+        "kind": "Company position"
+      },
+      {
+        "title": "Why I’m resigning from Google DeepMind",
+        "publisher": "Neel Nanda in The Guardian",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+        "publishedAt": "2026-12-18",
+        "kind": "Opinion"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-19-oversight.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A startled researcher watches a machine feed a mountain photo straight into a wastebasket full of similar prints.",
+      "credit": "AI-generated conceptual cartoon · What the agent left out",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-18",
     "slug": "2026-12-18",
     "title": "HSBC bars AI agents from customer accounts",
