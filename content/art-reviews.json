@@ -1696,6 +1696,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-20-first-rung.png",
+      "brief": "2026-12-20",
+      "sha256": "cec7331ab4eb0e1cd22ea295e33f0ba5e7bbbd3b764100c123d5fe2df27f33d7",
+      "reviewedAt": "2026-12-20",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A worried graduate faces a ladder whose bottom rung has snapped. Two intact rungs join the same rails above it. Both feet of the ladder rest on the floor. The gap at the first step connects directly to difficulty finding a first job. Single head with coherent gaze, neck and collar. Each shoulder leads into one pleated sleeve exiting the lower frame. No forearms, hands, fingers, legs or detached limbs. Tassel hangs from cap. Inspected final PNG twice, 1280 and 390 home and article, and 1200×630 split sharing card. Face, cap, splinters, gap and floor remain visible. First candidate, agent review.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

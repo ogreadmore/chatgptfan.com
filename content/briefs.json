@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-20",
+    "slug": "2026-12-20",
+    "title": "Who gets a first job?",
+    "excerpt": "What if the first sign of AI changing work is a job that never gets posted? Indian campus recruiters and US payroll records offer two clues.",
+    "file": "2026-12-20.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "What campus recruiters are seeing in India",
+        "publisher": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5096285",
+        "publishedAt": "2026-12-19",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "The AI Economic Indicators, December 2026 update",
+        "publisher": "Stanford Digital Economy Lab",
+        "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf",
+        "checkedAt": "2026-12-20",
+        "kind": "Payroll data · PDF"
+      },
+      {
+        "title": "How hiring and departures affect the employment gap for young workers",
+        "publisher": "Stanford Digital Economy Lab",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "publishedAt": "2026-08-12",
+        "kind": "Research update"
+      },
+      {
+        "title": "The US government begins tracking how AI changes jobs",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc",
+        "publishedAt": "2026-12-16",
+        "kind": "Independent reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-20-first-rung.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A worried graduate in a mortarboard faces a wooden ladder with its bottom rung broken in two.",
+      "credit": "AI-generated conceptual cartoon · The first rung",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-19",
     "slug": "2026-12-19",
     "title": "What Codex left out",

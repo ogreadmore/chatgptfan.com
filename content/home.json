@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-19",
+  "reviewedAt": "2026-12-20",
   "resources": [
     "chat-model-rollout",
     "academy",
@@ -13,15 +13,15 @@
   ],
   "projects": [
     "app-migration-rehearsal",
+    "split-shipment",
     "weather-ensemble",
     "cohere-transcript-comparison",
     "public-data-import",
-    "plan-price-check",
     "qwen-local-sandbox"
   ],
   "money": [
+    "entry-level-payrolls",
     "aws-project-spend-limit",
-    "mazda-system-evaluation",
     "sba-plan"
   ],
   "safetyFeature": "safety-report",
@@ -719,14 +719,22 @@
     "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
     "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
     "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
-    "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai"
+    "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+    "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw?oc=5",
+    "https://openai.com/index/human-oversight-of-ai-research"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "https://www.youtube.com/watch?v=dUREvHCxutY",
+    "https://www.youtube.com/watch?v=rULRmRt6UT0",
     "https://www.youtube.com/watch?v=oFLKMW2BvLA",
-    "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-    "https://www.youtube.com/watch?v=i5L_-FbDGIc",
+    "https://www.youtube.com/watch?v=NjLEKGNZwOk",
+    "https://www.youtube.com/watch?v=WRarB-E3Yyw",
     "https://www.youtube.com/shorts/ItjpIbySJUU"
   ]
 }

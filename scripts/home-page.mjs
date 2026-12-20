@@ -48,6 +48,8 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "split-shipment": '<rect x="62" y="52" width="94" height="116" rx="6"/><path d="M80 76h42M80 95h58M80 115h58M80 135h36M156 110h65M221 57v106M221 57h68m-9-9 9 9-9 9M221 163h68m-9-9 9 9-9 9"/>' +
+    '<path d="M310 36h94v64h-94zM310 36l16-16h62l16 16M357 20v16M343 67l10 10 20-21"/><path stroke-dasharray="6 6" d="M310 142h94v64h-94zM310 142l16-16h62l16 16M357 126v16"/><path d="M346 165c0-14 22-14 22 0 0 10-11 8-11 16"/><circle cx="357" cy="190" r="1"/>',
   "weather-ensemble": '<path d="M48 94h64a16 16 0 1 0-16-16M36 110h112a23 23 0 1 0-18-37M60 126h72a18 18 0 1 1-18 18"/><circle cx="198" cy="110" r="6"/>' +
     [40,60,80,100,120,140,160,180].map(y => `<path d="M204 110C290 110 321 ${y} 416 ${y}"/><circle cx="422" cy="${y}" r="4"/>`).join(''),
   "cohere-transcript-comparison": '<rect x="42" y="62" width="106" height="96" rx="10"/><path d="M59 102v16m14-35v54m14-66v78m14-52v26m14-40v54m14-35v16M148 110h38M186 67v86M186 67h50m-8-8 8 8-8 8M186 153h50m-8-8 8 8-8 8"/><rect x="254" y="30" width="168" height="74" rx="6"/><rect x="254" y="120" width="168" height="74" rx="6"/><path d="M273 51h129M273 70h80M273 89h112M273 141h129M273 160h58M273 179h112"/><rect x="360" y="64" width="42" height="12" rx="2"/><rect x="340" y="154" width="62" height="12" rx="2"/>',
