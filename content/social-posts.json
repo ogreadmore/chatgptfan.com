@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "items": [
+    {
+      "accountId": "sama",
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "title": "Altman shares a proposed proof",
+      "summary": "Sam Altman linked to a paper on the rank part of the Birch and Swinnerton-Dyer conjecture. The authors’ claim still needs independent scrutiny. Sharing the paper carries no verdict on the proof.",
+      "publishedAt": "2026-12-20",
+      "coveredAt": "2026-12-21",
+      "checkedAt": "2026-12-21",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-20",
+      "sourceName": "Sam Altman on X · public archive"
+    },
     {
       "accountId": "OpenAI",
       "url": "https://x.com/OpenAI/status/2133960979360985268",
@@ -33,17 +44,6 @@
       "checkedAt": "2026-12-17",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-16",
       "sourceName": "OpenAI on X · also in the December 16 public archive"
-    },
-    {
-      "accountId": "sama",
-      "url": "https://x.com/sama/status/2131470192236515461",
-      "title": "Altman welcomes the Astra release",
-      "summary": "Sam Altman promotes GPT-6.3 Astra’s release. OpenAI’s announcement describes higher usage allowances for several paid plans. This is an executive’s launch reaction, not independent validation of performance or safety.",
-      "publishedAt": "2026-12-11",
-      "coveredAt": "2026-12-12",
-      "checkedAt": "2026-12-16",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-12",
-      "sourceName": "Public post archive · cross-checked with OpenAI’s launch and safety disclosures"
     },
     {
       "accountId": "OpenAI",

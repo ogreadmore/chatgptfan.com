@@ -1719,6 +1719,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-21-chip-wedding.png",
+      "brief": "2026-12-21",
+      "sha256": "a13499eb121661ec3b214456a178b1e992f02d8d2d72b942aa191cef51e4d7ee",
+      "reviewedAt": "2026-12-21",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A puzzled woman looks toward a two-tier cake with gold wedding rings sitting on a microchip. The wedding takes priority over the chip assignment. A conceptual illustration of a virtual event. The chip rests on its pins on the desk. One head, consistent rightward gaze, one neck, two shoulders each leading into a sleeve hidden below the straight desk edge. Zero visible hands, fingers, forearms or legs. No stray anatomy or floating props. Fifth candidate. Reviewed the final PNG twice and checked 1280 and 390 home and article views and the 1200×630 split card. Hair, expression, rings, cake, pins and headline remain clear.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

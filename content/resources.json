@@ -186,12 +186,12 @@
     "provider": "Google",
     "kind": "Course",
     "level": "Beginner",
-    "description": "Hands-on practice in prompting, workplace tasks, and responsible use. A structured option for people who want a short course with a completion certificate.",
-    "checkedAt": "2026-11-30",
+    "description": "Five modules walk through using AI at work, writing prompts and using AI responsibly. Try one task from your own work with made-up data, then compare the result with your usual process.",
+    "checkedAt": "2026-12-21",
     "cost": "Paid course",
     "time": "Under 5 hours · provider estimate",
-    "credential": "Google completion certificate; not a professional license.",
-    "needs": "No technical experience required. Google lists US/Canada pricing at US$49 per month after a 7-day trial; check local enrollment pricing.",
+    "credential": "Certificate of completion from Google.",
+    "needs": "No technical experience required. Google lists US$49 a month in the US and Canada after a seven-day trial. Check your local enrollment price.",
     "bestFor": "A structured introduction to AI at work",
     "reviewEveryDays": 30,
     "learningStage": "courses"
@@ -288,9 +288,9 @@
     "kind": "Developer guide",
     "level": "Developer",
     "description": "Learn how repeated API calls reuse the beginning of a prompt. Use the guide’s usage fields to check for cache hits and compare the cost of an initial write with later reads.",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-21",
     "cost": "Free documentation · paid API usage",
-    "needs": "An API integration with repeated context. Put reusable instructions and reference material first; keep changing content later. Check actual cache reads and writes in usage data. Write rates, lifetimes and supported controls vary by model; a persistent session does not guarantee a cache hit.",
+    "needs": "Use an API integration with repeated context. Put stable instructions first. In usage.input_tokens_details, compare cached_tokens across calls and check cache_write_tokens when available. Models differ in write costs, storage time and supported controls.",
     "bestFor": "Reducing avoidable latency and input costs",
     "reviewEveryDays": 30
   },
@@ -377,18 +377,18 @@
   {
     "id": "app-migration-rehearsal",
     "section": "projects",
-    "title": "Moving an Anything domain? Check the December 21 deadline",
+    "title": "Request an Anything move to name.com by December 21",
     "url": "https://www.anything.com/docs/closure",
     "sourceUrl": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
     "provider": "ChatGPT Fan exercise · official migration notices",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "For a domain bought through Anything, request a move to your own name.com account by December 21. Even domains under 60 days old qualify. Hosting ends January 4, 2027. Export by March 4 and test a restored copy before switching hosts.",
+    "description": "Request a free move to your own name.com account by December 21, even for a new domain. For a different registrar, the domain must be at least 60 days old. Start that transfer by December 28.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-21",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
-    "needs": "For a domain bought through Anything, verify your name.com contact email and use the account code. A transfer to a different registrar requires a domain at least 60 days old and should start by December 28. Keep exports private. Test authentication, a full user journey and payment integrations with test data. Release Stripe only after the new app works. Suggested exercise, migration not performed here."
+    "needs": "For a domain bought through Anything, verify your name.com contact email and use your account code for the free move. Another registrar charges for a year of registration. Hosting ends January 4, 2027. Export by March 4 and keep the files private. Test a restored copy, sign-in and a purchase with test data before switching hosts. Release Stripe only after the new app works. Migration instructions reviewed, transfer untested here."
   },
   {
     "id": "split-shipment",
@@ -958,9 +958,9 @@
     "kind": "Developer guide",
     "level": "Developer",
     "description": "Current GPT-6.3 Astra guidance on model choice, migration and longer-running work. Compare results, correction effort and cost on your own tasks before changing an existing workflow.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-21",
     "cost": "Free guide · model usage extra",
-    "needs": "Basic API experience. Check supported parameters and audio/video tools. Saved Agents can retain an existing serving tier when a migration omits it; read the explicit tier and new-session instructions. The experimental persistent mode is not a promise that a task will succeed.",
+    "needs": "Basic API experience. Moving a saved agent from Ultrafast to Astra? Set the service tier to fast or auto in the same request as the model. Otherwise the old tier persists and the update fails. The change applies to new sessions. Existing sessions need a separate update.",
     "bestFor": "Choosing a model for a real workload",
     "reviewEveryDays": 14,
     "learningStage": "build",
@@ -1107,8 +1107,8 @@
     "sourceUrl": "https://www.ic3.gov/CrimeInfo/BEC",
     "provider": "FBI Internet Crime Complaint Center",
     "kind": "Government guidance",
-    "description": "Steps for checking an urgent request from someone who sounds familiar, and what to do if money has already moved.",
-    "checkedAt": "2026-12-19",
+    "description": "Agree on a family code word before an emergency. If a familiar voice asks for money, hang up and call the person back at a number you already know.",
+    "checkedAt": "2026-12-21",
     "reviewEveryDays": 45,
     "safety": {
       "group": "everyday",
@@ -1379,8 +1379,8 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "Live 1.2 adds camera and screen sharing in ChatGPT Voice on iOS and Android for Plus and Pro as the rollout reaches each account. Free and Go get audio only. The December 17 notes cover messaging a dot on Apple Watch.",
-    "checkedAt": "2026-12-19",
+    "description": "Check which Voice controls you should see. Live 1.2 audio can arrive before the camera and screen sharing buttons on iOS and Android for Plus and Pro. Free and Go get audio only. The December 17 notes cover messaging a dot on Apple Watch.",
+    "checkedAt": "2026-12-21",
     "publishedAt": "2026-12-18",
     "cost": "Free notes · rollout eligibility varies",
     "needs": "Update the mobile app. Audio may arrive before the sharing buttons. Check what’s on screen before sharing. OpenAI plans to retire the Legacy Read Aloud option on January 5, 2027. On January 15 it ends official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. Existing installations won’t be disabled.",
@@ -1506,12 +1506,12 @@
     "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
     "provider": "OpenAI Help Center",
     "kind": "Usage guide",
-    "description": "Check the shared ChatGPT and Codex allowance on Plus, Pro and Business. Instant text chat is excluded; higher reasoning, advanced models, Voice and image generation draw from the shared balance.",
+    "description": "On Plus, Pro and Business, Instant text chat stays outside the shared allowance even when you search the web, ask about an uploaded file or use Python. Higher reasoning, Voice and image generation draw on it.",
     "bestFor": "Planning work around usage limits",
     "level": "Beginner",
     "cost": "Free guide",
-    "needs": "Settings → Usage shows balances and reset times. Plus and Business Standard need both five-hour and weekly allowance remaining; Pro and Business Premium use a weekly limit. A five-hour reset does not refill the week. File upload and storage limits remain separate.",
-    "checkedAt": "2026-12-15",
+    "needs": "Open Settings → Usage for balances and reset times. Plus and Business Standard require both five-hour and weekly allowance remaining. Pro and Business Premium use a weekly limit. File upload and storage limits apply separately.",
+    "checkedAt": "2026-12-21",
     "reviewEveryDays": 7
   },
   {
@@ -1889,6 +1889,26 @@
       "why": "Human participation in a process does not by itself establish that people understand or control it.",
       "readFirst": "Read the unresolved questions about whose understanding matters, then the sections on human accountability and recursive self-improvement.",
       "limits": "A developer’s stated approach, not an independent audit or enforceable public standard. The post leaves concrete slowdown thresholds and reliable measures of understanding unresolved."
+    }
+  },
+  {
+    "id": "eim1-missed-alert",
+    "section": "safety",
+    "title": "Why a monitor let an access change pass",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "sourceUrl": "https://openai.com/index/control-room/",
+    "provider": "OpenAI",
+    "kind": "Preliminary incident report",
+    "description": "An employee gave an experimental model internet access outside the approved limits. OpenAI says its monitor spotted the change and skipped human review because the user had requested it.",
+    "publishedAt": "2026-12-20",
+    "checkedAt": "2026-12-21",
+    "reviewEveryDays": 3,
+    "safety": {
+      "group": "frontier",
+      "audience": "People deciding who can grant an AI agent extra access",
+      "why": "The person asking for an exception may lack authority to grant it. A monitor can spot the change and still fail to alert anyone.",
+      "readFirst": "Read the section on internet access and the investigation timeline. Compare when employees noticed the problem with the point at which Control Room starts its shutdown clock.",
+      "limits": "This is OpenAI’s initial account of an internal experiment. The company reports no evidence of an independent escape or an impact outside OpenAI. The role of the experimental setup remains under review."
     }
   }
 ]

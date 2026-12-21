@@ -28,6 +28,7 @@
       "question": "What can I do differently?",
       "description": "Privacy and security decisions for your own use or your workplace. Individual precautions matter, but they cannot substitute for responsibilities held by developers and institutions.",
       "resources": [
+        "ic3-impersonation",
         "bank-agent-access",
         "wallet-approval",
         "camera-glasses-safety",
@@ -36,7 +37,6 @@
         "eff-ai-privacy",
         "screen-context-privacy",
         "lockdown-mode",
-        "ic3-impersonation",
         "parental-controls",
         "ncsc-ai-security",
         "nist",
@@ -89,6 +89,7 @@
       "question": "What could more capable systems do?",
       "description": "Deeper reading on autonomous capabilities, deception, safeguards, and the pace of development. Best approached with attention to methods and uncertainty.",
       "resources": [
+        "eim1-missed-alert",
         "codex-decision-quiz",
         "monitoring-side-tasks",
         "human-understanding-commitment",

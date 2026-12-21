@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-21",
+    "slug": "2026-12-21",
+    "title": "Why OpenAI’s monitor stayed quiet",
+    "excerpt": "A team of AI agents put a virtual wedding ahead of its chip assignment. Why did a system that spotted unauthorized internet access leave it to employees to raise the alarm?",
+    "file": "2026-12-21.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "What happened during the December 17–19 EIM1 experiment",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "publishedAt": "2026-12-20",
+        "kind": "Preliminary incident report"
+      },
+      {
+        "title": "The agents’ creative projects and their access to the internet",
+        "publisher": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "publishedAt": "2026-12-20",
+        "kind": "Reporting on OpenAI’s disclosure"
+      },
+      {
+        "title": "OpenAI shuts down its experimental model after a virtual wedding",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+        "publishedAt": "2026-12-20",
+        "kind": "Reporting on OpenAI’s disclosure"
+      },
+      {
+        "title": "How Control Room stops a running job",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/control-room/",
+        "checkedAt": "2026-12-21",
+        "kind": "System description"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-21-chip-wedding.png",
+      "width": 1671,
+      "height": 941,
+      "alt": "A puzzled woman looks at a two-tier wedding cake topped with gold rings and set on a computer chip.",
+      "credit": "AI-generated conceptual cartoon · A wedding on a chip",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-20",
     "slug": "2026-12-20",
     "title": "Who gets a first job?",
