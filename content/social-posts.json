@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2135039666764259504",
+      "title": "Brockman makes the case for early access",
+      "summary": "Greg Brockman says OpenAI wants to work with scientists and companies on problems they haven’t solved. He expects those projects to improve models for everyone. He gives no date for wider access.",
+      "publishedAt": "2026-12-21",
+      "coveredAt": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-21",
+      "sourceName": "Greg Brockman on X · public archive"
+    },
     {
       "accountId": "sama",
       "url": "https://x.com/sama/status/2134459705598894566",
@@ -77,17 +88,6 @@
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
       "sourceName": "Public post archive · cross-checked with the original joint statement"
-    },
-    {
-      "accountId": "sama",
-      "url": "https://x.com/sama/status/2129644484980085159",
-      "title": "Altman suggests asking a dot to find savings",
-      "summary": "Sam Altman suggests using a dot to identify unused subscriptions, refunds and lower rates. His claim that savings could exceed a subscription’s cost is promotional opinion, not a demonstrated or guaranteed return. Review any proposed account change before authorizing it.",
-      "publishedAt": "2026-12-06",
-      "coveredAt": "2026-12-08",
-      "checkedAt": "2026-12-08",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
-      "sourceName": "Public post archive · executive opinion"
     },
     {
       "accountId": "gdb",

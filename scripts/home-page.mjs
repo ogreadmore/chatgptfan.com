@@ -48,6 +48,8 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "translation-deadline": '<path d="M56 51h101q14 0 14 14v63q0 14-14 14h-57l-28 25v-25H56q-14 0-14-14V65q0-14 14-14ZM323 51h101q14 0 14 14v63q0 14-14 14h-16v25l-28-25h-57q-14 0-14-14V65q0-14 14-14Z"/>' +
+    '<path d="M65 79h83M65 97h49M65 115h70M332 79h62M332 97h83M332 115h40M187 101h15m76 0h15"/><circle cx="240" cy="101" r="38"/><path d="M240 73v28h-20M230 156l7 7 16-18"/>',
   "split-shipment": '<rect x="62" y="52" width="94" height="116" rx="6"/><path d="M80 76h42M80 95h58M80 115h58M80 135h36M156 110h65M221 57v106M221 57h68m-9-9 9 9-9 9M221 163h68m-9-9 9 9-9 9"/>' +
     '<path d="M310 36h94v64h-94zM310 36l16-16h62l16 16M357 20v16M343 67l10 10 20-21"/><path stroke-dasharray="6 6" d="M310 142h94v64h-94zM310 142l16-16h62l16 16M357 126v16"/><path d="M346 165c0-14 22-14 22 0 0 10-11 8-11 16"/><circle cx="357" cy="190" r="1"/>',
   "weather-ensemble": '<path d="M48 94h64a16 16 0 1 0-16-16M36 110h112a23 23 0 1 0-18-37M60 126h72a18 18 0 1 1-18 18"/><circle cx="198" cy="110" r="6"/>' +

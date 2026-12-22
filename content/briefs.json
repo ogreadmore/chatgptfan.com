@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-22",
+    "slug": "2026-12-22",
+    "title": "Who can use GPT-Ada?",
+    "excerpt": "OpenAI’s newest model is available by invitation. A Mazda simulation shows why it matters who gets to run the experiment.",
+    "file": "2026-12-22.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Introducing OpenAI Voyager",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "publishedAt": "2026-12-21",
+        "kind": "Program announcement"
+      },
+      {
+        "title": "How the CX-5 simulation worked",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "publishedAt": "2026-12-09",
+        "kind": "Company case study"
+      },
+      {
+        "title": "Requesting access to Voyager for your organization",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization",
+        "checkedAt": "2026-12-22",
+        "kind": "Eligibility guide"
+      },
+      {
+        "title": "How OpenAI is looking for GPT-Ada partners",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "publishedAt": "2026-12-21",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "What executives told Axios about early access deals",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+        "publishedAt": "2026-12-21",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "GPT-Ada system card addendum",
+        "publisher": "OpenAI",
+        "url": "https://deploymentsafety.openai.com/gpt-ada",
+        "checkedAt": "2026-12-22",
+        "kind": "Company safety assessment"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-22-voyager.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A puzzled man in glasses peers at a laptop with a red velvet rope stretched across its keyboard and a speech bubble on the screen.",
+      "credit": "AI-generated conceptual cartoon · By invitation only",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-21",
     "slug": "2026-12-21",
     "title": "Why OpenAI’s monitor stayed quiet",
