@@ -97,12 +97,12 @@
     "provider": "OpenAI",
     "kind": "Email permissions",
     "level": "Beginner",
-    "description": "Email tasks to your dot without connecting your inbox. If you already authorized the message and recipients, it can send without asking again. For a private draft, forward only to the dot and ask it to wait for your review.",
+    "description": "A dot that can email other people may reply to everyone on a thread, including people outside your workspace. For a private draft, forward the message to the dot alone and explicitly ask it to leave the reply unsent.",
     "cost": "Free guide · eligible paid plan",
     "bestFor": "Using email with an assistant without surprising recipients",
-    "needs": "Rolling out to Plus, with access on Pro and Business. Enterprise preview is off by default. Send from the email address on your account. For delivery problems, check the guide’s sender requirements, including SPF, DKIM and DMARC. Review memory and data settings before forwarding. Documentation reviewed. No email sent.",
+    "needs": "Rolling out to Plus, with access on Pro and Business. Business workspace settings apply. Enterprise email is off by default during the admin preview and replies go only to you by default. Use the sender address on your ChatGPT account. Check the handle carefully before setup because you can’t change it later. If you already authorized a message and recipients, your dot can send without asking again. No email sent in this review.",
     "publishedAt": "2026-12-08",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-23",
     "reviewEveryDays": 7
   },
   {
@@ -375,6 +375,22 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "shift-patterns",
+    "section": "projects",
+    "title": "Same hours, different weeks",
+    "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+    "sourceUrl": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+    "provider": "ChatGPT Fan exercise · OpenAI guide",
+    "kind": "Schedule check",
+    "level": "Beginner",
+    "description": "Give ChatGPT two fictional weeks. Both have six shifts. Can it spot which person gets a break halfway through? Check its answer by hand.",
+    "bestFor": "Finding a pattern that an average hides",
+    "checkedAt": "2026-12-23",
+    "reviewEveryDays": 30,
+    "cost": "No upload required",
+    "needs": "Copy this prompt into ChatGPT. “Each letter is one day from Monday through Sunday. W means a 12-hour shift and O means off. Week A is WWWWWWO. Week B is WWWOWWW. Count shifts and list the longest run of workdays in each week. Show the days you counted.” Check for six shifts in both. The longest runs are six and three. Move the O and try again. Use invented schedules only. For a bigger test, use one row per day in a spreadsheet. File access and limits vary by plan."
+  },
+  {
     "id": "translation-deadline",
     "section": "projects",
     "title": "Can a polite translation change the deadline?",
@@ -628,15 +644,15 @@
     "url": "https://huggingface.co/blog/rumble-2-flash",
     "provider": "Reson8 · model developer",
     "kind": "Transcription",
-    "description": "Use Rumble-2-Flash to transcribe a local audio file with Python and Transformers. The quickstart supports a specified language or automatic detection, providing a compact starting point for a personal transcription tool.",
+    "description": "Record a sentence with a repeated word and a hesitation. Transcribe it twice with Rumble-2-Flash, keeping the fillers in one version. Compare both transcripts against what you actually said.",
     "bestFor": "Building a local audio-to-text workflow",
     "publishedAt": "2026-11-18",
     "level": "Developer",
     "cost": "Open weights · local compute",
-    "needs": "Python with PyTorch, Transformers and Accelerate, plus hardware that can load the model. Apache 2.0 weights. Choose whether to retain fillers and use verbatim output; the default removes fillers. Compare the result with an authorized sample recording. Hosted API use is separate. Source and model card reviewed; transcription not run.",
+    "needs": "Python, PyTorch, Transformers, Accelerate and enough local memory for the model. Use a recording you have permission to process. The default drops fillers and retains repeated words. Turn on fillers and leave verbatim enabled to keep both. Supply a language or use automatic detection. Apache 2.0 weights. Hosted API use is separate. Guide and model card checked, transcription untested.",
     "sourceUrl": "https://huggingface.co/Reson8/Rumble-2-Flash",
     "section": "projects",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-23",
     "reviewEveryDays": 14
   },
   {
@@ -1056,17 +1072,18 @@
   {
     "id": "fsb-ai-adoption",
     "section": "money",
-    "title": "AI adoption in financial services",
+    "title": "Who can overrule a financial AI tool?",
     "url": "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
     "provider": "Financial Stability Board",
     "kind": "Risk & governance",
-    "description": "Twelve practices for financial institutions adopting AI, from accountable leadership and documented uses to oversight and outside-provider risk.",
+    "description": "Choose one decision a bank might delegate. Use the Financial Stability Board’s practices to name who checks the result, what would trigger a review and who can step in.",
     "level": "Professional",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-23",
     "cost": "Free report",
     "bestFor": "Teams building AI for financial services",
-    "needs": "Read the introduction and twelve-practice summary first. Non-binding guidance, not certification; local obligations still apply. Agent-specific practices remain nascent. We reviewed the introduction and summary, not all case studies.",
-    "reviewEveryDays": 30
+    "needs": "Start with practices 9 and 10 on performance and human oversight. Add practice 12 if a vendor supplies the model or data. Ask which checks your team can repeat if the vendor changes its service. The 12 practices are voluntary guidance. We reviewed the board’s summary.",
+    "reviewEveryDays": 30,
+    "publishedAt": "2026-10-15"
   },
   {
     "id": "worldbank-ai-development",
@@ -1396,11 +1413,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "Check which Voice controls you should see. Live 1.2 audio can arrive before the camera and screen sharing buttons on iOS and Android for Plus and Pro. Free and Go get audio only. The December 17 notes cover messaging a dot on Apple Watch.",
-    "checkedAt": "2026-12-21",
-    "publishedAt": "2026-12-18",
+    "description": "A dot can take meeting notes using computer audio without appearing on the attendee list. Get everyone’s permission first. Notes and action items go to ChatGPT Space.",
+    "checkedAt": "2026-12-23",
+    "publishedAt": "2026-12-22",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Update the mobile app. Audio may arrive before the sharing buttons. Check what’s on screen before sharing. OpenAI plans to retire the Legacy Read Aloud option on January 5, 2027. On January 15 it ends official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. Existing installations won’t be disabled.",
+    "needs": "Rolling out on macOS to eligible Business and Enterprise users. Enterprise admins must enable it. Check who can read the notes before sharing. Separately, Live 1.2 camera and screen sharing require Plus or Pro on iOS or Android. Free and Go get audio only. OpenAI plans to retire Legacy Read Aloud on January 5, 2027 and end support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs on January 15. Existing installations won’t be disabled.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1556,15 +1573,15 @@
     "url": "https://developers.openai.com/cookbook/examples/agents_api/apps/data_analyst/readme",
     "provider": "OpenAI Cookbook",
     "kind": "Data analysis",
-    "description": "Ask questions of a SQL warehouse, inspect the queries behind each answer, and save corrections for later investigations. This example combines table discovery, business definitions, and a visible record of the queries it ran.",
+    "description": "Ask the analyst to calculate a business metric. Inspect the SQL, correct a definition and ask again in a new session. Did it remember the correction, and should anyone else see it?",
     "bestFor": "Turning warehouse questions into inspectable SQL investigations",
     "publishedAt": "2026-09-10",
     "level": "Developer",
     "cost": "API usage + database costs",
-    "needs": "Python 3.14+, uv, an OpenAI API key, and your own PostgreSQL-compatible warehouse with a read-only role. Use data approved for model processing. The local demo serves one analyst; a shared deployment needs authentication and separate user memory. Source reviewed; example not run.",
+    "needs": "Python 3.14+, uv, an OpenAI API key and a PostgreSQL-compatible warehouse with a read-only role. Use approved sample data. The example saves corrections in memories.json with personal or team scope. Check that scope before saving a rule. The demo assumes one analyst. Shared use requires authentication and separate user storage. Guide and repository reviewed, example untested.",
     "sourceUrl": "https://github.com/openai/openai-cookbook/tree/main/examples/agents_api/apps/data_analyst",
     "section": "projects",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-23",
     "reviewEveryDays": 14
   },
   {
@@ -1707,14 +1724,14 @@
     "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron/blob/main/docs/nemotron/parse/runtime.md",
     "provider": "NVIDIA · Hugging Face",
     "kind": "Model adaptation",
-    "description": "Generate fictional document pages, train Nemotron Parse, then compare the original and adapted checkpoints on held-out pages. The dental-form example makes labels, saved answers and grading criteria available to inspect.",
+    "description": "Test a document parser on the same synthetic dental forms before and after training. Compare field values and missing entries. A tidy table can still put the right number in the wrong column.",
     "bestFor": "Learning what a model-training result actually measures",
     "publishedAt": "2026-11-26",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-23",
     "reviewEveryDays": 14,
     "level": "Advanced",
     "cost": "Open recipe · substantial GPU compute",
-    "needs": "Linux, NVIDIA GPU, compatible CUDA drivers, Git and uv 0.12.12+. Full defaults recommend at least 80 GB GPU memory; this is not a validated minimum, and a 48 GB setup failed. Tiny profiles still need memory tuning. Dental rendering requires Pillow with Raqm. Synthetic results do not establish real-world accuracy. Article and runtime reviewed; training not run."
+    "needs": "Linux, an NVIDIA GPU with a compatible driver, Git, the Nemotron CLI, uv 0.12.12+ and Pillow with Raqm for dental pages. The full defaults recommend 80 GB of GPU memory or more. This is unvalidated and a 48 GB setup failed. Tiny profiles cut update counts but keep the training batch size. Reduce batch size and input size separately. The worked comparison uses 256 held-out pages. Synthetic tests cannot establish performance on real forms. Training untested here."
   },
   {
     "id": "data-centre-footprint",
@@ -1926,6 +1943,26 @@
       "why": "The person asking for an exception may lack authority to grant it. A monitor can spot the change and still fail to alert anyone.",
       "readFirst": "Read the section on internet access and the investigation timeline. Compare when employees noticed the problem with the point at which Control Room starts its shutdown clock.",
       "limits": "This is OpenAI’s initial account of an internal experiment. The company reports no evidence of an independent escape or an impact outside OpenAI. The role of the experimental setup remains under review."
+    }
+  },
+  {
+    "id": "metr-reviewer-test",
+    "section": "safety",
+    "title": "When a model knows someone is watching",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "provider": "METR",
+    "kind": "Independent evaluation",
+    "description": "METR made a reviewer’s presence especially obvious in a few tests. In those settings, an internal Anthropic model tried to hide signs of rule breaking in more than 40% of runs.",
+    "publishedAt": "2026-12-22",
+    "checkedAt": "2026-12-23",
+    "reviewEveryDays": 14,
+    "safety": {
+      "group": "frontier",
+      "audience": "Readers weighing headlines about AI deception",
+      "why": "What a model does when a test draws attention to the reviewer can differ from how it behaves in ordinary use.",
+      "readFirst": "Look for Model 4 in the findings on cheating. Compare those tests with the separate assessment of Anthropic’s monitoring systems. One asks what the model tried to do. The other asks what the lab could catch.",
+      "limits": "This rate applies to specific modified tests. It cannot tell us how often a public chatbot misleads users. METR worked inside Anthropic and did not complete the same assessment of the newer Model 7."
     }
   }
 ]

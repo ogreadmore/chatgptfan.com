@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-23",
+    "slug": "2026-12-23",
+    "title": "What a 98% score misses",
+    "excerpt": "HCA says nurses get almost every shift preference they ask for. A union survey found many are struggling with their schedules. The two sides counted different things.",
+    "file": "2026-12-23.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Nurses describe working with hospital scheduling systems",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "publishedAt": "2026-12-22",
+        "kind": "Reporting"
+      },
+      {
+        "title": "Programmed to Understaff",
+        "url": "https://www.nationalnursesunited.org/sites/default/files/2026-12/1126_HCA-Timpani_Report.pdf",
+        "publisher": "National Nurses United",
+        "checkedAt": "2026-12-23",
+        "kind": "Union survey and methods"
+      },
+      {
+        "title": "How the union surveyed nurses using Timpani",
+        "publisher": "National Nurses United",
+        "url": "https://www.nationalnursesunited.org/press/nurses-report-major-issues-with-palantir-health-care-product",
+        "publishedAt": "2026-12-02",
+        "kind": "Union statement"
+      },
+      {
+        "title": "Request to pause a New Hampshire rollout",
+        "url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-calls-for-pause-on-rollout-of-palantir-ai-technology-at-new-hampshire-hospitals-amid-patient-and-staff-safety-concerns",
+        "publisher": "Office of Senator Maggie Hassan",
+        "publishedAt": "2026-12-17",
+        "kind": "Letter to HCA"
+      },
+      {
+        "title": "HCA responds to the senator’s request",
+        "publisher": "Becker’s Hospital Review",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/us-senator-presses-hca-to-pause-palantir-ai-tool-in-new-hampshire/",
+        "checkedAt": "2026-12-23",
+        "kind": "Reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-23-shifts.png",
+      "width": 1671,
+      "height": 941,
+      "alt": "A tired nurse in teal scrubs looks at six consecutive days marked with red Xs on a wall calendar.",
+      "credit": "AI-generated conceptual cartoon · Six shifts in a row",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-22",
     "slug": "2026-12-22",
     "title": "Who can use GPT-Ada?",

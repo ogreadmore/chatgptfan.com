@@ -1765,6 +1765,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-23-shifts.png",
+      "brief": "2026-12-23",
+      "sha256": "1a3eafd942049ed461bb809f92e2424b3ef58d28c95883cff5c871c37689b684",
+      "reviewedAt": "2026-12-23",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A nurse in teal scrubs frowns at a wall calendar. Six red Xs fill adjacent squares of one seven-day row, with a single clear day at the end. That visible stretch illustrates the six consecutive shifts in the reporting. Both eyes look toward the marks. The head and bun clear the frame, one neck joins two shoulders, and each upper arm continues in its own sleeve through the bottom edge. No visible forearms, hands, fingers or legs. The badge clips to the pocket, both calendar rings meet the paper, and the shadow sits on the wall. Rechecked the final PNG and desktop and phone home and article previews. All six marks and the full face also read clearly on the actual split sharing card.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

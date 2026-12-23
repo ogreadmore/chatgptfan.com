@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "items": [
+    {
+      "accountId": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2135495906405532006",
+      "title": "OpenAI describes a two-week game build",
+      "summary": "OpenAI says its team built two games in two weeks with GPT-Ada. Its write-up shows how artists adjusted character expressions. The timeline is a company example, with no estimate for a typical studio.",
+      "publishedAt": "2026-12-22",
+      "coveredAt": "2026-12-23",
+      "checkedAt": "2026-12-23",
+      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-23",
+      "sourceName": "OpenAI on X · public archive"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2135039666764259504",
@@ -121,16 +132,6 @@
       "checkedAt": "2026-12-14",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-11-30",
       "sourceName": "Public post archive · cross-checked against OpenAI’s original statement"
-    },
-    {
-      "accountId": "sama",
-      "url": "https://x.com/sama/status/2125638790593274259",
-      "title": "Private Inference enters a limited customer test",
-      "summary": "Sam Altman says OpenAI is testing Private Inference with a small group of customers. The company describes confidential computing and access controls; this is a limited test, not general availability or independent proof of its security.",
-      "coveredAt": "2026-11-25",
-      "checkedAt": "2026-11-26",
-      "sourceUrl": "https://openai.com/business/private-intelligence/",
-      "sourceName": "OpenAI · product page; post checked through public archive"
     }
   ]
 }
