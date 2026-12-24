@@ -1788,6 +1788,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-24-monitor.png",
+      "brief": "2026-12-24",
+      "sha256": "7aff2bde89558fce461ba4e48e255abb5deb0c161e055f18c6d5fa632b051802",
+      "reviewedAt": "2026-12-24",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A technician looks up at a wall camera. Its single black cord ends in a free orange plug, both prongs exposed. The servers below have green lights. The contrast shows how work can continue without monitoring, the lapse in OpenAI's EIM-1 research environment. This is an analogy. Two inspections of the full image found one intact head, aligned gaze and raised brows, a neck meeting the collar and two shoulders leading naturally into cropped sleeves. No forearms, hands, fingers, legs or stray limbs. The mount and cable are distinct. The face, camera, loose plug and lit rack stay clear on the desktop and 390px homepage and article, and on the actual 1200×630 sharing card.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

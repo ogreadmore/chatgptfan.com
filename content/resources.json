@@ -375,6 +375,23 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "sound-cue",
+    "section": "projects",
+    "title": "Can you hear the ball land?",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "provider": "ChatGPT Fan exercise · OpenAI guide",
+    "kind": "Sound design",
+    "level": "Beginner",
+    "description": "Make a ball bounce once. Match a thud to the instant it hits the floor, then delay the sound. How late can it be before the bounce feels wrong?",
+    "bestFor": "Learning to time a sound effect to a visible event",
+    "publishedAt": "2026-12-23",
+    "checkedAt": "2026-12-24",
+    "reviewEveryDays": 14,
+    "cost": "Paid ChatGPT plan · usage limits",
+    "needs": "On web or desktop, use Codex or open Work in ChatGPT with higher reasoning. Ask for a three-second animation with one bounce at the one-second mark and one soft thud on impact. Replay it. Ask for a second version with only the thud moved half a second later. Compare both at the same volume, then halve the delay. Sound is rolling out to paid plans. Managed access may vary. Instant, API calls and uploaded audio inputs are unsupported. Guide reviewed, timing untested."
+  },
+  {
     "id": "shift-patterns",
     "section": "projects",
     "title": "Same hours, different weeks",
@@ -596,13 +613,13 @@
     "provider": "Simon Willison · Datasette",
     "kind": "Data analysis",
     "level": "Intermediate",
-    "description": "Follow Simon Willison’s new local-model walkthrough. Ask a question about a public SQLite database, inspect the SQL and underlying rows, then try a small dashboard. Choose the local model explicitly.",
+    "description": "Ask a local model which day has the most entries in a public database. Read its SQL. Did it count rows, distinct events or something else? Check the result before building a dashboard.",
     "bestFor": "Learning to verify AI-assisted data analysis",
     "publishedAt": "2026-12-09",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-24",
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
-    "needs": "The llama-server plugin supports macOS and Linux, not Windows. Install Datasette Agent and a recent llama-server; Apple Silicon has a companion package. Allow disk and memory for the chosen model. Use non-sensitive sample data and inspect generated queries. Local inference can work offline after setup; added network tools can still send data out. Documentation reviewed, not run here."
+    "needs": "The plugin works on macOS and Linux. Windows is unsupported. Install Datasette Agent, the plugin and a recent llama-server. A companion package bundles the server on Apple Silicon. Select a local model explicitly. The walkthrough compares downloads of 2.7 GB and 58.8 GB. Allow memory to run the model too. Inference can work offline after setup. Network tools can still send data out. Guide and repository reviewed, example untested."
   },
   {
     "id": "research-search-sandbox",
@@ -1007,11 +1024,11 @@
     "provider": "AWS",
     "kind": "Cost control",
     "level": "Developer",
-    "description": "A guide to setting a monthly project spending ceiling that pauses resources when reached. Useful for experiments that create cloud infrastructure; compare a real stop with a notification-only budget alert.",
-    "checkedAt": "2026-12-17",
+    "description": "Before an experiment starts, decide which resources you can afford to pause. AWS can stop a project when it reaches its spending limit. You can also block new launches earlier.",
+    "checkedAt": "2026-12-24",
     "cost": "Free guide · paid AWS usage",
     "bestFor": "Containing cloud costs during agent experiments",
-    "needs": "A supported AWS project on a Paid Plan, managed by its owner. The minimum is US$20 or a higher usage estimate; credits are excluded from the pre-tax limit. Reaching it pauses resources and can interrupt a live service. Optional early controls act sooner. US-number SMS alerts can be enabled per project at 90%, but do not replace email. After 90 days without action following a pause, AWS deletes project data; plan recovery and backups.",
+    "needs": "Only the project owner can set the limit on a supported Paid Plan. AWS allows up to ten projects with limits. The monthly pre-tax minimum is the higher of US$20 or the AWS usage estimate. Credits don’t count. Optional US text alerts at 90% supplement email. Some resources need a manual restart. Back up your data. AWS permanently deletes project data after 90 days of inaction following a pause.",
     "reviewEveryDays": 14
   },
   {
@@ -1413,11 +1430,11 @@
     "kind": "Release guide",
     "level": "Beginner",
     "learningStage": "start",
-    "description": "A dot can take meeting notes using computer audio without appearing on the attendee list. Get everyone’s permission first. Notes and action items go to ChatGPT Space.",
-    "checkedAt": "2026-12-23",
-    "publishedAt": "2026-12-22",
+    "description": "For sound effects in ChatGPT, use Work with higher reasoning on web or desktop. For meeting notes, check your Mac, workspace settings and everyone’s permission first.",
+    "checkedAt": "2026-12-24",
+    "publishedAt": "2026-12-23",
     "cost": "Free notes · rollout eligibility varies",
-    "needs": "Rolling out on macOS to eligible Business and Enterprise users. Enterprise admins must enable it. Check who can read the notes before sharing. Separately, Live 1.2 camera and screen sharing require Plus or Pro on iOS or Android. Free and Go get audio only. OpenAI plans to retire Legacy Read Aloud on January 5, 2027 and end support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs on January 15. Existing installations won’t be disabled.",
+    "needs": "Sound is rolling out to paid plans, with usage limits. Instant and the API don’t offer it. On eligible Business and Enterprise Macs, a dot can use computer audio without appearing on the attendee list. Enterprise admins must enable it. Notes and actions go to ChatGPT Space. Check access before sharing. Live 1.2 camera and screen sharing require Plus or Pro on iOS or Android. Legacy Read Aloud retires January 5, 2027. Official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs ends January 15. Existing installations won’t be disabled.",
     "bestFor": "Understanding what changed and whether you have access",
     "reviewEveryDays": 14
   },
@@ -1449,12 +1466,12 @@
     "provider": "OpenAI · company pilot",
     "kind": "Small-business support",
     "level": "All levels",
-    "description": "Eligible independent US small businesses can apply for free local AI help and three months of ChatGPT Business. Pick one task for the visit and check the pilot map for nearby partners.",
-    "checkedAt": "2026-12-22",
+    "description": "Independent US small businesses can apply for free local AI help and three months of ChatGPT Business. Check the map before making plans. You can apply even if your town isn’t listed.",
+    "checkedAt": "2026-12-24",
     "publishedAt": "2026-11-23",
     "reviewEveryDays": 7,
     "cost": "Free business participation · selective partner program",
-    "needs": "Nonprofits can apply. Software and SaaS companies, venture-backed firms and businesses owned by private equity are excluded. Local help depends on availability. The separate partner role involves at least four full days a month plus a monthly workshop. OpenAI lists a contractor stipend of up to $8,000 a month. It doesn’t specify how it sets the amount or how long it pays. Keep sensitive records out of applications. Save corrections instead of submitting a duplicate.",
+    "needs": "Nonprofits can apply. Software and SaaS companies, venture-backed firms and businesses owned by private equity are excluded from business help. Name one task and flag sensitive data categories without including records. Save the confirmation screen. Hold corrections for now instead of reapplying. Partners have a separate application. OpenAI asks for at least four full days a month plus a workshop and lists a contractor stipend of up to $8,000 a month. Amount and duration are unspecified.",
     "bestFor": "Finding hands-on local support or assessing a partner application"
   },
   {
@@ -1585,6 +1602,26 @@
     "reviewEveryDays": 14
   },
   {
+    "id": "whistleblower-letters",
+    "section": "safety",
+    "title": "Can employees speak up about AI risks?",
+    "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf",
+    "sourceUrl": "https://www.investing.com/news/stock-market-news/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-5102720",
+    "provider": "US Senate · Richard Blumenthal",
+    "kind": "Oversight letters · PDF",
+    "description": "Senator Richard Blumenthal warned the leaders of OpenAI, Google, Meta and SpaceX against discouraging employees from reporting misconduct or cooperating with Senate investigators.",
+    "publishedAt": "2026-12-23",
+    "checkedAt": "2026-12-24",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "policy",
+      "audience": "Readers asking how problems inside a lab reach outside investigators",
+      "why": "An outside reviewer may never see a problem that an employee notices first. The letters explain what the Senate panel wants to hear about.",
+      "readFirst": "Find the letter addressed to Sam Altman. Separate the panel’s warning from the allegations it cites. Compare the requests to the other companies.",
+      "limits": "These letters give the senator’s position. They do not establish that any company retaliated or resolve the disputes they describe."
+    }
+  },
+  {
     "id": "four-state-motion",
     "section": "safety",
     "title": "Who decides which AI models need inspection?",
@@ -1647,15 +1684,15 @@
     "url": "https://huggingface.co/blog/inkling2mini",
     "provider": "Hugging Face · Thinking Machines model",
     "kind": "Local AI",
-    "description": "Try Inkling 2 Mini with an image and a question on your own computer. The guide covers Llama App, Transformers, and Apple’s MLX, with examples that turn sketches into small web apps.",
+    "description": "Draw a simple form on paper. Ask Inkling 2 Mini to describe it, then turn it into a web page. Compare the labels and field order with your sketch before you try the code.",
     "bestFor": "Experimenting with a local multimodal model",
     "publishedAt": "2026-11-20",
     "level": "Intermediate",
     "cost": "Open weights · local hardware",
-    "needs": "Choose the standard Inkling 2 Mini model and a supported runtime. The model card recommends 32 GB or more of unified memory or VRAM; Hugging Face’s suggested 4-bit variant fits that class of hardware. Weights use Apache 2.0. Check generated answers and code yourself. Source and model card reviewed; model not run.",
+    "needs": "Use your own sketch without personal details. The Llama App runs on macOS and Windows. Choose the standard Mini model with image support. Hugging Face recommends the IQ4_NL variant for most users and says it fits in 32 GB of GPU or unified memory. Leave room for other apps. The guide also covers Transformers and MLX. Apache 2.0 weights. Guide and model card reviewed, model untested here.",
     "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "section": "projects",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-24",
     "reviewEveryDays": 14
   },
   {
@@ -1928,21 +1965,21 @@
   {
     "id": "eim1-missed-alert",
     "section": "safety",
-    "title": "Why a monitor let an access change pass",
+    "title": "What happened to the two monitors?",
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "sourceUrl": "https://openai.com/index/control-room/",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
     "provider": "OpenAI",
-    "kind": "Preliminary incident report",
-    "description": "An employee gave an experimental model internet access outside the approved limits. OpenAI says its monitor spotted the change and skipped human review because the user had requested it.",
+    "kind": "Incident report · updated Dec 23",
+    "description": "OpenAI says a Codex monitor noticed a change and let it pass. In a separate research environment, the employee had removed monitoring. The company has since cleared EIM-1 for internal use under tighter rules.",
     "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-24",
     "reviewEveryDays": 3,
     "safety": {
       "group": "frontier",
-      "audience": "People deciding who can grant an AI agent extra access",
-      "why": "The person asking for an exception may lack authority to grant it. A monitor can spot the change and still fail to alert anyone.",
-      "readFirst": "Read the section on internet access and the investigation timeline. Compare when employees noticed the problem with the point at which Control Room starts its shutdown clock.",
-      "limits": "This is OpenAI’s initial account of an internal experiment. The company reports no evidence of an independent escape or an impact outside OpenAI. The role of the experimental setup remains under review."
+      "audience": "Readers evaluating a lab’s decision to restart an experiment",
+      "why": "Approval at the start of a run tells you little about whether its safeguards stayed in place.",
+      "readFirst": "Read the December 23 update first. Compare it with the original pause notice below. Which checks does OpenAI say it has tested, and which are still in development?",
+      "limits": "This is the lab’s own account. OpenAI found no evidence that EIM-1 escaped on its own or that anyone outside the company was affected. Its related study revises how it interprets the agents’ goals."
     }
   },
   {

@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-24",
+    "slug": "2026-12-24",
+    "title": "OpenAI clears EIM-1 for a restart",
+    "excerpt": "OpenAI says one monitor noticed a safeguard had been switched off. Another monitor was missing. What happens if monitoring stops during the next experiment?",
+    "file": "2026-12-24.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "What changed in the EIM-1 investigation",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "publishedAt": "2026-12-23",
+        "kind": "December 23 incident update"
+      },
+      {
+        "title": "OpenAI’s decision to resume internal use of EIM-1",
+        "publisher": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
+        "publishedAt": "2026-12-23",
+        "kind": "Reporting"
+      },
+      {
+        "title": "A Sonnet for Another Machine",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "publishedAt": "2026-12-23",
+        "kind": "Research retrospective"
+      },
+      {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/openai-safety-cases-update/",
+        "publishedAt": "2026-12-22",
+        "kind": "Company policy"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-24-monitor.png",
+      "width": 1671,
+      "height": 941,
+      "alt": "A puzzled technician looks up at a security camera. Its orange plug hangs loose above a rack of servers with green lights.",
+      "credit": "AI-generated conceptual cartoon · A camera without power",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-23",
     "slug": "2026-12-23",
     "title": "What a 98% score misses",

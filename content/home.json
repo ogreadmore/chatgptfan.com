@@ -1,26 +1,26 @@
 {
-  "reviewedAt": "2026-12-23",
+  "reviewedAt": "2026-12-24",
   "resources": [
     "chat-model-rollout",
     "academy",
-    "dotmail-recipient-control",
+    "skydive-controls",
     "wharton-gail",
     "chatgpt-space",
     "ms-genai",
     "zotero",
-    "skydive-controls",
+    "dotmail-recipient-control",
     "hf-agents"
   ],
   "projects": [
+    "sound-cue",
     "shift-patterns",
-    "translation-deadline",
     "app-migration-rehearsal",
+    "translation-deadline",
     "weather-ensemble",
-    "cohere-transcript-comparison",
-    "public-data-import"
+    "datasette-analysis"
   ],
   "money": [
-    "fsb-ai-adoption",
+    "aws-project-spend-limit",
     "openworks-pilot",
     "entry-level-payrolls"
   ],
@@ -31,14 +31,36 @@
     "four-state-motion"
   ],
   "social": [
+    "https://x.com/sama/status/2135841878721589325",
     "https://x.com/OpenAI/status/2135495906405532006",
+    "https://x.com/gdb/status/2135636807824126178",
     "https://x.com/sama/status/2134459705598894566",
     "https://x.com/OpenAI/status/2133960979360985268",
-    "https://x.com/OpenAI/status/2132963443158511930",
-    "https://x.com/OpenAI/status/2132580140375040288",
-    "https://x.com/OpenAI/status/2130769873542205743"
+    "https://x.com/OpenAI/status/2132580140375040288"
   ],
   "excludeNewsUrls": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+    "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+    "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+    "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+    "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+    "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+    "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+    "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
     "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
     "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
@@ -796,11 +818,11 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=gC27QLuCSAA",
+    "https://www.youtube.com/shorts/XBz1yGo2NH4",
+    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
     "https://www.youtube.com/watch?v=Ja10jidCRf8",
     "https://www.youtube.com/watch?v=dUREvHCxutY",
-    "https://www.youtube.com/watch?v=-UymVrp2UnA",
-    "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "https://www.youtube.com/watch?v=oFLKMW2BvLA"
+    "https://www.youtube.com/watch?v=X4SyCMN4P8Y"
   ]
 }

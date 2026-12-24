@@ -68,6 +68,7 @@
       "question": "Who decides, and what could change?",
       "description": "Research on industry power and proposals for stronger public control, including a pause in frontier development. These sources make arguments you can examine and act on.",
       "resources": [
+        "whistleblower-letters",
         "four-state-motion",
         "frontier-injunction-complaint",
         "parliament-redacted-evidence",
@@ -89,8 +90,8 @@
       "question": "What could more capable systems do?",
       "description": "Deeper reading on autonomous capabilities, deception, safeguards, and the pace of development. Best approached with attention to methods and uncertainty.",
       "resources": [
-        "metr-reviewer-test",
         "eim1-missed-alert",
+        "metr-reviewer-test",
         "frontier-loss-metrics",
         "codex-decision-quiz",
         "monitoring-side-tasks",
