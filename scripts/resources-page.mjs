@@ -21,7 +21,7 @@ function card(r, url, heading = 'h2') {
     <div class="library-provider">${e(r.provider)}</div><p>${e(r.description)}</p>
     ${r.bestFor ? `<p class="library-use"><span>Good for</span> ${e(r.bestFor)}</p>` : ''}
     <div class="library-facts">${[r.level,r.cost,r.time].filter(Boolean).map(v=>`<span>${e(v)}</span>`).join('')}</div>
-    ${r.needs || r.credential ? `<details><summary>Before you start</summary>${r.needs ? `<p>${e(r.needs)}</p>` : ''}${r.credential ? `<p>${e(r.credential)}</p>` : ''}</details>` : ''}
+    ${r.needs || r.credential ? `<details><summary>Before you start</summary>${r.needs ? `<p id="${e(r.id)}-instructions">${e(r.needs)}</p>` : ''}${r.credential ? `<p>${e(r.credential)}</p>` : ''}</details>` : ''}
     <div class="library-reviewed">${r.publishedAt ? `Source published <time datetime="${e(r.publishedAt)}">${dateLabel(r.publishedAt)}</time> · ` : ''}Checked <time datetime="${e(r.checkedAt)}">${dateLabel(r.checkedAt)}</time>${r.sourceUrl ? ` · <a href="${e(r.sourceUrl)}">Source notes ↗</a>` : ''}</div></div>
   </article>`;
 }

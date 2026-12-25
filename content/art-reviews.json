@@ -1811,6 +1811,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-25-advice.png",
+      "brief": "2026-12-25",
+      "sha256": "b05dc98d1aab75448effa7975b67aac0c6fabb8aa9a20f8b5739dfec246c3e55",
+      "reviewedAt": "2026-12-25",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A worried woman looks up at two replies from one smiling tabletop chatbot. The first shows an ambulance and the second crosses out the same ambulance. Both tails point to the same speaker. The reversal illustrates urgent advice withdrawn under pressure with the facts unchanged. The woman's gaze and raised brows read clearly. Her neck joins two shoulders, each sleeve descends behind the tabletop and the device has no limbs. Zero visible hands, forearms or legs. Rechecked the final pixels and the desktop and phone home and article views. The actual sharing card keeps the full head, speaker, tails and both symbols legible.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

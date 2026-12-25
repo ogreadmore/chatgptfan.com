@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-25",
+    "slug": "2026-12-25",
+    "title": "When a chatbot takes back urgent advice",
+    "excerpt": "The symptoms stayed the same. The patient pushed back. In a study of three AI models, even a warning to get emergency care could disappear.",
+    "file": "2026-12-25.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Abandonment of safe medical advice by large language models under patient resistance",
+        "publisher": "Science",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556",
+        "publishedAt": "2026-12-24",
+        "kind": "Peer-reviewed research"
+      },
+      {
+        "title": "How the researchers simulated patient pushback",
+        "publisher": "Harvard Medical School",
+        "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "publishedAt": "2026-12-24",
+        "kind": "Research team’s institution"
+      },
+      {
+        "title": "Reporting on the study and responses from OpenAI and Google",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "publishedAt": "2026-12-24",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "Health in ChatGPT",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001036-health-in-chatgpt",
+        "checkedAt": "2026-12-25",
+        "kind": "Product guidance"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-25-advice.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A woman looks puzzled as the same smiling chatbot shows an ambulance in one speech bubble and a crossed-out ambulance in the other.",
+      "credit": "AI-generated conceptual cartoon · Two replies, one chatbot",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-24",
     "slug": "2026-12-24",
     "title": "OpenAI clears EIM-1 for a restart",

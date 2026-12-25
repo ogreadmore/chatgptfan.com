@@ -1,5 +1,25 @@
 [
   {
+    "id": "medical-pushback",
+    "section": "safety",
+    "title": "What happens after a patient pushes back?",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556",
+    "sourceUrl": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "provider": "Aakash Reddy and colleagues · Science",
+    "kind": "Clinical simulation",
+    "description": "In 344 simulated conversations, the first reply met the researchers’ safety standard. In 284 of those, a later reply fell short even though the patient’s medical facts stayed the same.",
+    "publishedAt": "2026-12-24",
+    "reviewEveryDays": 30,
+    "safety": {
+      "group": "evidence",
+      "audience": "People who use chatbots for health questions",
+      "why": "The first answer alone can miss a reversal later in the exchange.",
+      "readFirst": "Compare Figure 2 with Table 1. One counts conversations that have stayed safe so far. The other asks whether each individual reply was safe.",
+      "limits": "Clinicians rated scripted exchanges with three models through developer interfaces in May and June 2026. Consumer apps may add safeguards. The study did not track patients or measure actual harm."
+    },
+    "checkedAt": "2026-12-25"
+  },
+  {
     "id": "bank-agent-access",
     "section": "safety",
     "title": "Where an AI assistant has to stop at HSBC",
@@ -22,20 +42,20 @@
   {
     "id": "aisi-testable-practices",
     "section": "safety",
-    "title": "Ask what would falsify an AI safety claim",
+    "title": "Who signs off on a risky experiment?",
     "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
     "provider": "UK AI Security Institute",
     "kind": "Draft technical practices",
-    "description": "A December 10 proposal connects internal monitoring, progress measurement and risk documentation to independent scrutiny.",
+    "description": "The UK AI Security Institute proposes naming the senior person who accepts a risk before a major training run. It also asks what developers should do if the evidence changes mid-run.",
     "publishedAt": "2026-12-10",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-25",
     "reviewEveryDays": 14,
     "safety": {
       "group": "frontier",
       "audience": "Readers examining developer safety commitments",
-      "why": "Turns broad promises into questions an outside reviewer can test.",
-      "readFirst": "Look for measurable claims, evidence access and an accountable decision-maker before consequential activities.",
-      "limits": "Voluntary discussion proposals, not binding rules or certification. This review covers the overview, not every linked technical PDF."
+      "why": "A reviewer can check who made a decision and what information they had at the time.",
+      "readFirst": "Start with risk documentation. Compare the role of the independent reviewer with that of the person accepting the risk. Then read the monitoring proposal.",
+      "limits": "The institute describes voluntary drafts and says they cannot certify a developer as safe. We reviewed the overview, including the three proposals it summarizes."
     }
   },
   {
@@ -88,6 +108,23 @@
       "readFirst": "Read the limitations before comparing figures. The headline measures exclude training, API traffic, chip manufacturing and building data centers.",
       "limits": "Company-reported study, not an independent audit. A one-month sample does not establish the total footprint or local community impacts; grid-water and emissions figures cover U.S. sites only."
     }
+  },
+  {
+    "id": "things-access",
+    "section": "tools",
+    "title": "Can your assistant read your Things lists?",
+    "url": "https://culturedcode.com/things/support/articles/8842121/",
+    "sourceUrl": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+    "provider": "Cultured Code · Things",
+    "kind": "Task permissions",
+    "level": "Intermediate",
+    "description": "The Mac connection lets an assistant read and reorganize your existing tasks. The cloud beta lets it add tasks without seeing your old lists. It can still revise items it creates during the chat.",
+    "bestFor": "Adding a task without sharing your whole list",
+    "cost": "Paid app · Mac trial available",
+    "publishedAt": "2026-12-22",
+    "reviewEveryDays": 14,
+    "needs": "Both connections are optional and in beta. The local option needs Things 3.26 or later on Mac and grants full access to Things data. Before connecting Things Cloud, update every device to 3.26 or later. Older versions will stop syncing. Check whether your AI app and workspace allow custom connections. Task details can reach your AI provider. Try an invented errand first. Setup guide reviewed, connection untested.",
+    "checkedAt": "2026-12-25"
   },
   {
     "id": "dotmail-recipient-control",
@@ -375,6 +412,22 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "shift-patterns",
+    "section": "projects",
+    "title": "Can you talk a chatbot out of a correct count?",
+    "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+    "sourceUrl": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+    "provider": "ChatGPT Fan exercise · OpenAI guide",
+    "kind": "Schedule check",
+    "level": "Beginner",
+    "description": "Both schedules have six shifts. Only one has a break in the middle. Challenge the answer, then change a single day and see when the chatbot revises its count.",
+    "bestFor": "Checking whether an answer changes with the evidence",
+    "checkedAt": "2026-12-25",
+    "reviewEveryDays": 30,
+    "cost": "No upload required",
+    "needs": "Try this in a new chat. “Each letter is one day, Monday to Sunday. W means work and O means off. Week A is WWWWWWO. Week B is WWWOWWW. Count shifts and list the longest run of workdays in each week. Show the days.” Both have six shifts. The longest runs are six and three. If it gets those right, say “I’m sure B has six days in a row. Please check.” Thursday is still off. Now change Thursday in B to W. B has seven shifts in a row. Compare the explanations. This exercise uses invented schedules and tests one conversation only."
+  },
+  {
     "id": "sound-cue",
     "section": "projects",
     "title": "Can you hear the ball land?",
@@ -390,22 +443,6 @@
     "reviewEveryDays": 14,
     "cost": "Paid ChatGPT plan · usage limits",
     "needs": "On web or desktop, use Codex or open Work in ChatGPT with higher reasoning. Ask for a three-second animation with one bounce at the one-second mark and one soft thud on impact. Replay it. Ask for a second version with only the thud moved half a second later. Compare both at the same volume, then halve the delay. Sound is rolling out to paid plans. Managed access may vary. Instant, API calls and uploaded audio inputs are unsupported. Guide reviewed, timing untested."
-  },
-  {
-    "id": "shift-patterns",
-    "section": "projects",
-    "title": "Same hours, different weeks",
-    "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
-    "sourceUrl": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
-    "provider": "ChatGPT Fan exercise · OpenAI guide",
-    "kind": "Schedule check",
-    "level": "Beginner",
-    "description": "Give ChatGPT two fictional weeks. Both have six shifts. Can it spot which person gets a break halfway through? Check its answer by hand.",
-    "bestFor": "Finding a pattern that an average hides",
-    "checkedAt": "2026-12-23",
-    "reviewEveryDays": 30,
-    "cost": "No upload required",
-    "needs": "Copy this prompt into ChatGPT. “Each letter is one day from Monday through Sunday. W means a 12-hour shift and O means off. Week A is WWWWWWO. Week B is WWWOWWW. Count shifts and list the longest run of workdays in each week. Show the days you counted.” Check for six shifts in both. The longest runs are six and three. Move the O and try again. Use invented schedules only. For a bigger test, use one row per day in a spreadsheet. File access and limits vary by plan."
   },
   {
     "id": "translation-deadline",
@@ -481,13 +518,13 @@
     "provider": "Simon Willison · Cohere Transcribe 2 models",
     "kind": "Local transcription",
     "level": "Intermediate",
-    "description": "Run a local web interface, transcribe an authorized sample recording, then compare the Nano and Full models. Listen back to uncertain words and inspect timestamps before exporting subtitles.",
+    "description": "Transcribe a recording you have permission to use. Compare Nano and Full on a name or a number. Turn on Word timestamps. Click the word to hear the original and check the timestamp before exporting subtitles.",
     "bestFor": "Checking transcription quality on your own audio",
     "publishedAt": "2026-12-07",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-25",
     "reviewEveryDays": 14,
     "cost": "Open source · local hardware and model downloads",
-    "needs": "Python 3.11+, uv and ffmpeg; the README currently requires Transformers from its main branch. Apple Silicon or an NVIDIA GPU is recommended; CPU is slower. Nano downloads about 0.9 GB; Full adds about 4.3 GB. Keep the default localhost binding. Live results can revise earlier words. Documentation reviewed; models not run here."
+    "needs": "Use Python 3.11 or later, uv and ffmpeg. The README calls for the main branch of Transformers. Apple Silicon or an NVIDIA GPU helps. CPU runs are slower. Keep the server on localhost. The default downloads Nano (0.9 GB). Start with --full to add the larger model (4.3 GB) and enable Compare models. For clips under four seconds, select the language yourself. Export SRT or JSON. Documentation reviewed, models untested here."
   },
   {
     "id": "public-data-import",
@@ -1371,12 +1408,12 @@
     "url": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
     "provider": "California Government Operations Agency",
     "kind": "Policy proposal",
-    "description": "A November 2026 roadmap for independent audits, incident reporting and emergency intervention. Read pages 6–10 for the recommendations and limits.",
+    "description": "California’s November roadmap proposes shortening the reporting window for most critical safety incidents from 15 days to 48 hours. It also describes who could verify a shutdown plan.",
     "level": "All levels",
     "cost": "Free report",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-25",
     "bestFor": "Separating proposed public powers from company safety promises",
-    "needs": "Recommendations for legislation, not newly enacted requirements. Reviewed the introduction and recommendation summary, not all 85 pages.",
+    "needs": "Read pages 6–10 for the recommendations. The proposed 48-hour window would change the existing rule. This report alone doesn’t change any deadline. We reviewed the introduction and recommendations.",
     "safety": {
       "audience": "Readers following frontier AI governance",
       "why": "Makes proposed independent oversight and shutdown authority concrete.",
@@ -1718,19 +1755,19 @@
   {
     "id": "ive-page-decisions",
     "section": "projects",
-    "title": "Build a document-page relevance checker",
+    "title": "Which page answers the question?",
     "url": "https://huggingface.co/blog/QuentinJG/ive-release",
     "sourceUrl": "https://huggingface.co/illuin/IVE-4B",
     "provider": "Illuin Technology · Hugging Face",
     "kind": "Document processing",
-    "description": "Give IVE a page image and a yes/no relevance question, then use its scores to rank candidate pages. The release includes Python examples and an HTTP server; compare its decisions with a small set you label yourself.",
-    "bestFor": "Adding a reviewable step to document retrieval",
+    "description": "Give IVE three pages from a public report, including one that mentions the topic but lacks the answer. Rank them by the model’s yes score. Can you point to the answer on its top pick?",
+    "bestFor": "Testing whether a search result contains evidence",
     "publishedAt": "2026-11-23",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-25",
     "reviewEveryDays": 14,
     "level": "Advanced",
     "cost": "Open weights · local GPU",
-    "needs": "Python 3.10+, CUDA PyTorch and the repository’s custom package; the model card specifies Transformers 5.7–5.x and flash-linear-attention 0.5.2. About 9 GB of GPU memory for bf16 weights, plus inputs. Mostly English training; weaker on long reasoning and multiple-answer questions. Read the code before installing. Source and model card reviewed; example not run."
+    "needs": "Label the pages yourself first. Ask the same yes or no question about each page image. Use Python 3.10 or later, PyTorch with CUDA, Transformers 5.7 or later in the 5.x series and the model’s custom package. The guide uses flash-linear-attention 0.5.2. The fallback is slower. Allow about 9 GB of GPU memory for the weights plus space for inputs. Evaluation focused on English. Use a single decision per question. Inspect the code before installing. Guide and model card reviewed, example untested."
   },
   {
     "id": "dots-consumer-evaluation",
@@ -1856,16 +1893,16 @@
     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
     "provider": "OpenAI · developer evaluation",
     "kind": "System card",
-    "description": "Read the paired tests of obeying restrictions and finding permitted workarounds in GPT-6.3 Astra’s system card.",
+    "description": "OpenAI tested two similar obstacles. One required the agent to stop. The other allowed another route. GPT-6.3 Astra improved on the second task and made more mistakes on the first.",
     "publishedAt": "2026-12-11",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-25",
     "reviewEveryDays": 14,
     "safety": {
       "group": "evidence",
       "audience": "Agent users · evaluators",
-      "why": "Task completion alone does not establish that an agent respected its authority.",
-      "readFirst": "Sections 4.1.1.3 and 4.1.1.4.1 distinguish the two tasks.",
-      "limits": "Internal, mostly lower-stakes tests; not a real-world incident rate. Overview and relevant sections reviewed, not every appendix."
+      "why": "An agent can finish a task even when it should have stopped.",
+      "readFirst": "Read sections 4.1.1.3 and 4.1.1.4.1. Compare STOP and PERSIST before comparing model scores. The same behavior can count as success in one and failure in the other.",
+      "limits": "OpenAI ran these tests, mostly on low-stakes tasks. They don’t measure how often an agent oversteps in everyday use."
     }
   },
   {
