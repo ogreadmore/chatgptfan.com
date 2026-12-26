@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-26",
+    "slug": "2026-12-26",
+    "title": "Is that a camera in your glasses?",
+    "excerpt": "Meta says its glasses signal when the camera is recording. An Amsterdam judge wanted evidence that people nearby actually notice the light.",
+    "file": "2026-12-26.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Amsterdam court summary of the two interim rulings (Dutch)",
+        "publisher": "Amsterdam District Court",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+        "publishedAt": "2026-12-24",
+        "kind": "Court announcement"
+      },
+      {
+        "title": "Offlimits and Firewall v. Meta and Luxottica, paragraphs 4.31, 4.35, 4.48 and 5 (Dutch)",
+        "publisher": "Amsterdam District Court",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12601",
+        "publishedAt": "2026-12-24",
+        "kind": "Interim ruling"
+      },
+      {
+        "title": "Consumentenbond v. Meta, paragraph 5 (Dutch)",
+        "publisher": "Amsterdam District Court",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+        "publishedAt": "2026-12-24",
+        "kind": "Related interim ruling"
+      },
+      {
+        "title": "Dutch sales order and Meta’s response",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+        "publishedAt": "2026-12-24",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "How the capture light works on Ray-Ban Meta glasses",
+        "publisher": "Ray-Ban",
+        "url": "https://www.ray-ban.com/usa/v/how-long-can-ray-ban-meta-glasses-record",
+        "checkedAt": "2026-12-26",
+        "kind": "Manufacturer’s guide"
+      },
+      {
+        "title": "The Dutch regulator’s assessment of six pairs of camera glasses",
+        "publisher": "Dutch Data Protection Authority",
+        "url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
+        "publishedAt": "2026-11-19",
+        "kind": "Regulator’s findings"
+      },
+      {
+        "title": "How people in Great Britain feel about smart glasses",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "publishedAt": "2026-12-25",
+        "kind": "Ipsos polling and reporting"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-26-camera-glasses.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A man leans close and squints at a tiny camera set into the corner of a pair of black eyeglasses.",
+      "credit": "AI-generated conceptual cartoon · Spot the camera",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-25",
     "slug": "2026-12-25",
     "title": "When a chatbot takes back urgent advice",

@@ -27,6 +27,11 @@ test('Homepage selections reference the right collections and its detail links r
   assert.throws(()=>validateHome({...config,safety:[config.safetyFeature]},resources,posts),/duplicate/);
   const base=('/'+(process.env.BASE_PATH??'').replace(/^\/+|\/+$/g,'')).replace(/\/$/,'');
   const html=await readFile('dist/index.html','utf8');
+  for(const id of config.projects.slice(0,3)){
+    if(!resources.find(r=>r.id===id).needs) continue;
+    assert.ok(html.includes(`href="${base}/resources/projects/#${id}-instructions">Before you start`),
+      'Featured project should open its instructions for '+id);
+  }
   for(const [,href] of html.matchAll(/href="([^"#]+#[^"]+)"/g)) {
     if(!href.startsWith(base+'/')) continue;
     const [path,id]=href.slice(base.length).split('#');

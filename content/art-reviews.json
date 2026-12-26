@@ -1834,6 +1834,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-26-camera-glasses.png",
+      "brief": "2026-12-26",
+      "sha256": "ce7ae60483d065beafbac1adfae630836a53191497d7f50ea31c42f975fae324",
+      "reviewedAt": "2026-12-26",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A gray-haired man bends to table height and squints at a camera set into the corner of an ordinary black spectacle frame. The glasses rest on the surface with two temple tips visible through the lenses. The effort to spot a camera makes the court’s bystander concern visible. The open eye points at the camera, the other eye narrows, the brow and mouth convey suspicion. His neck meets the collar and both shoulders continue into the shirt behind the counter. No exposed arms, forearms, wrists, hands or legs. Zero hands expected and observed. Rechecked final pixels, head and frame margins, gaze and lens on both desktop and phone home and article, and actual 1200 × 630 card. The enlarged camera stays legible at small size.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

@@ -412,6 +412,21 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "video-observation-check",
+    "section": "projects",
+    "title": "Did the video summary miss a flash?",
+    "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
+    "provider": "ChatGPT Fan exercise · OpenAI guide",
+    "kind": "Video verification",
+    "level": "Beginner",
+    "description": "Make a dot appear twice in a short recording. Leave it on screen for three seconds the first time and one second the next. Can an AI reviewer find both?",
+    "bestFor": "Checking timestamps against a clip you made",
+    "cost": "Eligible paid ChatGPT plan",
+    "needs": "Record a blank slide for ten seconds. Show a large dot from seconds 2 to 5 and again from 7 to 8. Keep people, notifications and private information out of the clip. Attach the MP4 or WebM (up to 512 MB) and ask, “When is a dot visible? Give start and end times.” Replay the file to check both intervals. Ask again about seconds 6 to 9. Compare the two answers. ChatGPT may inspect only some frames. Use GPT-6.3 Astra in Work or Codex on Plus, Pro, Business or Enterprise. Workspace settings can limit access. Temporary Chat, Lockdown Mode and EKM-encrypted sources are unsupported. Guide reviewed, exercise untested.",
+    "checkedAt": "2026-12-26",
+    "reviewEveryDays": 14
+  },
+  {
     "id": "shift-patterns",
     "section": "projects",
     "title": "Can you talk a chatbot out of a correct count?",
@@ -439,10 +454,10 @@
     "description": "Make a ball bounce once. Match a thud to the instant it hits the floor, then delay the sound. How late can it be before the bounce feels wrong?",
     "bestFor": "Learning to time a sound effect to a visible event",
     "publishedAt": "2026-12-23",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "reviewEveryDays": 14,
     "cost": "Paid ChatGPT plan · usage limits",
-    "needs": "On web or desktop, use Codex or open Work in ChatGPT with higher reasoning. Ask for a three-second animation with one bounce at the one-second mark and one soft thud on impact. Replay it. Ask for a second version with only the thud moved half a second later. Compare both at the same volume, then halve the delay. Sound is rolling out to paid plans. Managed access may vary. Instant, API calls and uploaded audio inputs are unsupported. Guide reviewed, timing untested."
+    "needs": "On web or desktop, use Codex or open Work in ChatGPT with higher reasoning. Ask for a three-second animation with one bounce at the one-second mark and one soft thud on impact. Replay it. Ask for a second version with only the thud moved half a second later. Compare both at the same volume, then halve the delay. OpenAI lists sound generation on all paid ChatGPT plans worldwide. Managed access may vary. Instant, API calls and uploaded audio inputs are unsupported. Guide reviewed, timing untested."
   },
   {
     "id": "translation-deadline",
@@ -575,21 +590,6 @@
     "level": "Beginner",
     "cost": "Free preview · weekly and session limits",
     "needs": "Personal Google Account, age 18+, and access in the US, India, Japan, Mexico, Nigeria, Pakistan or the Philippines. The showcase labels games desktop-only. Use assets you may share and test generated behavior. Publishing directly to Playground is forthcoming. Announcement and public FAQ reviewed; editor not tested."
-  },
-  {
-    "id": "video-observation-check",
-    "section": "projects",
-    "title": "Check an AI video summary against the recording",
-    "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
-    "provider": "ChatGPT Fan exercise · OpenAI guide",
-    "kind": "Video verification",
-    "level": "Beginner",
-    "description": "Record a short, non-sensitive interface demonstration. Ask for three visible events with timestamps, then replay each interval and correct any missed or invented detail. Keep a table of observations and errors.",
-    "bestFor": "Learning when a video summary needs verification",
-    "cost": "Eligible paid ChatGPT plan",
-    "needs": "Use an authorized MP4 or WebM up to 512 MB with a supported GPT-6.3 Astra Work or Codex setup on Plus, Pro, Business or Enterprise. Access and audio support vary by client. Unavailable in Temporary Chat, Lockdown Mode and for EKM-encrypted sources. The model may inspect only parts of a clip. Suggested exercise, not tested here.",
-    "checkedAt": "2026-12-13",
-    "reviewEveryDays": 14
   },
   {
     "id": "sandbox-data-cleanup",
@@ -1447,15 +1447,15 @@
     "sourceUrl": "https://support.google.com/gemini/answer/15850607?hl=en",
     "provider": "Electronic Frontier Foundation · Google documentation",
     "kind": "Practical guidance",
-    "description": "Review Siri app exclusions and Gemini’s screen-context controls before letting an assistant work with sensitive content. EFF explains the privacy tradeoffs; Google documents its screen settings.",
-    "checkedAt": "2026-12-12",
+    "description": "On iPhone you can exclude a messaging app from Siri. On Android, check when Gemini can read text or take a screenshot.",
+    "checkedAt": "2026-12-26",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Phone users and people sharing sensitive messages",
       "why": "Encrypted messaging and permission for an assistant to read a device are separate privacy decisions.",
-      "readFirst": "For iOS 27.2, read EFF’s Excluded Apps steps. For Android, review Google’s Screen context switches and suggestion-chip auto-submit control; connected-app permissions and notification access are separate checks.",
-      "limits": "Settings and availability vary by version. Excluding an app can remove assistant features, and screen controls do not cover every access path or the recipient’s device. Documentation review, not our own device test."
+      "readFirst": "On iOS 27.2, open Settings → Siri → Excluded Apps → Add Apps. For Gemini on Android, review both text and screenshots under Screen context. Long-press a suggestion chip to turn off automatic submission.",
+      "limits": "Turning off auto-submit still lets you choose to share a screen. Check connected apps and notification access separately. Excluding apps can disable some features. Settings vary by version. We reviewed the guides without testing devices."
     }
   },
   {
@@ -1478,19 +1478,19 @@
   {
     "id": "ncsc-agentic-defense",
     "section": "safety",
-    "title": "Close the gaps AI attackers find",
+    "title": "Does the login check protect the whole service?",
     "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
     "provider": "UK National Cyber Security Centre",
     "kind": "Government guidance",
-    "description": "A November 24 assessment of faster automated attacks and the access mistakes they exploit, with questions for system owners.",
-    "checkedAt": "2026-12-12",
+    "description": "The UK’s National Cyber Security Centre gives site owners eight questions to ask about their defenses as automated attacks speed up.",
+    "checkedAt": "2026-12-26",
     "publishedAt": "2026-11-24",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Site owners · security teams",
       "why": "Connects an observed threat with concrete defensive work.",
-      "readFirst": "Start with exposed services and credential access. Check that bot challenges are enforced by the underlying API and that rate limits apply to accounts or tokens, then work through all eight questions.",
+      "readFirst": "Start with questions 5 and 6. Ask your team whether the server checks the same challenge as the login form, what happens when an account reaches its limit and how someone who cannot complete the challenge can sign in.",
       "limits": "An incident-based assessment, not a complete global count or a guarantee of protection."
     }
   },
@@ -1514,21 +1514,22 @@
   {
     "id": "camera-glasses-safety",
     "section": "safety",
-    "title": "Before bringing AI glasses into a shared space",
+    "title": "Would you notice the recording light?",
     "url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
     "provider": "Dutch data protection authority",
     "kind": "Regulator assessment",
-    "description": "A November 19 examination of six camera glasses identifies privacy, security and advice failures. The regulator advises against buying them for general use.",
+    "description": "The Dutch privacy regulator advises against buying AI glasses for general use. It found the recording light hard to see on nearly all six pairs it examined.",
     "publishedAt": "2026-11-19",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-26",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "General readers · workplaces",
       "why": "Wearable recording affects people who did not choose the device.",
-      "readFirst": "Read the findings and the recommendations for manufacturers and venue owners.",
-      "limits": "Two products received extensive simulated safety tests. The announcement does not identify the models or establish a failure rate for all products. Advice is distinct from a legal ban."
-    }
+      "readFirst": "Read the section on bystanders. Then follow the source notes for the Amsterdam court’s December 24 order on Meta glasses.",
+      "limits": "The regulator did not name the six models in this notice. Only two underwent extensive safety simulations. The separate Dutch interim order concerns Meta glasses."
+    },
+    "sourceUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
   },
   {
     "id": "au-digital-duty",
@@ -1666,15 +1667,15 @@
     "sourceUrl": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
     "provider": "Four state attorneys general",
     "kind": "Federal court motion · PDF",
-    "description": "Four states want a court to require independent oversight of high-risk AI. Under their proposal, a monitor would decide which models qualify after consulting the companies.",
+    "description": "Four US states proposed independent oversight that the AI companies would fund and a federal judge would approve. Who would decide which models qualify as high risk?",
     "publishedAt": "2026-12-16",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-26",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
       "audience": "Readers comparing voluntary testing with court oversight",
       "why": "Shows what access to staff, research models and near-miss reports could look like in practice.",
-      "readFirst": "Read footnote 8 on PDF page 7 for the definition of high risk. Then turn to page 70, especially footnote 296, for who would apply it.",
+      "readFirst": "Compare the proposed definition on PDF page 7, footnote 8, with page 70, footnote 296. The states want the monitor to decide after consulting the companies.",
       "limits": "This is the states’ request for temporary relief. It establishes neither a court finding nor a binding pause. New Mexico’s attorney general identifies five US companies as the immediate targets."
     }
   },

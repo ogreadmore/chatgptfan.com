@@ -1,134 +1,231 @@
 {
-  "updatedAt": "2026-12-25T05:56:25.628Z",
+  "updatedAt": "2026-12-26T05:59:56.797Z",
   "sources": [
     {
       "id": "google",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 20
     },
     {
       "id": "openai",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 16
     },
     {
       "id": "openai-youtube",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
       "lastSuccessAt": "2026-12-24T05:58:21.352Z",
       "status": "unavailable",
       "error": "HTTP 503"
     },
     {
       "id": "decoder-youtube",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
       "lastSuccessAt": "2026-12-13T05:58:01.303Z",
       "status": "unavailable",
       "error": "HTTP 503"
     },
     {
       "id": "icrc-youtube",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
       "lastSuccessAt": "2026-12-13T05:58:01.303Z",
       "status": "unavailable",
       "error": "HTTP 503"
     },
     {
       "id": "mit",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 8
     },
     {
       "id": "simon",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 8
     },
     {
       "id": "simon-youtube",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
       "lastSuccessAt": "2026-12-18T06:00:59.797Z",
       "status": "unavailable",
       "error": "HTTP 503"
     },
     {
       "id": "404",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 12
     },
     {
       "id": "metr",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 12
     },
     {
       "id": "guardian",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 16
     },
     {
       "id": "verge",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 10
     },
     {
       "id": "techcrunch",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 16
     },
     {
       "id": "ars",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 16
     },
     {
       "id": "mollick",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 10
     },
     {
       "id": "ainow",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
       "lastSuccessAt": "2026-11-17T06:01:14.895Z",
       "status": "unavailable",
       "error": "HTTP 403"
     },
     {
       "id": "alignment",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 10
     },
     {
       "id": "status",
-      "checkedAt": "2026-12-25T05:56:25.628Z",
-      "lastSuccessAt": "2026-12-25T05:56:25.628Z",
+      "checkedAt": "2026-12-26T05:59:56.797Z",
+      "lastSuccessAt": "2026-12-26T05:59:56.797Z",
       "status": "ok",
       "count": 8
     }
   ],
   "items": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "type": "Practitioner analysis",
+      "topic": "Practical AI"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "sourceId": "techcrunch",
+      "source": "TechCrunch",
+      "type": "Industry reporting",
+      "topic": "News"
+    },
+    {
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "publishedAt": "2026-12-25T21:18:05.000Z",
+      "sourceId": "google",
+      "source": "Reuters",
+      "type": "Reporting via Google News",
+      "topic": "News"
+    },
+    {
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "publishedAt": "2026-12-25T17:30:01.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "type": "Reporting & opinion",
+      "topic": "News",
+      "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d"
+    },
+    {
+      "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+      "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+      "publishedAt": "2026-12-25T17:26:00.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "type": "Reporting & opinion",
+      "topic": "News",
+      "image": "https://i.guim.co.uk/img/media/2c401f47d525d556f198a0a50dda6b3a8e96ff45/583_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=8983fe60c165ac0fbbcd7d5608c40b31"
+    },
+    {
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "publishedAt": "2026-12-25T15:10:36.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "type": "Reporting & opinion",
+      "topic": "News",
+      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "sourceId": "verge",
+      "source": "The Verge",
+      "type": "Reporting & analysis",
+      "topic": "News",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://www.youtube.com/watch?v=28nDezBQD38",
+      "publishedAt": "2026-12-25T11:29:31.000Z",
+      "sourceId": "simon-youtube",
+      "source": "Simon Willison on YouTube",
+      "type": "Independent developer demonstrations · YouTube",
+      "topic": "Videos",
+      "image": "https://i.ytimg.com/vi/28nDezBQD38/maxresdefault.jpg",
+      "format": "video"
+    },
+    {
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "publishedAt": "2026-12-25T06:37:13.000Z",
+      "sourceId": "google",
+      "source": "Reuters",
+      "type": "Reporting via Google News",
+      "topic": "News"
+    },
+    {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "publishedAt": "2026-12-25T06:00:45.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "type": "Reporting & opinion",
+      "topic": "News",
+      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960"
+    },
     {
       "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
       "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
@@ -336,15 +433,6 @@
       "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304"
     },
     {
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-      "publishedAt": "2026-12-24T05:08:11.000Z",
-      "sourceId": "google",
-      "source": "Reuters",
-      "type": "Reporting via Google News",
-      "topic": "News"
-    },
-    {
       "title": "How the Guardian reported 2026 – podcast",
       "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
       "publishedAt": "2026-12-24T03:00:49.000Z",
@@ -355,9 +443,9 @@
       "image": "https://i.guim.co.uk/img/media/8e2c9d846b7073806fee3302ceac4c7054ee33d4/65_0_3502_2800/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=b01e6bcb56cfce3f29124d944befa08b"
     },
     {
-      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
-      "publishedAt": "2026-12-24T00:52:20.000Z",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+      "publishedAt": "2026-12-24T02:27:00.000Z",
       "sourceId": "google",
       "source": "Reuters",
       "type": "Reporting via Google News",
@@ -393,6 +481,15 @@
       "type": "Reporting & opinion",
       "topic": "News",
       "image": "https://i.guim.co.uk/img/media/ac4b3fb334e0165b57c4b7e7566629d132e63472/297_0_3612_2890/master/3612.jpg?width=140&quality=85&auto=format&fit=max&s=208f260077f586f649d1fa151cecf70f"
+    },
+    {
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+      "publishedAt": "2026-12-23T22:48:00.000Z",
+      "sourceId": "google",
+      "source": "Reuters",
+      "type": "Reporting via Google News",
+      "topic": "News"
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -472,16 +569,6 @@
       "topic": "News"
     },
     {
-      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
-      "publishedAt": "2026-12-23T17:56:11.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "type": "Reporting & opinion",
-      "topic": "News",
-      "image": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9d656633b5050fe1e8f99495f4bead18"
-    },
-    {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
       "publishedAt": "2026-12-23T17:22:03.000Z",
@@ -490,16 +577,6 @@
       "type": "Technical reporting",
       "topic": "News",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "publishedAt": "2026-12-23T17:14:53.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "type": "Reporting & opinion",
-      "topic": "News",
-      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -560,16 +637,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "publishedAt": "2026-12-23T14:38:20.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "type": "Reporting & opinion",
-      "topic": "News",
-      "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=09e90ae115a18112621a3b37e7185527"
-    },
-    {
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "publishedAt": "2026-12-23T14:03:21.000Z",
@@ -578,16 +645,6 @@
       "type": "Reporting & analysis",
       "topic": "News",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "publishedAt": "2026-12-23T12:48:31.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "type": "Reporting & opinion",
-      "topic": "News",
-      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56"
     },
     {
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -619,16 +676,6 @@
       "topic": "News"
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "publishedAt": "2026-12-23T10:39:56.000Z",
-      "sourceId": "verge",
-      "source": "The Verge",
-      "type": "Reporting & analysis",
-      "topic": "News",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
       "publishedAt": "2026-12-23T10:29:47.000Z",
@@ -636,6 +683,15 @@
       "source": "Simon Willison",
       "type": "Practitioner analysis",
       "topic": "Practical AI"
+    },
+    {
+      "title": "Morning Bid: The good, the bad and the AI - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lalotQTFIcWpZTWZKTjNUTERPZnRwYVlGOTZ0X2NaTHRid0o0bW1VU3U2VE1PT3lNUGtlcWctUDVzcEZSLUdxRVhzZTJFWjBQYTdyZ2dHV2dUR24zajNNS3Z2azAwM01EUUY2YWRIMmZUQXhlZ21kTDBNUTZPZGs?oc=5",
+      "publishedAt": "2026-12-23T05:35:00.000Z",
+      "sourceId": "google",
+      "source": "Reuters",
+      "type": "Reporting via Google News",
+      "topic": "News"
     },
     {
       "title": "My personal takes on METR’s alignment assessment of Anthropic models",
@@ -942,36 +998,9 @@
       "topic": "Safety & Society"
     },
     {
-      "title": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
-      "publishedAt": "2026-12-22T07:00:00.000Z",
-      "sourceId": "google",
-      "source": "Reuters",
-      "type": "Reporting via Google News",
-      "topic": "News"
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "publishedAt": "2026-12-22T05:43:45.000Z",
-      "sourceId": "google",
-      "source": "Reuters",
-      "type": "Reporting via Google News",
-      "topic": "News"
-    },
-    {
-      "title": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-      "publishedAt": "2026-12-22T05:10:03.000Z",
-      "sourceId": "google",
-      "source": "Reuters",
-      "type": "Reporting via Google News",
-      "topic": "News"
-    },
-    {
-      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
-      "publishedAt": "2026-12-22T04:19:37.000Z",
+      "title": "Britain public finances risk huge hit from AI rollout, think tank warns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9GUklqSjIyTTdidmctUVJuOEhfVU1IUnRHMUpqM0JjN0NweGpSX21FTW10Z1YzRFgyQjJjTDJUNFBEOFRvMXZkMkw0N3dPeU1GVDJ0cVdsOHRJVlYwbV9PdlBPdllqUjJPcEktRXY0VndOeE4zOWdaaXNpYWcybFF2WUhpRFpLdDJzMnZ4cUFqcUMwRkthUGVDMk9FbXJIZXJXMHdSQmp2NGJzWklV?oc=5",
+      "publishedAt": "2026-12-22T07:25:00.000Z",
       "sourceId": "google",
       "source": "Reuters",
       "type": "Reporting via Google News",
@@ -1052,15 +1081,6 @@
       "type": "Technical reporting",
       "topic": "News",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "sourceId": "techcrunch",
-      "source": "TechCrunch",
-      "type": "Industry reporting",
-      "topic": "News"
     },
     {
       "title": "Machines I Built in My Sleep",
@@ -1565,15 +1585,6 @@
       "format": "video"
     },
     {
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "publishedAt": "2026-12-16T22:17:40.000Z",
-      "sourceId": "simon",
-      "source": "Simon Willison",
-      "type": "Practitioner analysis",
-      "topic": "Practical AI"
-    },
-    {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
       "publishedAt": "2026-12-16T18:47:34.000Z",
@@ -1648,17 +1659,6 @@
       "type": "Evaluation research",
       "topic": "Safety & Society",
       "image": "https://metr.org/assets/images/monitorability/three_columns_branded.svg"
-    },
-    {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://www.youtube.com/watch?v=Dp9qQLwf_u8",
-      "publishedAt": "2026-12-14T23:44:31.000Z",
-      "sourceId": "simon-youtube",
-      "source": "Simon Willison on YouTube",
-      "type": "Independent developer demonstrations · YouTube",
-      "topic": "Videos",
-      "image": "https://i.ytimg.com/vi/Dp9qQLwf_u8/maxresdefault.jpg",
-      "format": "video"
     },
     {
       "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",

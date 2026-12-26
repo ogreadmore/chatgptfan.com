@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-25",
+  "reviewedAt": "2026-12-26",
   "resources": [
     "academy",
     "things-access",
@@ -12,11 +12,11 @@
     "hf-agents"
   ],
   "projects": [
-    "shift-patterns",
+    "video-observation-check",
     "app-migration-rehearsal",
+    "shift-patterns",
     "sound-cue",
     "translation-deadline",
-    "ive-page-decisions",
     "cohere-transcript-comparison"
   ],
   "money": [
@@ -834,11 +834,15 @@
     "https://openai.com/index/openai-safety-cases-update",
     "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
-    "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers"
+    "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+    "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+    "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+    "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+    "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=28nDezBQD38",
     "https://www.youtube.com/watch?v=0R96QvzoPfI",
-    "https://www.youtube.com/watch?v=gC27QLuCSAA",
     "https://www.youtube.com/watch?v=YgsgyhA4LpU",
     "https://www.youtube.com/watch?v=Ja10jidCRf8",
     "https://www.youtube.com/watch?v=dUREvHCxutY",
