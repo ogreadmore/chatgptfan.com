@@ -48,6 +48,8 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "fare-shortlist": '<path d="M71 49h338v40a19 19 0 0 0 0 38v40H71v-40a19 19 0 0 0 0-38Z"/><path d="M294 49v118" stroke-dasharray="6 7"/>' +
+    '<path d="m112 102 16 1 12-19h8l-5 19h35l36-38h14l-22 38h37q20 0 23 7-3 7-23 7h-37l22 38h-14l-36-38h-35l5 19h-8l-12-19-16 1 5-8Z" fill="currentColor" fill-opacity=".22"/><path d="M318 87h51m-51 22h31m-31 22h42" stroke-width="6"/>',
   "video-observation-check": '<rect x="66" y="32" width="348" height="125" rx="9"/><circle cx="240" cy="94" r="29" fill="currentColor" fill-opacity=".52"/>' +
     '<path d="M66 183h348M66 178v10M414 178v10"/><path d="M136 183h104m70 0h35" stroke-width="10"/><path d="M188 166v30"/>',
   "sound-cue": '<path d="M61 146H253M80 56Q113 57 148 139M176 136Q210 57 248 57" stroke-dasharray="6 9"/><circle cx="162" cy="123" r="23" fill="currentColor" fill-opacity=".28"/><path d="M139 162l-10 10m33-10v15m23-15 10 10M283 110h21M316 97v26M329 79v62M342 50v120M355 62v96M368 84v52M381 97v26M394 105v10M407 110h14"/>',

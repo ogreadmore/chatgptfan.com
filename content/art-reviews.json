@@ -1857,6 +1857,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-27-flight-recommendations.png",
+      "brief": "2026-12-27",
+      "sha256": "24b2329fc1a1409a8bbd27bbff34d9d4a7aebfa0af13e2d6b71d6c85c20e2695",
+      "reviewedAt": "2026-12-27",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A traveler in a neck pillow looks wide-eyed at a model airliner perched on a tall column of coins. A second jet on one coin remains clearly visible beside it. That cheaper option still on the counter is the point of the fare comparison. Full PNG then independent second pass. One complete head, gaze left, pillow around neck, two shoulders and upper sleeves descending behind the counter. Zero forearms, wrists or hands visible. Both jets rest on their wheels, the coins meet the counter, and there are no stray shapes. Checked 1280px and 390px home and article and the actual split 1200×630 card with its revised two-line title. Both prices read visually and the planes, pillow and hair stay in frame.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

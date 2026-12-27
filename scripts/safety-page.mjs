@@ -20,9 +20,13 @@ export function validateSafety(config, resources) {
 export function selectSafetyHeadlines(items) {
   const counts = new Map();
   const seen = new Set();
-  return items.filter(n=>n.topic==='Safety & Society' && !/\b(hiring|job opening|we.re recruiting|fundrais(er|ing))\b/i.test(n.title))
-    .sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt))
-    .filter(n=>{
+  const candidates=items.filter(n=>n.topic==='Safety & Society' && !/\b(hiring|job opening|we.re recruiting|fundrais(er|ing))\b/i.test(n.title))
+    .sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+  // Forum cross-posts append a reporting window. Prefer the original when it
+  // fits the publisher cap, and leave commentary and the full feed intact.
+  const reports=new Set(candidates.filter(n=>n.sourceId==='metr').slice(0,2).map(n=>n.title));
+  return candidates.filter(n=>{
+      if(n.sourceId==='alignment' && reports.has(n.title.replace(/\s+\[METR\b[^\]]*\]$/i,''))) return false;
       const count=counts.get(n.sourceId)||0;
       if(count>=2 || seen.has(n.url)) return false;
       counts.set(n.sourceId,count+1); seen.add(n.url); return true;

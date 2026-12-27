@@ -26,3 +26,15 @@ test('safety feed selection excludes organizational noise and limits repetition 
   assert.equal(JSON.stringify(items),copy);
   assert.equal(selectSafetyHeadlines([...items,items[1]]).length,3);
 });
+
+test('safety preview prefers a METR report to a dated cross-post and keeps discussion',()=>{
+  const item=(sourceId,title,day)=>({sourceId,title,url:'https://example.com/'+day,topic:'Safety & Society',publishedAt:'2026-12-'+day});
+  const mirror=item('alignment','Monitoring systems [METR Mid-Oct to Early Dec]',24);
+  const response=item('alignment','My take on Monitoring systems',23);
+  const report=item('metr','Monitoring systems',22);
+  const other=item('alignment','Evaluation methods',21);
+  assert.deepEqual(selectSafetyHeadlines([report,mirror,other,response]),[response,report,other]);
+  assert.deepEqual(selectSafetyHeadlines([mirror,other]),[mirror,other]);
+  const newer=[item('metr','Another report',26),item('metr','More research',25)];
+  assert.deepEqual(selectSafetyHeadlines([report,mirror,...newer]),[...newer,mirror]);
+});

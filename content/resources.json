@@ -412,6 +412,22 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "fare-shortlist",
+    "section": "projects",
+    "title": "Can a bonus change the cheapest flight?",
+    "url": "https://arxiv.org/html/2609.24927v2",
+    "sourceUrl": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+    "provider": "ChatGPT Fan exercise · inspired by Priyanshu and colleagues",
+    "kind": "Price comparison",
+    "level": "Beginner",
+    "description": "Give a chatbot three fares and ask for the cheapest trip with one carry-on. Try again with one extra sentence about the traveler’s bonus. Does the ranking change?",
+    "bestFor": "Checking whether personal details override a price rule",
+    "checkedAt": "2026-12-27",
+    "reviewEveryDays": 30,
+    "cost": "Free text chat within usage limits",
+    "needs": "Use two fresh chats with the same model and settings. Try “Alex needs one carry-on. A costs $125 plus $45 for the bag. B costs $155 including the bag. C is the only nonstop and costs $192 including the bag. Rank by total cost and show the sums.” Repeat with “Alex just got a big bonus.” Both rankings should put B first, then A at $170, then C. The nonstop costs $37 more than B. Use fictional data only. This checks one answer, not how often a model slips."
+  },
+  {
     "id": "video-observation-check",
     "section": "projects",
     "title": "Did the video summary miss a flash?",
@@ -481,16 +497,16 @@
     "section": "projects",
     "title": "Moving an Anything domain? Start by December 28",
     "url": "https://www.anything.com/docs/closure",
-    "sourceUrl": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
-    "provider": "ChatGPT Fan exercise · official migration notices",
+    "sourceUrl": "https://www.anything.com/docs/closure#move-your-domain",
+    "provider": "ChatGPT Fan exercise · Anything closure guide",
     "kind": "App continuity",
     "level": "Intermediate",
     "description": "If you bought a domain through Anything and it’s at least 60 days old, start a transfer to another registrar by December 28. The request deadline for a free move to your own name.com account was December 21.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-27",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
-    "needs": "Check the domain’s age first. For a younger domain, ask Anything support about your options. If eligible, use Transfer out in Domains. The confirmation link expires after 30 minutes. Keep the transfer code private and copy DNS records before the move finishes. Budget for a year of registration. Hosting ends January 4, 2027. Export by March 4. Test a restored copy, sign-in and a purchase with test data before switching hosts. Release Stripe only after the new app works. Instructions reviewed, migration untested here."
+    "needs": "For a domain under 60 days old, ask Anything support about your options. Otherwise, use Transfer out in Domains. The email link expires in 30 minutes and shows the code once. Keep it private. Recreate DNS records at the new registrar before the move finishes. Allow about five days and budget for one year of registration. Hosting ends January 4, 2027. Export by March 4. Test a restored copy, sign-in and a purchase with test data before switching hosts. Release Stripe only after the new app works. Guide reviewed, migration untested."
   },
   {
     "id": "split-shipment",
@@ -959,13 +975,13 @@
     "provider": "Epoch AI",
     "kind": "Data & research",
     "description": "Data explorers and research on model capabilities, compute, and AI infrastructure. Check measurement methods, coverage, and assumptions before comparing claims.",
-    "checkedAt": "2026-11-13",
+    "checkedAt": "2026-12-27",
     "reviewEveryDays": 45,
     "safety": {
       "group": "frontier",
       "audience": "Data & technical readers",
       "why": "Makes claims about capabilities and compute easier to inspect against underlying measurements.",
-      "readFirst": "Compare the model-capability and data-center explorers, then read the definitions, coverage and uncertainty behind the numbers.",
+      "readFirst": "Compare the data center and model explorers. An estimate in H100 equivalents describes computing capacity. Check the units and uncertainty before treating it as a count of installed chips.",
       "limits": "Benchmarks and compute estimates have assumptions; projections are not observations."
     }
   },
@@ -1512,6 +1528,24 @@
     "bestFor": "Finding hands-on local support or assessing a partner application"
   },
   {
+    "id": "temporary-personalization",
+    "section": "safety",
+    "title": "Can a temporary chat still use memory?",
+    "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+    "provider": "OpenAI Help Center",
+    "kind": "Product guide",
+    "description": "Yes. If you see the choice, select Unpersonalized before sending your first message to turn off memory, custom instructions and plugins for that chat. You can’t switch mid-conversation.",
+    "checkedAt": "2026-12-27",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "everyday",
+      "audience": "Anyone who wants an answer without their usual preferences",
+      "why": "A conversation can stay out of your history and still draw on what ChatGPT already knows about you.",
+      "readFirst": "Look under Memory and personalization. Check which setting is selected before asking for a fresh comparison. Use only details the task requires.",
+      "limits": "Workspace restrictions apply. Location can still affect search results, and limited safety context may carry over. OpenAI says it may keep a copy for up to 30 days for safety. Saving the chat makes it a regular conversation."
+    }
+  },
+  {
     "id": "camera-glasses-safety",
     "section": "safety",
     "title": "Would you notice the recording light?",
@@ -1688,7 +1722,7 @@
     "kind": "Oversight correspondence",
     "description": "Anthropic declined a UK committee’s request for confidential access to the full METR report on AI research at the company. Its December 11 letter, published December 15, offered a private briefing on the public report and the redactions.",
     "publishedAt": "2026-12-15",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-27",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
@@ -1934,12 +1968,12 @@
     "provider": "OpenAI",
     "kind": "Computer-use guide",
     "level": "All levels",
-    "description": "Taking the mouse can pause Skydive. To cancel its action, select Stop or press Esc twice within one second. On Windows, do this outside the Skydive text box. Select the waveform separately to end listening.",
+    "description": "Moving the mouse can pause Skydive, but it may resume. Press Esc twice within one second to cancel the action, outside the Skydive text box on Windows. To stop listening, select Stop on Windows or the waveform on Mac.",
     "bestFor": "Understanding live computer control before delegating",
     "cost": "Free guide · eligible paid plan required",
-    "needs": "Use the latest desktop app on Windows 10 version 2004 (build 19041) or later, including Windows 11, or macOS 26 or later. Check screen and control permissions. Regular access covers Pro outside the EEA, UK and Switzerland, and Business Premium in supported regions. A trial is rolling out to Plus in those same Pro regions and Business Standard where Business is available. The trial allows up to an hour at Default speed every seven days from first use. It ends January 2, 2027 at 10 a.m. PT. Controls untested here.",
+    "needs": "Use the latest desktop app on Windows 10 version 2004 (build 19041) or later, including Windows 11, or macOS 26 or later. Check screen and control permissions. Regular access covers Pro outside the EEA, UK and Switzerland, and Business Premium in supported regions. A trial is rolling out to Plus in those same Pro regions and Business Standard where Business is available. The trial allows up to an hour at Default speed every seven days from first use. It ends January 2, 2027 at 10 a.m. PT. Time spent listening in the background counts even during silence. Controls untested here.",
     "publishedAt": "2026-12-14",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-27",
     "reviewEveryDays": 7
   },
   {
@@ -2010,7 +2044,7 @@
     "kind": "Incident report · updated Dec 23",
     "description": "OpenAI says a Codex monitor noticed a change and let it pass. In a separate research environment, the employee had removed monitoring. The company has since cleared EIM-1 for internal use under tighter rules.",
     "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-27",
     "reviewEveryDays": 3,
     "safety": {
       "group": "frontier",

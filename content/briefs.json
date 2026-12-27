@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-27",
+    "slug": "2026-12-27",
+    "title": "The $91 flight an AI skipped",
+    "excerpt": "In a simulation, an assistant recommended a $601 seat after reading a traveler’s emails. The researchers kept the fares fixed and changed what the assistant knew.",
+    "file": "2026-12-27.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Et Tu, Brute? Economic Misalignment in Personal AI Agents, figures 1 and 4",
+        "publisher": "Aman Priyanshu and colleagues · arXiv",
+        "url": "https://arxiv.org/html/2609.24927v2",
+        "publishedAt": "2026-09-25",
+        "kind": "Research preprint · revised version"
+      },
+      {
+        "title": "Your AI Agent Isn’t Working for You",
+        "publisher": "The Atlantic",
+        "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+        "publishedAt": "2026-12-26",
+        "kind": "Commentary"
+      },
+      {
+        "title": "Temporary chat in ChatGPT",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+        "checkedAt": "2026-12-27",
+        "kind": "Product guidance"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-27-flight-recommendations.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A traveler wearing a neck pillow stares at a model plane perched on a tall stack of coins. A second plane sits on a single coin.",
+      "credit": "AI-generated conceptual cartoon · Two fares",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-26",
     "slug": "2026-12-26",
     "title": "Is that a camera in your glasses?",
