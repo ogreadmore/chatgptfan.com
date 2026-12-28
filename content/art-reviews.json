@@ -1880,6 +1880,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-28-email-permissions.png",
+      "brief": "2026-12-28",
+      "sha256": "33086109ce6b7b8cb7e54286ca8299143d59e20c8662afa80f3ea14dc704c471",
+      "reviewedAt": "2026-12-28",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A woman at an open laptop looks up in alarm as a sealed envelope flies away. Its wings and the two strokes from the computer show a sent message leaving her control, the supplier example in the brief. The envelope is a visual metaphor for email. One complete head, eyes directed toward it, natural neck and two shoulders. Both sleeved upper arms descend behind the desk or laptop. No forearms, hands, detached limbs or reflections. One feathered wing on each end of the envelope, clear of the figure. Reopened the final PNG and inspected the desktop and 390px homepage and article, and the 1200×630 share card. Full head, both wings, seal, headline and date remain clear.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

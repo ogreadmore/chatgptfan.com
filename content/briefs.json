@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-28",
+    "slug": "2026-12-28",
+    "title": "Who lets AI hit send?",
+    "excerpt": "China’s draft AI law would give some systems special scrutiny. An email assistant shows why it matters who gets the last look.",
+    "file": "2026-12-28.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "China’s draft artificial intelligence law submitted for first review",
+        "publisher": "Xinhua",
+        "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "publishedAt": "2026-12-28",
+        "kind": "State news agency · Chinese"
+      },
+      {
+        "title": "China’s draft AI law goes before top legislature for first reading",
+        "publisher": "Lianhe Zaobao",
+        "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading",
+        "publishedAt": "2026-12-28",
+        "kind": "English translation · based on Xinhua"
+      },
+      {
+        "title": "Set up and use your dot’s email",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+        "checkedAt": "2026-12-28",
+        "kind": "Product guidance"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-28-email-permissions.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A startled woman watches a winged envelope fly away from her open laptop.",
+      "credit": "AI-generated conceptual cartoon · The departing email",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-27",
     "slug": "2026-12-27",
     "title": "The $91 flight an AI skipped",
