@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2137635018843603293",
+      "title": "Brockman builds his first iOS app on a phone",
+      "summary": "OpenAI’s Greg Brockman says he built his first iOS app from his phone after nearly two decades of programming. He doesn’t say whether he installed it or submitted it to Apple.",
+      "publishedAt": "2026-12-28",
+      "coveredAt": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "sourceUrl": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+      "sourceName": "TestingCatalog · embedded post and demo"
+    },
     {
       "accountId": "sama",
       "url": "https://x.com/sama/status/2135841878721589325",
@@ -121,17 +132,6 @@
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
       "sourceName": "Public post archive · cross-checked with the original joint statement"
-    },
-    {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2128227206942146744",
-      "title": "Brockman points to on-premises deployments with AWS",
-      "summary": "Greg Brockman highlights OpenAI’s announced support for on-premises deployments through its AWS partnership. This is an executive’s announcement, not an independent assessment of availability or security.",
-      "publishedAt": "2026-12-02",
-      "coveredAt": "2026-12-05",
-      "checkedAt": "2026-12-05",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-04",
-      "sourceName": "Public post archive · executive announcement"
     }
   ]
 }

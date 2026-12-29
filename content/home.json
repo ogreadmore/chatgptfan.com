@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29",
   "resources": [
     "academy",
     "dotmail-recipient-control",
@@ -12,12 +12,12 @@
     "hf-agents"
   ],
   "projects": [
+    "rocket-preview",
     "app-migration-rehearsal",
     "fare-shortlist",
     "video-observation-check",
     "reply-permission",
-    "sound-cue",
-    "cohere-transcript-comparison"
+    "sound-cue"
   ],
   "money": [
     "entry-level-payrolls",
@@ -26,19 +26,43 @@
   ],
   "safetyFeature": "safety-report",
   "safety": [
-    "eff-ai-privacy",
+    "bank-agent-access",
     "study-ad-evidence",
     "four-state-motion"
   ],
   "social": [
+    "https://x.com/gdb/status/2137635018843603293",
     "https://x.com/sama/status/2135841878721589325",
     "https://x.com/OpenAI/status/2135495906405532006",
     "https://x.com/gdb/status/2135636807824126178",
     "https://x.com/ChatGPT/status/2130424188087533570",
-    "https://x.com/OpenAI/status/2133960979360985268",
-    "https://x.com/OpenAI/status/2132580140375040288"
+    "https://x.com/OpenAI/status/2133960979360985268"
   ],
   "excludeNewsUrls": [
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZKS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+    "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+    "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+    "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+    "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+    "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+    "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0?oc=5",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
     "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
     "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
     "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
@@ -814,38 +838,14 @@
     "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
     "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
-    "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-    "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-    "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-    "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-    "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-    "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-    "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-    "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-    "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
-    "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-    "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
-    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-    "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-    "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-    "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-    "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-    "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-    "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action"
+    "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me"
   ],
   "videos": [
-    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "https://www.youtube.com/watch?v=gC27QLuCSAA",
     "https://www.youtube.com/watch?v=0R96QvzoPfI",
+    "https://www.youtube.com/watch?v=YgsgyhA4LpU",
     "https://www.youtube.com/watch?v=28nDezBQD38",
-    "https://www.youtube.com/watch?v=dUREvHCxutY",
     "https://www.youtube.com/watch?v=Ja10jidCRf8",
-    "https://www.youtube.com/watch?v=X4SyCMN4P8Y"
+    "https://www.youtube.com/watch?v=dUREvHCxutY"
   ]
 }

@@ -1903,6 +1903,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-29-iphone-preview.png",
+      "brief": "2026-12-29",
+      "sha256": "6ad7ca8dda243ec5ccbd1af17033c7edda06756f95bdc9a6dfad1a3e31783316",
+      "reviewedAt": "2026-12-29",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A woman leans forward, smiling as she watches a little ivory rocket lift off between the open curtains of a stage inside a phone. A launch in rehearsal fits the rocket exercise in a browser preview. The entire launch including exhaust is confined to the screen. The phone sits upright in a cradle on the desk. One intact head and bun, eyes turned toward the phone, natural neck and shoulders. Both lavender sleeves run from the shoulders down behind the desk. No forearms, visible hands, fingers, detached limbs or reflections. Reopened the final PNG and checked the 1280px and 390px homepage and article plus the 1200×630 sharing card. The face, stage, phone and rocket remain intact, separate from the readable headline and date.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

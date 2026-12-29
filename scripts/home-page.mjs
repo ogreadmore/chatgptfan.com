@@ -48,6 +48,9 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "rocket-preview": '<rect x="185" y="16" width="110" height="188" rx="16"/><path d="M228 28h24m-28 164h32" stroke-width="5"/>' +
+    '<path d="M240 45q-22 25-13 67h26q9-42-13-67Z" fill="currentColor" fill-opacity=".22"/><circle cx="240" cy="78" r="7"/><path d="M224 90l-14 16v16l17-10m29-22 14 16v16l-17-10m-20 7 7 20 7-20M141 92v20m-10-10h20m181-42v14m-7-7h14"/>' +
+    '<circle cx="215" cy="162" r="7" fill="currentColor"/><circle cx="240" cy="162" r="7" fill="currentColor"/><circle cx="265" cy="162" r="7" fill="currentColor"/>',
   "fare-shortlist": '<path d="M71 49h338v40a19 19 0 0 0 0 38v40H71v-40a19 19 0 0 0 0-38Z"/><path d="M294 49v118" stroke-dasharray="6 7"/>' +
     '<path d="m112 102 16 1 12-19h8l-5 19h35l36-38h14l-22 38h37q20 0 23 7-3 7-23 7h-37l22 38h-14l-36-38h-35l5 19h-8l-12-19-16 1 5-8Z" fill="currentColor" fill-opacity=".22"/><path d="M318 87h51m-51 22h31m-31 22h42" stroke-width="6"/>',
   "video-observation-check": '<rect x="66" y="32" width="348" height="125" rx="9"/><circle cx="240" cy="94" r="29" fill="currentColor" fill-opacity=".52"/>' +

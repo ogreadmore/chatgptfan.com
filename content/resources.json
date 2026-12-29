@@ -24,19 +24,19 @@
     "section": "safety",
     "title": "Where an AI assistant has to stop at HSBC",
     "url": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-    "sourceUrl": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
-    "provider": "HSBC",
-    "kind": "Bank notice",
+    "sourceUrl": "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+    "provider": "HSBC · UK Financial Conduct Authority",
+    "kind": "Bank policy and UK guidance",
     "description": "HSBC bars third-party AI agents from accessing accounts through its digital banking services. The restriction also applies if all you want is a balance check.",
     "publishedAt": "2026-12-16",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Anyone considering giving an assistant access to banking",
       "why": "A request to compare prices can lead to a request for access to far more information than the task requires.",
-      "readFirst": "Compare public offers using invented numbers. Keep your banking details, passwords, one-time passcodes and Secure Key codes away from AI agents and their developers.",
-      "limits": "This is HSBC’s policy. Check your own bank’s rules directly. The bank’s proposals for identifying agents and recording permissions describe a possible future system."
+      "readFirst": "Compare public offers using invented numbers. The UK regulator advises checking with your bank before giving an agent access. HSBC already gives its answer. Keep login details, one-time passcodes and Secure Key codes private.",
+      "limits": "The restriction described here is HSBC’s. Check your own provider’s terms. The FCA’s consumer guide covers other financial accounts and purchases too."
     }
   },
   {
@@ -356,8 +356,8 @@
     "provider": "Digital Scholar · nonprofit project",
     "kind": "Research",
     "level": "All levels",
-    "description": "Collect, annotate, organize, and cite original research. A useful companion to AI reading tools when you need a durable source library.",
-    "checkedAt": "2026-12-15",
+    "description": "Save a paper with its citation, annotate the passage behind a claim and file it with related sources. Use those passages to check an AI summary before citing it.",
+    "checkedAt": "2026-12-29",
     "cost": "Free app · optional paid file storage",
     "needs": "Desktop app or browser connector. Optional file syncing includes 300 MB free; larger storage plans cost extra. This is a reference manager, not a generative AI model.",
     "bestFor": "Keeping the evidence behind your work",
@@ -373,9 +373,9 @@
     "kind": "Automation",
     "level": "Intermediate",
     "description": "Run a workflow when an app sends an event, then pass the result to another app or model. Cloud pricing counts runs of the whole workflow, so a ten-step run counts as one execution.",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-29",
     "cost": "Paid cloud by workflow execution · self-host options",
-    "needs": "App credentials and workflow setup. Cloud bills by workflow run; Assistant credits and model usage have separate allowances. Trials are limited. History limits remove old logs rather than stop workflows; paid self-hosted quotas can incur overages. Check license terms before reselling.",
+    "needs": "Set up app credentials. Compare your expected monthly runs with the 2,500 executions on Starter. Check Assistant credits and model charges separately. Limits on log history can erase evidence of older runs while a workflow keeps running. Check overage and licensing terms for paid self-hosting.",
     "bestFor": "Connecting AI to the apps you use",
     "reviewEveryDays": 14
   },
@@ -410,6 +410,22 @@
     "needs": "Requires a Shopify store. Check local eligibility and business verification. Review access to customer names, email, browsing activity, web pixels and server pixels before connecting. Check which events the pixels send and how they handle privacy choices. Installation is free. Running ads costs extra. Merchant reviews describe integration issues we haven’t independently reproduced.",
     "reviewEveryDays": 14,
     "sourceUrl": "https://apps.shopify.com/chatgpt"
+  },
+  {
+    "id": "rocket-preview",
+    "section": "projects",
+    "title": "Can you make the rocket launch too soon?",
+    "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+    "sourceUrl": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+    "provider": "ChatGPT Fan exercise · Codex Cloud",
+    "kind": "App prototype",
+    "level": "Beginner",
+    "description": "Build a toy iPhone app with a rocket that takes three taps to launch. See whether Reset clears both the fuel gauge and the count behind it.",
+    "bestFor": "Testing an app before installing it",
+    "checkedAt": "2026-12-29",
+    "reviewEveryDays": 7,
+    "cost": "Plus, Pro or Business with Codex Cloud access",
+    "needs": "Publish a blank environment on desktop or web. In a cloud task, ask for an offline iPhone preview with Fuel and Reset buttons. Three Fuel taps launch once. Reset empties the gauge and returns the rocket. Tap Fuel twice, Reset, then Fuel once. Expect one light and no launch. Two more taps should launch it. Use the private link while signed in. Native install needs a Mac with Xcode. Exercise untested."
   },
   {
     "id": "reply-permission",
@@ -511,18 +527,18 @@
   {
     "id": "app-migration-rehearsal",
     "section": "projects",
-    "title": "Moving an Anything domain? Start by December 28",
+    "title": "Test your Anything move before January 4",
     "url": "https://www.anything.com/docs/closure",
     "sourceUrl": "https://www.anything.com/docs/closure#move-your-domain",
     "provider": "ChatGPT Fan exercise · Anything closure guide",
     "kind": "App continuity",
     "level": "Intermediate",
-    "description": "Anything recommends starting transfers to another registrar by December 28 for domains bought through Anything at least 60 days ago. Hosting ends January 4. The free move request window ended December 21.",
+    "description": "Anything turns off hosting January 4. Rehearse the move on your new host while you can still compare it with the live app. The suggested December 28 start for a registrar transfer has passed.",
     "bestFor": "Keeping control of a project when its platform changes",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 7,
     "cost": "Existing users · replacement hosting may cost extra",
-    "needs": "If your domain is too new or you missed the suggested start date, contact support. For eligible domains choose Transfer out in Domains. The email link lasts 30 minutes and shows the code once. Keep it private. Copy DNS records to the new registrar before the transfer finishes. Allow about five days and a year’s registration fee. Test a restored app, sign-in and checkout with test data before switching hosts. Release Stripe last. Export by March 4, 2027. Guide reviewed, migration untested."
+    "needs": "Use Export at anything.com/migrate. The ZIP includes code, database, assets and secrets. Keep it private. The Code tab alone gives you just the code. Check sign-in and checkout with test data on the new host. For an Anything domain still awaiting transfer, contact support now. Release Stripe only after the new app is live. Export before permanent deletion March 4, 2027. Guide reviewed, move untested."
   },
   {
     "id": "split-shipment",
@@ -648,10 +664,10 @@
     "sourceUrl": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
     "provider": "IBM · Hugging Face",
     "kind": "Document conversion",
-    "description": "Use Granite Docling V2 to convert page images into DocLang, then export Markdown, HTML or JSON. Compare tables, reading order and missing text against the original page before using the output.",
+    "description": "Pick a page with two columns, a caption and a table with merged cells. Convert the image to DocLang with Granite Docling V2. Export to HTML and check which column comes first, where the caption lands and how many cells each heading spans.",
     "bestFor": "Building a document-import workflow you can inspect",
     "publishedAt": "2026-11-30",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 14,
     "level": "Intermediate",
     "cost": "Open weights · local compute or hosted service",
@@ -1426,10 +1442,10 @@
     "kind": "Research access program",
     "level": "Researcher",
     "description": "Compare Plus seats for a small academic team with a separate program for API credits. OpenAI lists three Plus seats for 12 months for selected academic applicants.",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 7,
     "cost": "Free for accepted applicants",
-    "needs": "The November 23 round covered eligible research faculty and postdoctoral researchers. Check current dates, regional eligibility and remaining places before applying. A Plus grant excludes API usage. For API credits, follow the separate Researcher Access Program requirements. We haven’t verified remaining capacity.",
+    "needs": "Eligible research faculty and postdocs can apply when the next round opens. Plus seats exclude API use. For eligible research proposals, the separate API program offers up to $1,000 in credits valid for 12 months. It reviews submissions in March, June, September and December. Check region and affiliation requirements. Remaining places unverified.",
     "bestFor": "Academic teams checking access support",
     "sourceUrl": "https://openai.com/science/researcher-access/"
   },
@@ -1908,14 +1924,14 @@
     "kind": "Capability measurement",
     "description": "A model’s ability to predict the next token and its ability to finish a task can improve at different rates. Compare Anthropic’s argument with METR’s early evidence on how models use extra reasoning steps.",
     "publishedAt": "2026-12-04",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 14,
     "safety": {
       "group": "frontier",
       "audience": "Readers following proposals to limit frontier development",
       "why": "A proposed limit is only useful if its measurement captures what policymakers actually want to constrain.",
-      "readFirst": "Read the limitations of pretraining loss, then METR’s distinction between per-token strength and effective reasoning across tokens. Its token-count proxy is imperfect; other explanations remain possible.",
-      "limits": "Company analysis and a preliminary, less-reviewed research note—not an agreed safety threshold or proof of control. The note does not establish the cause of the perplexity change or rule out future acceleration."
+      "readFirst": "Find GPT-4o and o1 in Anthropic’s comparison. They share a point on the loss plot but earned different scores on a capability index. Then check how METR estimates what models gain from extra reasoning steps.",
+      "limits": "Anthropic is a developer with a stake in the debate. METR calls its analysis preliminary. Token counts are an imperfect proxy and the cause of the change remains open."
     }
   },
   {
@@ -2060,13 +2076,13 @@
     "kind": "Oversight proposal",
     "description": "OpenAI argues that people must retain the ability to understand and direct AI-assisted research, even when that slows progress. Examine what it promises and which measurement questions remain open.",
     "publishedAt": "2026-12-14",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-29",
     "reviewEveryDays": 14,
     "safety": {
       "group": "frontier",
       "audience": "Readers assessing developer commitments about control",
       "why": "Human participation in a process does not by itself establish that people understand or control it.",
-      "readFirst": "Read the unresolved questions about whose understanding matters, then the sections on human accountability and recursive self-improvement.",
+      "readFirst": "Pick one AI-assisted research decision. Who could explain the result, stop the next run and take responsibility for that call? Look for answers in the sections on accountability and recursive self-improvement.",
       "limits": "A developer’s stated approach, not an independent audit or enforceable public standard. The post leaves concrete slowdown thresholds and reliable measures of understanding unresolved."
     }
   },

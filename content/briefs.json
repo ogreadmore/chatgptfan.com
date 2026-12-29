@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-29",
+    "slug": "2026-12-29",
+    "title": "Give an iPhone app a dress rehearsal",
+    "excerpt": "Codex Cloud lets you try an app in a browser. A toy rocket and a Reset button show how to catch a bug before you install anything.",
+    "file": "2026-12-29.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Using Codex Cloud",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+        "checkedAt": "2026-12-29",
+        "kind": "Product instructions"
+      },
+      {
+        "title": "Codex Cloud lets you preview iPhone apps without a Mac",
+        "publisher": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "publishedAt": "2026-12-28",
+        "kind": "Reporting on the launch demo"
+      },
+      {
+        "title": "Upload builds",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/",
+        "checkedAt": "2026-12-29",
+        "kind": "App Store Connect documentation"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-29-iphone-preview.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A delighted woman watches a tiny rocket take off between stage curtains on a phone screen.",
+      "credit": "AI-generated conceptual cartoon · Dress rehearsal",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-28",
     "slug": "2026-12-28",
     "title": "Who lets AI hit send?",

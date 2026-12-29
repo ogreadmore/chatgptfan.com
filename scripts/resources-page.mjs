@@ -31,7 +31,7 @@ export function renderResourcesOverview(resources, url) {
   const paths = [
     ['New to AI', 'Start with the basics, then practice on a real task.', ['academy','elements','wharton-gail']],
     ['AI at work', 'Work with sources, connect your tools, and test the result.', ['notebook','n8n','sop-voice']],
-    ['Build something', 'Learn the patterns, transcribe a recording, then explore agents.', ['ms-genai','rumble-transcription','hf-agents']]
+    ['Build something', 'Start with a free course or test an iPhone prototype in Codex Cloud (paid plan).', ['ms-genai','rocket-preview','hf-agents']]
   ];
   return `<header class="page-head library-head"><div><span class="eyebrow">The library</span><h1>Resources</h1><p>Good things to learn from, work with, and build on.</p></div><span class="library-total">${items.length}<small>selected resources</small></span></header>${tabs(url)}
     <section class="library-start"><div class="section-head"><h2>Find your starting point</h2></div><div class="library-paths">${paths.map(([title,desc,ids])=>`<article><h3>${title}</h3><p>${desc}</p><ol>${ids.map(id=>{ const r=resources.find(x=>x.id===id); return `<li><a href="${url(`resources/${r.section}/#${r.id}`)}">${e(r.title)} <span aria-hidden="true">→</span></a></li>`; }).join('')}</ol></article>`).join('')}</div></section>
