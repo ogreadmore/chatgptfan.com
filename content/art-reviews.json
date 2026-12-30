@@ -1926,6 +1926,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-30-hearing-clock.png",
+      "brief": "2026-12-30",
+      "sha256": "ba8502c155450eea0110e0eed7e67c60cb715a458d86f046d39156bed11110fe",
+      "reviewedAt": "2026-12-30",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "Sam Altman looks with concern toward a ringing orange alarm clock at a witness microphone. A dome behind them locates the imagined hearing. The ringing bells give a visible start signal for the question of when a lab’s reporting deadline begins. One complete head, two aligned eyes looking right, connected neck and shoulders. Both jacket sleeves trace from the shoulders down behind the table. Zero visible human hands, forearms, reflections or detached limbs. Two clock pointers on one dial. Mic stem is separate, grounded in a desk base. Reopened the final PNG and checked the revised headline with the full composition on the 1280 and 390 homepage and article and the 1200×630 sharing card. Bells, dial, complete head and microphone remain clear.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

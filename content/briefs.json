@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-30",
+    "slug": "2026-12-30",
+    "title": "Who starts the clock on an AI incident?",
+    "excerpt": "Lawmakers asked AI labs to report incidents within 48 hours. A missed warning at OpenAI gives them a question for February’s hearing.",
+    "file": "2026-12-30.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "February 9 hearing with AI CEOs",
+        "publisher": "House Energy and Commerce Committee Democrats",
+        "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "publishedAt": "2026-12-29",
+        "kind": "Witness announcement"
+      },
+      {
+        "title": "Five AI executives agree to testify before Congress",
+        "publisher": "TIME",
+        "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+        "publishedAt": "2026-12-29",
+        "kind": "Independent reporting"
+      },
+      {
+        "title": "House Democrats request incident reports within 48 hours",
+        "publisher": "House Science Committee Democrats",
+        "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+        "publishedAt": "2026-10-28",
+        "kind": "Oversight correspondence summary"
+      },
+      {
+        "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "publishedAt": "2026-12-20",
+        "kind": "Company incident report · updated December 23"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-30-hearing-clock.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "Sam Altman glances at a ringing orange alarm clock beside a witness microphone, with the US Capitol dome behind him.",
+      "credit": "AI-generated conceptual cartoon · The reporting clock",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-29",
     "slug": "2026-12-29",
     "title": "Give an iPhone app a dress rehearsal",

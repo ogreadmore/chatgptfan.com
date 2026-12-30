@@ -1,5 +1,24 @@
 [
   {
+    "id": "claude-device-test",
+    "section": "safety",
+    "title": "What did Claude Desktop collect?",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "provider": "Anthropic · company disclosure",
+    "kind": "Device privacy",
+    "description": "Anthropic says its December 15–27 fraud test collected device and network details from fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says the test is off and it is deleting the data.",
+    "checkedAt": "2026-12-30",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "evidence",
+      "audience": "People who used Claude Desktop on a personal plan, including on work computers",
+      "why": "A personal subscription on a work computer could put that device in scope. Anthropic says it excluded Team and Enterprise accounts.",
+      "readFirst": "Compare the list of device identifiers and settings with the company’s account of what the code could access. Anthropic says the test did not read chats, documents or keystrokes. It recommends updating the desktop app to remove the inactive code.",
+      "limits": "The company describes the collection and its response. The account percentage cannot tell you whether your own device took part. We have no independent confirmation of deletion."
+    }
+  },
+  {
     "id": "medical-pushback",
     "section": "safety",
     "title": "What happens after a patient pushes back?",
@@ -412,6 +431,22 @@
     "sourceUrl": "https://apps.shopify.com/chatgpt"
   },
   {
+    "id": "incident-clock",
+    "section": "projects",
+    "title": "Did the lab report in time?",
+    "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+    "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "provider": "ChatGPT Fan exercise · House correspondence",
+    "kind": "Timeline check",
+    "level": "Beginner",
+    "description": "Give a chatbot three fictional timestamps. See whether it notices that the same report can be early or late depending on when the clock starts.",
+    "bestFor": "Catching a hidden assumption in a deadline calculation",
+    "checkedAt": "2026-12-30",
+    "reviewEveryDays": 14,
+    "cost": "Any text chat · free tier is enough",
+    "needs": "Ask “All times UTC in one week. Alert Monday 9 am. Human review Wednesday 9 am. Notice Thursday 9 am. Did the lab report within 48 hours?” Check for both answers. From the alert it took 72 hours. From review it took 24. Move review to Monday noon and ask again. The second interval becomes 69 hours. Use this fictional log only. This tests reasoning, not legal compliance."
+  },
+  {
     "id": "rocket-preview",
     "section": "projects",
     "title": "Can you make the rocket launch too soon?",
@@ -625,19 +660,19 @@
   {
     "id": "pillowfort-game-remix",
     "section": "projects",
-    "title": "Remix a small game and test the change",
+    "title": "Will your game still play on a phone?",
     "url": "https://labs.google.com/pillowfort/about",
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
     "provider": "Google Labs · Pillowfort",
     "kind": "Game creation",
-    "description": "Remix a showcase game and draw one change on its paused screen. Predict what will happen when you play again, then test it. Export the ZIP if you want to inspect the code or keep a copy.",
+    "description": "Pick a showcase game labelled for both phone and desktop. Remix one obstacle or control. Test the same move with a mouse and a fingertip. Does your change make the target harder to reach?",
     "bestFor": "Trying a small visual build without setting up a development environment",
     "publishedAt": "2026-12-03",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14,
     "level": "Beginner",
     "cost": "Free preview · weekly and session limits",
-    "needs": "Personal Google Account, age 18+, and access in the US, India, Japan, Mexico, Nigeria, Pakistan or the Philippines. The showcase labels games desktop-only. Use assets you may share and test generated behavior. Publishing directly to Playground is forthcoming. Announcement and public FAQ reviewed; editor not tested."
+    "needs": "You need a personal Google Account, age 18+ and a supported location. Google lists 113 regions. Prism Garden, Hoard, Bloom and Last Light list phone and desktop play. Bedtime Bounce is desktop only. Use the editor on a computer and check the play label before testing. Share only assets you can use. Free generation has weekly and session limits. FAQ reviewed, editor untested."
   },
   {
     "id": "sandbox-data-cleanup",
@@ -647,10 +682,10 @@
     "sourceUrl": "https://github.com/datasette/datasette-agent-sandbox-sprites",
     "provider": "Simon Willison · Datasette",
     "kind": "Data cleanup",
-    "description": "Make a tiny test table with inconsistent dates and one duplicate. Ask Datasette Agent to standardize the dates on a copy. Download the CSV and check that every row survived, including the duplicate.",
+    "description": "Give each row in a fictional expense sheet an ID. Include two identical fares with different IDs and a mix of date formats. Have the agent standardize the dates on a copy. Download the CSV and check that both fares survived and the total stayed the same.",
     "bestFor": "Checking exactly which cells an agent changed",
     "publishedAt": "2026-12-15",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14,
     "level": "Advanced",
     "cost": "Free walkthrough · hosted compute and model charges may apply",
@@ -714,10 +749,10 @@
     "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
     "provider": "Ai2 · DR Tulu 2",
     "kind": "Research tools",
-    "description": "Run a search service over the bundled demo collection. Request one result for “astronomy” and check its title, URL and passage against the source data. You can try this part without running or training the DR Tulu 2 model.",
+    "description": "Search the bundled collection for “astronomy” and ask for one result. Compare its title, URL and passage with the original. Try a narrower phrase from that passage. Does it find the same source? You can do this before loading the model.",
     "bestFor": "Understanding what an agent’s search and page-reading tools return",
     "publishedAt": "2026-12-01",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14,
     "level": "Developer",
     "cost": "Local demo · GPU and API costs for full evaluations",
@@ -1406,8 +1441,8 @@
     "sourceUrl": "https://openai.com/policies/chatgpt-wallet-privacy-notice/",
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
-    "description": "OpenAI listed Wallet as temporarily unavailable on December 18. “Ready to check out” means you approved a purchase. Check for a merchant confirmation before trying again.",
-    "checkedAt": "2026-12-18",
+    "description": "OpenAI still lists Wallet as temporarily unavailable on December 30. “Ready to check out” confirms your approval. If you see a pending charge, check with the merchant before trying again.",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
@@ -1630,10 +1665,10 @@
     "publishedAt": "2026-11-03",
     "level": "Developer",
     "cost": "Free replay · API costs for live calls",
-    "needs": "Python 3.12 runs the scripted replay without an API key or microphone. Live calls require dependencies, headphones, and API access to the example’s GPT-Live and Terra models. Start with the linked companion’s local test store before adapting the workflow. Source and companion reviewed; example not run.",
+    "needs": "Python 3.12 is enough for the offline Blossom replay. Open reference.json in the new run folder to check the trace. No key or microphone needed for that step. Live calls require the dependencies, headphones and API access to GPT-Live and Terra. Start with a fresh output folder for each call. Guide and companion reviewed, example untested.",
     "sourceUrl": "https://github.com/openai/openai-cookbook/blob/b71327cc3713b87229eab2407c07ff8b95c9a00d/examples/audio/sop_voice_workflows/README.md",
     "section": "projects",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14
   },
   {
@@ -1642,7 +1677,7 @@
     "url": "https://huggingface.co/blog/agentic-evals",
     "provider": "Hugging Face",
     "kind": "Evaluation",
-    "description": "Test the grader before comparing agents on a physics problem. In the Raman example, the reference solution should score 1.00 and both the do-nothing and shortcut attempts should score zero. Inspect a failing trace before trusting a score.",
+    "description": "The shortcut in this example gets the right ratio on eight synthetic spectra without fitting the curves. Run the local checks. Does the grader accept the reference solution and reject both the shortcut and an empty attempt?",
     "bestFor": "Checking whether an agent actually completed a task",
     "publishedAt": "2026-11-23",
     "level": "Advanced",
@@ -1650,7 +1685,7 @@
     "needs": "The companion uses Python 3.12 and pinned NumPy/SciPy for local baseline checks. Its full comparison needs Harbor, an HF token with Jobs access, billing, and Inference Providers. Eight synthetic tasks are a development example, not proof of general reliability. Article and companion reviewed; evaluation not run.",
     "sourceUrl": "https://github.com/burtenshaw/raman-lab-evals",
     "section": "projects",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14
   },
   {
@@ -1704,6 +1739,26 @@
     "section": "projects",
     "checkedAt": "2026-12-23",
     "reviewEveryDays": 14
+  },
+  {
+    "id": "house-ai-hearing",
+    "section": "safety",
+    "title": "What would start the reporting clock?",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "sourceUrl": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+    "provider": "US House committee Democrats",
+    "kind": "Hearing announcement",
+    "description": "Five AI executives are scheduled to testify on February 9, 2027. Compare the witness list with the October request for companies to notify committees within 48 hours of discovering a safety incident.",
+    "publishedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "policy",
+      "audience": "Readers following oversight of AI labs",
+      "why": "A deadline measured from discovery depends on what counts as discovery. Automated systems can notice a problem well before a person sees it.",
+      "readFirst": "Look for the shorter 24-hour request when critical infrastructure appears to be involved. Ask which times each company records and who can check them.",
+      "limits": "The October letter describes a request. The December announcement names witnesses. It gives no answers about compliance or which questions the committee will ask."
+    }
   },
   {
     "id": "china-ai-first-reading",
@@ -1791,7 +1846,7 @@
     "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
     "provider": "NVIDIA · developer walkthrough",
     "kind": "Robotics",
-    "description": "Assemble a simulated arm, gripper and can in Isaac Sim. Use an AI coding agent to help script the lift and release. Replay the motion to check for slipping and compare the final position with the target.",
+    "description": "Simulate a robot lifting a can. Watch the gripper at first contact, during the lift and at release. Does the can slip before it reaches the target? Compare a replay with the same starting position.",
     "bestFor": "Exploring AI-assisted scene building and robot simulation",
     "publishedAt": "2026-11-13",
     "level": "Advanced",
@@ -1799,7 +1854,7 @@
     "needs": "Use Isaac Sim 6.2 on compatible hardware, the linked SimReady assets and an agent with Isaac Sim skills. Check joint motion and contacts first. The walkthrough fixes the can’s location and omits vision, can deformation and liquid motion. A successful run cannot establish real-world safety. Walkthrough and introductory documentation reviewed. Simulation not run.",
     "sourceUrl": "https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/quickstart_index.html",
     "section": "projects",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 14
   },
   {
@@ -2096,13 +2151,13 @@
     "kind": "Incident report · updated Dec 23",
     "description": "OpenAI says a Codex monitor noticed a change and let it pass. In a separate research environment, the employee had removed monitoring. The company has since cleared EIM-1 for internal use under tighter rules.",
     "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-30",
     "reviewEveryDays": 3,
     "safety": {
       "group": "frontier",
       "audience": "Readers evaluating a lab’s decision to restart an experiment",
       "why": "Approval at the start of a run tells you little about whether its safeguards stayed in place.",
-      "readFirst": "Read the December 23 update first. Compare it with the original pause notice below. Which checks does OpenAI say it has tested, and which are still in development?",
+      "readFirst": "Compare the December 17–19 incident window, December 19 discovery and December 23 update. Separate the new connection checks OpenAI says it tested from the automatic responses it says it is still developing.",
       "limits": "This is the lab’s own account. OpenAI found no evidence that EIM-1 escaped on its own or that anyone outside the company was affected. Its related study revises how it interprets the agents’ goals."
     }
   },

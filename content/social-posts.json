@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2138065276310896829",
+      "title": "Brockman points to sound design for virtual worlds",
+      "summary": "Greg Brockman shares an OpenAI Developers post about creating the sounds of a virtual world. He invites people to build a soundscape of their own.",
+      "publishedAt": "2026-12-29",
+      "coveredAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "sourceUrl": "https://grossretention.com/on-x",
+      "sourceName": "Gross Retention · public X archive"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2137635018843603293",
@@ -121,17 +132,6 @@
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "sourceName": "OpenAI release notes · December 15 update on Plus access"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2129265016436334731",
-      "title": "OpenAI shares the joint cryptography statement",
-      "summary": "OpenAI links its December 5 statement with Anthropic. The labs say their findings do not affect NIST’s post-quantum standards and are not an immediate public threat; methods remain undisclosed. This is the companies’ account, not an independent technical review.",
-      "publishedAt": "2026-12-05",
-      "coveredAt": "2026-12-08",
-      "checkedAt": "2026-12-16",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-07",
-      "sourceName": "Public post archive · cross-checked with the original joint statement"
     }
   ]
 }

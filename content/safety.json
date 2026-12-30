@@ -28,12 +28,12 @@
       "question": "What can I do differently?",
       "description": "Privacy and security decisions for your own use or your workplace. Individual precautions matter, but they cannot substitute for responsibilities held by developers and institutions.",
       "resources": [
+        "wallet-approval",
         "bank-agent-access",
         "temporary-personalization",
         "camera-glasses-safety",
         "screen-context-privacy",
         "ic3-impersonation",
-        "wallet-approval",
         "ncsc-agentic-defense",
         "crypto-migration",
         "eff-ai-privacy",
@@ -50,6 +50,7 @@
       "question": "What is happening, and how do we know?",
       "description": "Start with the research overview, then inspect reported incidents and the wider map of risks. Distinguish documented harm from a possible future scenario.",
       "resources": [
+        "claude-device-test",
         "medical-pushback",
         "astra-warning-evaluation",
         "ai-energy-measurement",
@@ -70,6 +71,7 @@
       "question": "Who decides, and what could change?",
       "description": "Research on industry power and proposals for stronger public control, including a pause in frontier development. These sources make arguments you can examine and act on.",
       "resources": [
+        "house-ai-hearing",
         "china-ai-first-reading",
         "whistleblower-letters",
         "four-state-motion",
@@ -93,8 +95,8 @@
       "question": "What could more capable systems do?",
       "description": "Deeper reading on autonomous capabilities, deception, safeguards, and the pace of development. Best approached with attention to methods and uncertainty.",
       "resources": [
-        "frontier-loss-metrics",
         "eim1-missed-alert",
+        "frontier-loss-metrics",
         "metr-reviewer-test",
         "codex-decision-quiz",
         "monitoring-side-tasks",

@@ -48,6 +48,9 @@ export function briefFigure(brief,url,{hero=false}={}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "incident-clock": '<circle cx="161" cy="110" r="72"/><circle cx="161" cy="110" r="5" fill="currentColor"/><path d="M161 50v8m60 52h-8m-52 60v-8m-60-52h8"/>' +
+    '<path d="M161 71v39l29 17" stroke-width="6"/><path d="M271 56v108M292 56h93m-93 54h63m-63 54h109"/>' +
+    '<g fill="currentColor"><circle cx="271" cy="56" r="6"/><circle cx="271" cy="110" r="6"/><circle cx="271" cy="164" r="6"/></g>',
   "rocket-preview": '<rect x="185" y="16" width="110" height="188" rx="16"/><path d="M228 28h24m-28 164h32" stroke-width="5"/>' +
     '<path d="M240 45q-22 25-13 67h26q9-42-13-67Z" fill="currentColor" fill-opacity=".22"/><circle cx="240" cy="78" r="7"/><path d="M224 90l-14 16v16l17-10m29-22 14 16v16l-17-10m-20 7 7 20 7-20M141 92v20m-10-10h20m181-42v14m-7-7h14"/>' +
     '<circle cx="215" cy="162" r="7" fill="currentColor"/><circle cx="240" cy="162" r="7" fill="currentColor"/><circle cx="265" cy="162" r="7" fill="currentColor"/>',
