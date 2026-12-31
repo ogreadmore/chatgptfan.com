@@ -1949,6 +1949,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2026-12-31-spoken-rook.png",
+      "brief": "2026-12-31",
+      "sha256": "3f01f36d08cd9a41ebcd4ad8f00392d6a739cef71d613346e115fdeedf642fc5",
+      "reviewedAt": "2026-12-31",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A headset wearer speaks and looks right. The rook in her speech bubble matches a ridged orange rook resting on the printer bed under a nozzle. The visible layers and matching silhouette connect a spoken shape to the physical output in Willison’s account. The chess piece belongs to our sizing example. In the saved PNG both sleeve caps meet the shoulders and end at the tabletop, with no lower limbs, elbows, wrists, fingers or hands visible. Zero hands expected and seen. Gaze, headset, microphone, rail and platform read clearly. Full head, both rooks and printer fit the desktop and 390px homepage and article. The split sharing card leaves the illustration intact and separates it from the headline.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

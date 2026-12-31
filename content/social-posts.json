@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2138374030289772571",
+      "title": "Brockman highlights Skydive for small businesses",
+      "summary": "Greg Brockman shares @nbaschez’s small-business example of Skydive. His short post offers no estimate of costs or time saved.",
+      "publishedAt": "2026-12-30",
+      "coveredAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "sourceUrl": "https://grossretention.com/on-x",
+      "sourceName": "Gross Retention · public X archive"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2138065276310896829",
@@ -121,17 +132,6 @@
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-10",
       "sourceName": "Public post archive · cross-checked with OpenAI’s study summary"
-    },
-    {
-      "accountId": "ChatGPT",
-      "url": "https://x.com/ChatGPT/status/2130424188087533570",
-      "title": "ChatGPT introduces email for dots",
-      "summary": "ChatGPT’s December 8 post announced email for dots on Pro and Business. OpenAI’s December 15 release notes add a rollout to Plus. For a private draft, send only to your dot and ask it to wait before sending.",
-      "publishedAt": "2026-12-08",
-      "coveredAt": "2026-12-09",
-      "checkedAt": "2026-12-16",
-      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "sourceName": "OpenAI release notes · December 15 update on Plus access"
     }
   ]
 }

@@ -51,12 +51,12 @@
       "description": "Start with the research overview, then inspect reported incidents and the wider map of risks. Distinguish documented harm from a possible future scenario.",
       "resources": [
         "claude-device-test",
+        "dots-consumer-evaluation",
         "medical-pushback",
         "astra-warning-evaluation",
         "ai-energy-measurement",
         "study-ad-evidence",
         "data-centre-footprint",
-        "dots-consumer-evaluation",
         "lattice-assessment",
         "safety-report",
         "incidents",

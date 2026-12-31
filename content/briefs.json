@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-31",
+    "slug": "2026-12-31",
+    "title": "From a voice command to a 3D printer",
+    "excerpt": "Simon Willison used ChatGPT’s Skydive to turn a spoken idea into a print job. A chess piece shows why it’s worth pausing at the preview.",
+    "file": "2026-12-31.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Jarvis",
+        "publisher": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "publishedAt": "2026-12-30",
+        "kind": "Firsthand account"
+      },
+      {
+        "title": "Bambu Studio features and supported platforms",
+        "publisher": "Bambu Lab",
+        "url": "https://github.com/bambulab/BambuStudio",
+        "kind": "Software documentation"
+      },
+      {
+        "title": "Meet Skydive",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive/",
+        "publishedAt": "2026-12-14",
+        "kind": "Company announcement · updated December 18"
+      },
+      {
+        "title": "Skydive controls for Mac and Windows",
+        "publisher": "ChatGPT Learn",
+        "url": "https://learn.chatgpt.com/docs/features/skydive",
+        "kind": "Operating guide"
+      },
+      {
+        "title": "Skydive holiday promo",
+        "publisher": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+        "kind": "Eligibility and deadline"
+      }
+    ],
+    "image": {
+      "src": "briefs/2026-12-31-spoken-rook.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A maker speaks into a headset. An orange chess rook in her speech bubble matches the layered rook under a 3D printer’s nozzle.",
+      "credit": "AI-generated conceptual cartoon · A spoken rook",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-30",
     "slug": "2026-12-30",
     "title": "Who starts the clock on an AI incident?",
