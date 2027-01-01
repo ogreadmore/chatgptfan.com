@@ -1,5 +1,23 @@
 [
   {
+    "id": "claude-title-sharing",
+    "section": "safety",
+    "title": "What could a Claude chat title reveal?",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "provider": "Anthropic · company disclosure",
+    "kind": "Data sharing",
+    "description": "Anthropic says it sent titles to its fraud prevention vendor Sift. A title can contain your exact words, even though the company says it didn’t send full conversations. Some mobile location data was also involved.",
+    "checkedAt": "2027-01-01",
+    "reviewEveryDays": 7,
+    "safety": {
+      "group": "evidence",
+      "audience": "People who use Claude on the web, on a phone or in the desktop app",
+      "why": "A link that starts a chat can include the prompt in its address. Anthropic lists affected products and dates for titles, page addresses and location data.",
+      "readFirst": "Compare your app with the list. Anthropic advises refreshing open tabs, restarting Claude Desktop and using mobile version 1.260709 or later. The location issue concerns phones with location access enabled.",
+      "limits": "This disclosure is separate from the December device test. Anthropic says it is working with Sift on deletion. That doesn’t establish whether Sift received or deleted your data."
+    }
+  },
+  {
     "id": "claude-device-test",
     "section": "safety",
     "title": "What did Claude Desktop collect?",
@@ -427,8 +445,23 @@
     "cost": "Free app · paid campaigns",
     "bestFor": "Merchants evaluating ChatGPT discovery and advertising",
     "needs": "Requires a Shopify store. Check local eligibility and business verification. Review access to customer names, email, browsing activity, web pixels and server pixels before connecting. Check which events the pixels send and how they handle privacy choices. Installation is free. Running ads costs extra. Merchant reviews describe integration issues we haven’t independently reproduced.",
+    "reviewEveryDays": 14
+  },
+  {
+    "id": "peak-water",
+    "section": "projects",
+    "title": "How thirsty was the busiest day?",
+    "url": "https://www.gov.uk/government/publications/draft-national-policy-statement-for-data-centres/draft-national-policy-statement-for-data-centres",
+    "sourceUrl": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+    "provider": "ChatGPT Fan exercise · UK government draft",
+    "kind": "Data check",
+    "level": "Beginner",
+    "description": "A fictional data centre uses 365,000 litres of water in a year. Ask a chatbot for the peak day. Can it spot the missing information before you give it a second clue?",
+    "bestFor": "Telling an average from a maximum",
+    "checkedAt": "2027-01-01",
     "reviewEveryDays": 14,
-    "sourceUrl": "https://apps.shopify.com/chatgpt"
+    "cost": "Any text chat · free tier is enough",
+    "needs": "Ask “A data centre used 365,000 litres over 365 days. How much did it use on its busiest day?” The daily average is 1,000 litres. The peak is unknown. Now add “On 364 days it used exactly 900 litres per day.” Subtract 364 × 900 from 365,000 to get 37,400 litres on the remaining day. These numbers are fictional. Paragraph 420 of England’s draft asks for both annual and peak-day estimates."
   },
   {
     "id": "rook-fit",
@@ -530,7 +563,7 @@
     "section": "projects",
     "title": "Can you talk a chatbot out of a correct count?",
     "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
-    "sourceUrl": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+    "sourceUrl": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
     "provider": "ChatGPT Fan exercise · OpenAI guide",
     "kind": "Schedule check",
     "level": "Beginner",
@@ -1132,8 +1165,7 @@
     "cost": "Free guide · Eligible paid plan required",
     "bestFor": "Deciding what an always-on agent may do",
     "needs": "For eligible Enterprise, Edu and Healthcare workspaces. Check each role and the Agent Security policy. Cloud work does not inherit local sign-ins, VPN or device policies automatically. Local access needs an online computer with ChatGPT open. During offboarding, check schedules, delegated Work or Codex tasks and third-party sessions separately. Revoking access alone cannot confirm they stopped.",
-    "reviewEveryDays": 14,
-    "sourceUrl": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces"
+    "reviewEveryDays": 14
   },
   {
     "id": "gpt6-model-guide",
@@ -1149,8 +1181,7 @@
     "needs": "Basic API experience. Moving a saved agent from Ultrafast to Astra? Set the service tier to fast or auto in the same request as the model. Otherwise the old tier persists and the update fails. The change applies to new sessions. Existing sessions need a separate update.",
     "bestFor": "Choosing a model for a real workload",
     "reviewEveryDays": 14,
-    "learningStage": "build",
-    "sourceUrl": "https://developers.openai.com/api/docs/guides/latest-model"
+    "learningStage": "build"
   },
   {
     "id": "aws-project-spend-limit",
@@ -1347,7 +1378,6 @@
     "section": "safety",
     "title": "What Australia wants AI labs to report",
     "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/recommendations",
-    "sourceUrl": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/recommendations",
     "provider": "Australian Department of the Prime Minister and Cabinet",
     "kind": "Government review",
     "description": "Should labs face a deadline for reporting serious AI incidents? Compare Australia’s proposal for a reporting requirement with its separate proposal to encourage disclosures of near misses.",
@@ -1438,15 +1468,15 @@
     "sourceUrl": "https://secureainow.org/press-release/the-alliance-nonprofit-coalition-ask-court-to-immediately-freeze-advanced-ai-and-halt-recursive-self-improvement/",
     "provider": "Plaintiffs’ counsel · Platkin LLP",
     "kind": "Court application · PDF",
-    "description": "Four nonprofits asked a San Francisco court to set a hearing on a proposed AI freeze. Unlike the four states’ federal case, this proposal uses each developer’s most capable system on November 12 as its benchmark.",
-    "checkedAt": "2026-12-18",
+    "description": "Four nonprofits asked a San Francisco court for a hearing. Their proposed freeze would use each developer’s most capable system when they filed the complaint as the benchmark.",
+    "checkedAt": "2027-01-01",
     "reviewEveryDays": 14,
     "safety": {
       "group": "policy",
       "audience": "Readers following AI regulation through the courts",
       "why": "The December 17 announcement describes two restrictions that could change how new models are built, even before anyone gets to use them.",
       "readFirst": "Page 2 asks the court to restrict both development and deployment above the benchmark. Compare that with the separate request to stop handing more AI research tasks from people to AI.",
-      "limits": "This is the plaintiffs’ request. The application proposes briefing in February and March 2027. It does not show a court ruling or explain how to compare every model’s capabilities."
+      "limits": "The parties propose February 16, 2027 for the opposition and March 9 for the reply, with a hearing to follow at the court’s convenience. The application itself imposes no freeze."
     }
   },
   {
@@ -1457,8 +1487,8 @@
     "sourceUrl": "https://openai.com/policies/chatgpt-wallet-privacy-notice/",
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
-    "description": "OpenAI lists Wallet as temporarily unavailable on December 31. “Ready to check out” means you approved payment. Check for an order confirmation from the merchant before trying again.",
-    "checkedAt": "2026-12-31",
+    "description": "OpenAI lists Wallet as temporarily unavailable as of January 1. “Ready to check out” means you approved payment. Check for an order confirmation from the merchant before trying again.",
+    "checkedAt": "2027-01-01",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
@@ -1510,17 +1540,18 @@
     "description": "California’s November roadmap proposes shortening the reporting window for most critical safety incidents from 15 days to 48 hours. It also describes who could verify a shutdown plan.",
     "level": "All levels",
     "cost": "Free report",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2027-01-01",
     "bestFor": "Separating proposed public powers from company safety promises",
-    "needs": "Read pages 6–10 for the recommendations. The proposed 48-hour window would change the existing rule. This report alone doesn’t change any deadline. We reviewed the introduction and recommendations.",
+    "needs": "Compare pages 8–10 with California’s December 11 executive order. The order directs agencies to prepare for legislation. It doesn’t enact the proposed 48-hour rule.",
     "safety": {
       "audience": "Readers following frontier AI governance",
       "why": "Makes proposed independent oversight and shutdown authority concrete.",
-      "limits": "Government policy recommendations; implementation, enforcement and broader harms remain open questions.",
+      "limits": "The roadmap would keep the 24-hour window for imminent catastrophic threats. The proposed 48 hours concerns other critical incidents.",
       "group": "policy",
-      "readFirst": "Read pages 8–10: proposed containment covers several intervention points, responsible people and restoration criteria, rather than a single on-off switch. Note the limits where others host open models."
+      "readFirst": "If a lab stops a system, who works with cloud and power providers? Who checks the plan independently, and who decides it’s safe to restart? Look for the limits on what a lab can do once others host the model."
     },
-    "reviewEveryDays": 7
+    "reviewEveryDays": 7,
+    "sourceUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
   },
   {
     "id": "chatgpt-space",
@@ -1632,7 +1663,7 @@
     "id": "camera-glasses-safety",
     "section": "safety",
     "title": "Would you notice the recording light?",
-    "url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
+    "url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-smart-glasses-serious-risks-for-users-and-bystanders",
     "provider": "Dutch data protection authority",
     "kind": "Regulator assessment",
     "description": "The Dutch privacy regulator advises against buying AI glasses for general use. It found the recording light hard to see on nearly all six pairs it examined.",
@@ -1655,9 +1686,9 @@
     "url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
     "provider": "Australian Minister for Communications",
     "kind": "Government announcement",
-    "description": "Australia’s Parliament passed safety rules covering online services including AI chatbots on November 25. The department says the duty takes effect 12 months after royal assent.",
+    "description": "Australia’s digital duty of care will apply from December 2, 2027. It covers services including AI chatbots and requires providers to protect people under 18 from harmful features, content and conduct.",
     "publishedAt": "2026-11-25",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2027-01-01",
     "reviewEveryDays": 14,
     "level": "All levels",
     "cost": "Free announcement",
@@ -1666,14 +1697,14 @@
       "audience": "Readers following online-service accountability",
       "why": "Connects platform design responsibilities with enforcement and routes to redress.",
       "readFirst": "Compare the minister’s summary with the department’s timetable. Look for the separate obligations that apply to features used by people under 18.",
-      "limits": "Government account of the legislation. The new duty is not operating immediately; this page does not establish how a particular claim would be decided."
+      "limits": "The department distinguishes the new duty from changes that took effect on December 3, 2026. The timetable cannot tell you how a particular complaint will be decided."
     },
     "sourceUrl": "https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care"
   },
   {
     "id": "sop-voice",
     "title": "Build a voice agent that follows a procedure",
-    "url": "https://developers.openai.com/cookbook/articles/sop_to_voice_agent_builder",
+    "url": "https://developers.openai.com/cookbook/examples/audio/sop_voice_workflows/readme",
     "provider": "OpenAI Cookbook",
     "kind": "Voice",
     "description": "Replay a damaged-order call in the Blossom test store. Check the trace for the customer’s agreement and exactly one replacement with receipt RP001. Compare the recorded action with what the assistant told the caller.",
@@ -2122,7 +2153,7 @@
     "id": "codex-decision-quiz",
     "section": "safety",
     "title": "Could the researchers tell what Codex decided?",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
     "sourceUrl": "https://www.investing.com/news/economy-news/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices-5095643",
     "provider": "OpenAI · coverage by Reuters",
     "kind": "Internal study",

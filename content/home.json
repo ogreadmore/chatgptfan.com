@@ -1,22 +1,22 @@
 {
-  "reviewedAt": "2026-12-31",
+  "reviewedAt": "2027-01-01",
   "resources": [
     "academy",
+    "dotmail-recipient-control",
+    "wharton-gail",
     "skydive-controls",
     "shared-usage-allowance",
-    "wharton-gail",
-    "things-access",
-    "ms-genai",
     "zotero",
-    "dotmail-recipient-control",
+    "ms-genai",
+    "things-access",
     "hf-agents"
   ],
   "projects": [
-    "rook-fit",
     "app-migration-rehearsal",
+    "rook-fit",
     "pillowfort-game-remix",
+    "peak-water",
     "incident-clock",
-    "rocket-preview",
     "sound-cue"
   ],
   "money": [
@@ -31,14 +31,21 @@
     "study-ad-evidence"
   ],
   "social": [
-    "https://x.com/gdb/status/2138374030289772571",
+    "https://x.com/gdb/status/2138580643252744533",
     "https://x.com/sama/status/2135841878721589325",
-    "https://x.com/OpenAI/status/2135495906405532006",
-    "https://x.com/gdb/status/2138065276310896829",
     "https://x.com/OpenAI/status/2133960979360985268",
+    "https://x.com/gdb/status/2138374030289772571",
+    "https://x.com/gdb/status/2135636807824126178",
     "https://x.com/OpenAI/status/2130769873542205743"
   ],
   "excludeNewsUrls": [
+    "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+    "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+    "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+    "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+    "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
     "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
     "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
     "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
@@ -831,21 +838,14 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
     "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
     "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-    "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-    "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
   ],
   "videos": [
     "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-    "https://www.youtube.com/watch?v=dUREvHCxutY",
-    "https://www.youtube.com/watch?v=gC27QLuCSAA",
-    "https://www.youtube.com/watch?v=Ja10jidCRf8",
     "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "https://www.youtube.com/watch?v=28nDezBQD38"
+    "https://www.youtube.com/watch?v=oFLKMW2BvLA",
+    "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+    "https://www.youtube.com/watch?v=dUREvHCxutY",
+    "https://www.youtube.com/watch?v=Ja10jidCRf8"
   ]
 }

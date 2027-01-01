@@ -1,5 +1,52 @@
 [
   {
+    "date": "2027-01-01",
+    "slug": "2027-01-01",
+    "title": "The message that got out",
+    "excerpt": "ChatGPT helped a man trapped in a Cambodian scam compound reach a reporter. It also made promises on behalf of aid groups that it couldn’t keep.",
+    "file": "2027-01-01.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "How Cheng reached a reporter from inside a Cambodian scam compound",
+        "publisher": "Erika Kinetz · Associated Press via ABC News",
+        "url": "https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299",
+        "publishedAt": "2026-12-31",
+        "kind": "Investigation"
+      },
+      {
+        "title": "What investigators found on Cheng’s computer drive",
+        "publisher": "Associated Press and FRONTLINE via San Antonio Express-News",
+        "url": "https://www.expressnews.com/business/article/we-got-a-copy-of-a-scammer-s-computer-drive-22604223.php",
+        "kind": "Companion investigation",
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "title": "Global Financial Fraud Threat Assessment, second edition",
+        "publisher": "INTERPOL",
+        "url": "https://www.interpol.int/content/download/24291/file/INTERPOL%20Global%20Financial%20Fraud%20Threat%20Assessment%202026.pdf",
+        "kind": "Page 6 · report announcement date",
+        "publishedAt": "2026-03-16"
+      },
+      {
+        "title": "Disrupting a Cambodia-based criminal scam operation",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/",
+        "publishedAt": "2026-07-31",
+        "kind": "Company account of a separate investigation"
+      }
+    ],
+    "image": {
+      "src": "briefs/2027-01-01-message-out.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "An orange paper airplane flies into the open sky. Its dotted trail leads back through the bars of a window.",
+      "credit": "AI-generated conceptual cartoon · A message gets out",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2026-12-31",
     "slug": "2026-12-31",
     "title": "From a voice command to a 3D printer",

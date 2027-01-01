@@ -50,6 +50,7 @@
       "question": "What is happening, and how do we know?",
       "description": "Start with the research overview, then inspect reported incidents and the wider map of risks. Distinguish documented harm from a possible future scenario.",
       "resources": [
+        "claude-title-sharing",
         "claude-device-test",
         "dots-consumer-evaluation",
         "medical-pushback",

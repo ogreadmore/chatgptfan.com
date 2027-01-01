@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "items": [
+    {
+      "accountId": "gdb",
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "title": "Brockman shares an Astra game experiment",
+      "summary": "Greg Brockman points to a game by @jankrom123 as an example of creating with Astra. His post leaves open which parts of the game the model built.",
+      "publishedAt": "2026-12-31",
+      "coveredAt": "2027-01-01",
+      "checkedAt": "2027-01-01",
+      "sourceUrl": "https://grossretention.com/on-x",
+      "sourceName": "Gross Retention · public X archive"
+    },
     {
       "accountId": "gdb",
       "url": "https://x.com/gdb/status/2138374030289772571",
@@ -55,17 +66,6 @@
       "checkedAt": "2026-12-24",
       "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-24",
       "sourceName": "Greg Brockman on X · public archive"
-    },
-    {
-      "accountId": "OpenAI",
-      "url": "https://x.com/OpenAI/status/2135495906405532006",
-      "title": "OpenAI describes a two-week game build",
-      "summary": "OpenAI says its team built two games in two weeks with GPT-Ada. Its write-up shows how artists adjusted character expressions. The timeline is a company example, with no estimate for a typical studio.",
-      "publishedAt": "2026-12-22",
-      "coveredAt": "2026-12-23",
-      "checkedAt": "2026-12-23",
-      "sourceUrl": "https://grossretention.com/on-x/archive/2026-12-23",
-      "sourceName": "OpenAI on X · public archive"
     },
     {
       "accountId": "gdb",

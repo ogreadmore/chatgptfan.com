@@ -1972,6 +1972,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2027-01-01-message-out.png",
+      "brief": "2027-01-01",
+      "sha256": "156e4cf5a267857d994afca6a80d8ff65c693ac12e5046f0c5492c23f15ddc14",
+      "reviewedAt": "2027-01-01",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "An orange paper airplane flies up and right. A dashed trail starts in the dark gap between four upright bars and crosses the lavender wall toward the plane. One folded sheet, clear of the opening, with the point and tail fully visible. It shows a message leaving while the sender is confined. No portrait or suggestion that a chatbot performed a rescue. Second pass on the final PNG found zero people, faces, hands, arms, legs or disconnected anatomy. Verified the complete plane, sill, bars and trail in the 1280 and 390 homepage and article renders and the 1200 by 630 sharing card. No clipping or text over the picture.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }
