@@ -1,22 +1,22 @@
 {
-  "reviewedAt": "2027-01-01",
+  "reviewedAt": "2027-01-02",
   "resources": [
     "academy",
-    "dotmail-recipient-control",
-    "wharton-gail",
     "skydive-controls",
+    "wharton-gail",
+    "dotmail-recipient-control",
     "shared-usage-allowance",
     "zotero",
     "ms-genai",
     "things-access",
-    "hf-agents"
+    "lm-studio"
   ],
   "projects": [
     "app-migration-rehearsal",
-    "rook-fit",
+    "public-data-import",
     "pillowfort-game-remix",
     "peak-water",
-    "incident-clock",
+    "qwen-local-sandbox",
     "sound-cue"
   ],
   "money": [
@@ -31,16 +31,32 @@
     "study-ad-evidence"
   ],
   "social": [
-    "https://x.com/gdb/status/2138580643252744533",
+    "https://x.com/OpenAIDevs/status/2138679868628025737",
     "https://x.com/sama/status/2135841878721589325",
     "https://x.com/OpenAI/status/2133960979360985268",
-    "https://x.com/gdb/status/2138374030289772571",
+    "https://x.com/gdb/status/2137635018843603293",
     "https://x.com/gdb/status/2135636807824126178",
-    "https://x.com/OpenAI/status/2130769873542205743"
+    "https://x.com/OpenAI/status/2132580140375040288"
   ],
   "excludeNewsUrls": [
+    "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+    "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+    "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+    "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+    "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+    "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+    "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+    "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
+    "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
     "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
     "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+    "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+    "https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2E1Z2pRM0lqREFpM1ptWEZLVTM4a2F1MUxYNGdsSHpwUE1ZUkpUZTRJVEUwR01mNW1CR3NsY1gxVjlMQUtCMlk5a1pxa2gxZ0JsMVhCUHpvcG5ET2h2bXY2YWlzcG9BU3l2WnIzLVJMblloSlpZTzlZYnR5U2VpTlFsYkJpaWs4ajhCSkxkV096QTI3cHBiWEpRWE9SQ0VfbGNoSHRYWQ?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5",
     "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
     "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
@@ -822,30 +838,14 @@
     "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
     "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
     "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-    "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
-    "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-    "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw?oc=5",
-    "https://openai.com/index/human-oversight-of-ai-research",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
-    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-    "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
+    "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains"
   ],
   "videos": [
+    "https://www.youtube.com/watch?v=oFLKMW2BvLA",
     "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
     "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "https://www.youtube.com/watch?v=oFLKMW2BvLA",
-    "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-    "https://www.youtube.com/watch?v=dUREvHCxutY",
+    "https://www.youtube.com/watch?v=0R96QvzoPfI",
+    "https://www.youtube.com/watch?v=JGbthoUOlVQ",
     "https://www.youtube.com/watch?v=Ja10jidCRf8"
   ]
 }

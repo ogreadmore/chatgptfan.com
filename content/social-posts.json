@@ -1,38 +1,16 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "items": [
     {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2138580643252744533",
-      "title": "Brockman shares an Astra game experiment",
-      "summary": "Greg Brockman points to a game by @jankrom123 as an example of creating with Astra. His post leaves open which parts of the game the model built.",
+      "accountId": "OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2138679868628025737",
+      "title": "A robot arm sends a secret message",
+      "summary": "OpenAI Developers reshared Gabriel Chua’s account of a team teaching a robot arm to send a secret message.",
       "publishedAt": "2026-12-31",
-      "coveredAt": "2027-01-01",
-      "checkedAt": "2027-01-01",
-      "sourceUrl": "https://grossretention.com/on-x",
-      "sourceName": "Gross Retention · public X archive"
-    },
-    {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2138374030289772571",
-      "title": "Brockman highlights Skydive for small businesses",
-      "summary": "Greg Brockman shares @nbaschez’s small-business example of Skydive. His short post offers no estimate of costs or time saved.",
-      "publishedAt": "2026-12-30",
-      "coveredAt": "2026-12-31",
-      "checkedAt": "2026-12-31",
-      "sourceUrl": "https://grossretention.com/on-x",
-      "sourceName": "Gross Retention · public X archive"
-    },
-    {
-      "accountId": "gdb",
-      "url": "https://x.com/gdb/status/2138065276310896829",
-      "title": "Brockman points to sound design for virtual worlds",
-      "summary": "Greg Brockman shares an OpenAI Developers post about creating the sounds of a virtual world. He invites people to build a soundscape of their own.",
-      "publishedAt": "2026-12-29",
-      "coveredAt": "2026-12-30",
-      "checkedAt": "2026-12-30",
-      "sourceUrl": "https://grossretention.com/on-x",
-      "sourceName": "Gross Retention · public X archive"
+      "coveredAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "sourceUrl": "https://dailygram.me/x/OpenAIDevs",
+      "sourceName": "DailyGram · public repost excerpt"
     },
     {
       "accountId": "gdb",

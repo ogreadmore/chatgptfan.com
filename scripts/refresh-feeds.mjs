@@ -1,4 +1,5 @@
 import { XMLParser } from 'fast-xml-parser';
+import sharp from 'sharp';
 import sanitize from 'sanitize-html';
 import { readJSON, writeAtomic, canonicalURL, isWebURL, safeImageURL } from './lib.mjs';
 import { fileURLToPath } from 'node:url';
@@ -83,13 +84,22 @@ export async function upgradeVideoThumbnails(items, fetcher = fetch) {
     if (!match) return item;
     const image = `https://i.ytimg.com/vi/${match[1]}/maxresdefault.jpg`;
     try {
-      const response = await fetcher(image, {method:'HEAD', signal:AbortSignal.timeout(8000)});
-      if (response.ok && /^image\//.test(response.headers.get('content-type') || '')) return {...item, image};
+      // A YouTube placeholder is itself a valid JPEG. Check the actual response and size.
+      const response = await fetcher(image, {method:'GET', signal:AbortSignal.timeout(8000)});
+      if (response.ok && /^image\//.test(response.headers.get('content-type') || '')) {
+        const bytes = await readBytes(response, 2_000_000);
+        const {width, height} = await sharp(bytes, {limitInputPixels: 16_000_000}).metadata();
+        if (width >= 1000 && height >= 540) return {...item, image};
+      } else await response.body?.cancel();
     } catch { /* Retain the feed's real thumbnail when a larger version is unavailable. */ }
-    return item;
+    return item.image.endsWith('/maxresdefault.jpg')
+      ? {...item, image: image.replace('/maxresdefault.jpg','/hqdefault.jpg')} : item;
   }));
 }
 export async function readFeedBody(response, maxBytes = 3000000) {
+  return (await readBytes(response, maxBytes)).toString('utf8');
+}
+async function readBytes(response, maxBytes) {
   const reader = response.body.getReader();
   const chunks = []; let size = 0;
   try {
@@ -101,7 +111,7 @@ export async function readFeedBody(response, maxBytes = 3000000) {
       chunks.push(value);
     }
   } finally { reader.releaseLock(); }
-  return Buffer.concat(chunks).toString('utf8');
+  return Buffer.concat(chunks);
 }
 async function main() {
   const dryRun = process.argv.includes('--dry-run');

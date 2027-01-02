@@ -1,5 +1,57 @@
 [
   {
+    "date": "2027-01-02",
+    "slug": "2027-01-02",
+    "title": "What stops when you stop an AI?",
+    "excerpt": "China’s draft AI law asks how well an emergency shutdown would work. A half-finished download shows why that’s a harder question than it sounds.",
+    "file": "2027-01-02.md",
+    "status": "published",
+    "sources": [
+      {
+        "title": "Artificial Intelligence Law of the People’s Republic of China, draft for comment",
+        "publisher": "National People’s Congress · hosted by NPC Observer",
+        "url": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+        "publishedAt": "2026-12-31",
+        "kind": "Draft in Chinese · Articles 53, 55, 57, 62 and 63"
+      },
+      {
+        "title": "Public comment period and draft explanation",
+        "publisher": "NPC Observer",
+        "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+        "publishedAt": "2026-12-31",
+        "kind": "Legislative coverage"
+      },
+      {
+        "title": "China’s proposed controls and the limits of self-assessment",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "publishedAt": "2027-01-01",
+        "kind": "Reporting"
+      },
+      {
+        "title": "Taking over and stopping Skydive",
+        "publisher": "ChatGPT Learn",
+        "url": "https://learn.chatgpt.com/docs/features/skydive",
+        "kind": "Product documentation"
+      },
+      {
+        "title": "Import progress, stopping and discarding changes",
+        "publisher": "Datasette",
+        "url": "https://github.com/datasette/datasette-import-from-url",
+        "kind": "Plugin documentation"
+      }
+    ],
+    "image": {
+      "src": "briefs/2027-01-02-emergency-stop.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "A worried robot looks down at a large red emergency stop button connected to its chest by a black cable.",
+      "credit": "AI-generated conceptual cartoon · The emergency stop",
+      "shareLayout": "split",
+      "reviewStatus": "agent-reviewed"
+    }
+  },
+  {
     "date": "2027-01-01",
     "slug": "2027-01-01",
     "title": "The message that got out",

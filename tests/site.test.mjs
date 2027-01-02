@@ -3,14 +3,19 @@ import assert from 'node:assert/strict';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { XMLParser } from 'fast-xml-parser';
+import sharp from 'sharp';
 import { parseFeed, deduplicate, readFeedBody, upgradeVideoThumbnails } from '../scripts/refresh-feeds.mjs';
 import { canonicalURL, escapeHTML } from '../scripts/lib.mjs';
 
 const source = { id:'test', name:'Test source', topic:'News', type:'Reporting' };
 test('Video thumbnails upgrade only verified YouTube images and retain originals on failures',async()=>{
   const item={format:'video',image:'https://i3.ytimg.com/vi/bbNTY8O0GTY/hqdefault.jpg'};
-  const ok=await upgradeVideoThumbnails([item],async(url)=>{assert.equal(url,'https://i.ytimg.com/vi/bbNTY8O0GTY/maxresdefault.jpg');return new Response(null,{headers:{'content-type':'image/jpeg'}});});
+  const jpeg=async(width,height)=>new Response(await sharp({create:{width,height,channels:3,background:'#888'}}).jpeg().toBuffer(),{headers:{'content-type':'image/jpeg'}});
+  const ok=await upgradeVideoThumbnails([item],async(url,options)=>{assert.equal(url,'https://i.ytimg.com/vi/bbNTY8O0GTY/maxresdefault.jpg');assert.equal(options.method,'GET');return jpeg(1280,720);});
   assert.ok(ok[0].image.endsWith('/maxresdefault.jpg'));
+  assert.deepEqual(await upgradeVideoThumbnails([item],()=>jpeg(120,90)),[item]);
+  const fallback=await upgradeVideoThumbnails(ok,()=>jpeg(120,90));
+  assert.equal(fallback[0].image,'https://i.ytimg.com/vi/bbNTY8O0GTY/hqdefault.jpg');
   for(const fetcher of [async()=>new Response(null,{status:404}),async()=>new Response('html'),async()=>{throw Error('timeout');}]) assert.deepEqual(await upgradeVideoThumbnails([item],fetcher),[item]);
   const unrelated={format:'video',image:'https://example.com/image.jpg'};
   assert.deepEqual(await upgradeVideoThumbnails([unrelated],async()=>{assert.fail('Must not probe unrelated hosts');}),[unrelated]);

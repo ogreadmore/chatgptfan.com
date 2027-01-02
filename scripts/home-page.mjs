@@ -55,6 +55,9 @@ function headlineTitle({title, source, type}) {
 function projectArt(r,url) {
   if(r.image) return localImage(r.image,url,{width:1536,height:1024,sizes:'(max-width: 700px) 100vw, 420px'});
   const diagrams={
+  "public-data-import": '<rect x="63" y="37" width="251" height="150" rx="8"/><path d="M63 75h251M63 112h251M147 37v75M232 37v75"/>' +
+    '<path d="M64 75h249v37H64z" fill="currentColor" fill-opacity=".18"/><path d="M64 150h249M147 112v74M232 112v74" stroke-dasharray="6 7"/>' +
+    '<circle cx="377" cy="112" r="34"/><rect x="364" y="99" width="26" height="26" rx="2" fill="currentColor" fill-opacity=".55"/>',
   "rook-fit": '<path d="M164 39h32v22h28V39h32v22h28V39h32v44l-18 16H182l-18-16Z" fill="currentColor" fill-opacity=".2"/>' +
     '<path d="M195 99q0 45-19 54h128q-19-9-19-54M176 153l-14 15v10h156v-10l-14-15M162 193v12m156-12v12m-156-6h156"/>' +
     '<path d="M349 39h18m-9 0v139m-9 0h18M112 39v139m0-139h16m-16 139h16m-16-111h9m-9 27h16m-16 28h9m-9 28h16"/>',

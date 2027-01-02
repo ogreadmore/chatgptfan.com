@@ -1995,6 +1995,29 @@
         "mobile": true,
         "sharingCard": true
       }
+    },
+    {
+      "src": "briefs/2027-01-02-emergency-stop.png",
+      "brief": "2027-01-02",
+      "sha256": "a19d10ee26f80a4885a2b70ec652d10376795385830643862aa13d5ec2336e3a",
+      "reviewedAt": "2027-01-02",
+      "result": "pass",
+      "secondPass": true,
+      "expectedVisibleHands": 0,
+      "observedVisibleHands": 0,
+      "notes": "A single worried robot looks down toward a raised red stop button. The cable runs visibly from the chest socket to the side of the yellow switch box. The head rests on one short neck attached to the torso. No visible arms, legs, hands or fingers and nobody presses the switch. Inspected the full PNG twice, both homepage and article at 1280 and 390 pixels, and the generated 1200 × 630 share card. The eyes, full button and both cable ends stay visible. The image asks whether shutdown works without depicting a successful test.",
+      "checks": {
+        "limbCount": true,
+        "limbConnections": true,
+        "hands": true,
+        "poseAndProps": true,
+        "face": true,
+        "framing": true,
+        "story": true,
+        "desktop": true,
+        "mobile": true,
+        "sharingCard": true
+      }
     }
   ]
 }

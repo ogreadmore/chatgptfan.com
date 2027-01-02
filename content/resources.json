@@ -22,16 +22,16 @@
     "section": "safety",
     "title": "What did Claude Desktop collect?",
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "sourceUrl": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "sourceUrl": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
     "provider": "Anthropic · company disclosure",
     "kind": "Device privacy",
     "description": "Anthropic says its December 15–27 fraud test collected device and network details from fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says the test is off and it is deleting the data.",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 7,
     "safety": {
       "group": "evidence",
       "audience": "People who used Claude Desktop on a personal plan, including on work computers",
-      "why": "A personal subscription on a work computer could put that device in scope. Anthropic says it excluded Team and Enterprise accounts.",
+      "why": "Axios found a second component called Glistening Summit in the desktop app and reports that Anthropic removed it too. The company’s figure for the first test cannot tell you how many devices ran the second one.",
       "readFirst": "Compare the list of device identifiers and settings with the company’s account of what the code could access. Anthropic says the test did not read chats, documents or keystrokes. It recommends updating the desktop app to remove the inactive code.",
       "limits": "The company describes the collection and its response. The account percentage cannot tell you whether your own device took part. We have no independent confirmation of deletion."
     }
@@ -424,10 +424,10 @@
     "provider": "Element Labs",
     "kind": "Local models",
     "level": "Intermediate",
-    "description": "Explore open models on your computer through a desktop interface. The free Bionic plan includes its agent and offline voice transcription; cloud inference is optional.",
-    "checkedAt": "2026-12-19",
+    "description": "Run an open model on your computer. Free Bionic includes an agent and offline voice transcription. Cloud models and web tools send data off the device.",
+    "checkedAt": "2027-01-02",
     "cost": "Free local use · paid cloud",
-    "needs": "Hardware requirements depend on the model. Local inference is free; optional Bionic+ starts at US$20/month, with credits for cloud use beyond its allowance. Cloud models and web tools send data off your device, so check which mode you are using.",
+    "needs": "On a Mac, use Apple Silicon and macOS 14 or later. Intel Macs are unsupported. Windows x64 requires AVX2. The team recommends at least 16 GB of RAM on both platforms. Check the model’s own requirements too. Local use is free. Bionic+ starts at US$20/month, with extra credits available for cloud use.",
     "bestFor": "Experimenting with local models",
     "reviewEveryDays": 14,
     "sourceUrl": "https://lmstudio.ai/pricing"
@@ -446,6 +446,23 @@
     "bestFor": "Merchants evaluating ChatGPT discovery and advertising",
     "needs": "Requires a Shopify store. Check local eligibility and business verification. Review access to customer names, email, browsing activity, web pixels and server pixels before connecting. Check which events the pixels send and how they handle privacy choices. Installation is free. Running ads costs extra. Merchant reviews describe integration issues we haven’t independently reproduced.",
     "reviewEveryDays": 14
+  },
+  {
+    "id": "public-data-import",
+    "section": "projects",
+    "title": "What did the import keep?",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "sourceUrl": "https://github.com/datasette/datasette-import-from-url",
+    "provider": "Simon Willison · Datasette",
+    "kind": "Open data",
+    "level": "Beginner",
+    "description": "Suppose Datasette has saved the first 1,000 rows of a 3,000-row download. Which button leaves you with a table of just those rows? Predict what happens for Close, Stop and keep rows, and Cancel and discard.",
+    "bestFor": "Checking what a tool saves when you interrupt a job",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2027-01-02",
+    "reviewEveryDays": 14,
+    "cost": "Free browser exercise",
+    "needs": "Close lets the job run. Stop and keep rows publishes the saved batches. Cancel and discard leaves the destination unchanged. To try it, open Datasette Lite from the guide. Choose a small public Socrata table without personal details, preview it and import into a new table. A preview stops at 20 rows or 1 MiB. You can keep rows after the first batch. A small file may finish too quickly. Use a direct URL that allows browser access without redirects. We reviewed both plugins but did not run an import."
   },
   {
     "id": "peak-water",
@@ -674,23 +691,6 @@
     "needs": "Use Python 3.11 or later, uv and ffmpeg. The README calls for the main branch of Transformers. Apple Silicon or an NVIDIA GPU helps. CPU runs are slower. Keep the server on localhost. The default downloads Nano (0.9 GB). Start with --full to add the larger model (4.3 GB) and enable Compare models. For clips under four seconds, select the language yourself. Export SRT or JSON. Documentation reviewed, models untested here."
   },
   {
-    "id": "public-data-import",
-    "section": "projects",
-    "title": "Check a city dataset for missing records",
-    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-    "sourceUrl": "https://github.com/datasette/datasette-import-from-url",
-    "provider": "Simon Willison · Datasette",
-    "kind": "Open data",
-    "level": "Beginner",
-    "description": "Find a small public table in Datasette Lite. Note the city portal’s row count and last update. Preview the columns, import the CSV and compare totals. If they differ, check for filters or a newer export before asking AI to explain the numbers.",
-    "bestFor": "Checking what actually reached your analysis",
-    "publishedAt": "2026-12-18",
-    "checkedAt": "2026-12-19",
-    "reviewEveryDays": 14,
-    "cost": "Free browser exercise",
-    "needs": "Follow the Datasette Lite link in the post. Choose a public Socrata dataset without personal details. Preview shows at most 20 rows or 1 MiB. Choose Start import and wait for it to finish. Some sites block browser downloads or redirect them. If so, try another portal. Guide and both plugin repositories reviewed, import untested here."
-  },
-  {
     "id": "plan-price-check",
     "section": "projects",
     "title": "Catch a disappearing phone discount",
@@ -816,13 +816,13 @@
     "provider": "LiteRT Community · Qwen model",
     "kind": "Local AI",
     "level": "Intermediate",
-    "description": "Photograph a few objects on a plain table. Ask Qwen4 to list them, then crop one object out and repeat. Check for omissions and objects it still claims to see. Keep tools off for both runs.",
+    "description": "Photograph a few objects on a plain table. Ask Qwen4 to list them. Crop one out and repeat the same prompt in a fresh chat so the first answer cannot give it away. Check for omissions and objects it still claims to see. Keep tools off.",
     "bestFor": "Checking a vision model against a scene you control",
     "publishedAt": "2026-12-15",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 14,
     "cost": "Open weights · compatible local hardware",
-    "needs": "Use the nightly LiteRT-LM command-line tool. The guide pairs Q2 Compact with 16 GB of Apple Silicon unified memory or 16 GB of NVIDIA RTX video memory. Ordinary PC RAM alone doesn’t meet that GPU requirement. Allow 20.5 GiB on disk for Q2. Q3 Balanced targets 24 GB machines. Use non-sensitive images in a disposable folder. Apache 2.0 model. Setup reviewed, hardware untested here."
+    "needs": "Use litert-lm-nightly 0.21.0.dev20261213 or newer. Pass each local file with --attachment=image.png, changing the filename for the crop. Q2 Compact needs 20.5 GiB of disk space. The guide targets 16 GB of Apple Silicon unified memory or 16 GB of NVIDIA RTX video memory for Q2. PC system RAM alone won’t satisfy the GPU requirement. Q3 Balanced targets 24 GB. Use non-sensitive photos. Apache 2.0 model. Hardware setup untested here."
   },
   {
     "id": "rumble-transcription",
@@ -1307,13 +1307,13 @@
     "provider": "OpenAI Help Center",
     "kind": "Product documentation",
     "description": "How linked accounts, quiet hours, study settings and limited notifications work. A practical starting point for a family conversation about using ChatGPT.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Parents & guardians",
       "why": "Explains which settings families can change and what a parent cannot see or monitor.",
-      "readFirst": "Compare quiet hours with study hours. Work network access and Cloud browser are separate controls; switching off network access does not turn off search, plugins or apps. Check how notifications vary by mode.",
+      "readFirst": "Quiet hours block ChatGPT, including Work. Study hours start eligible new chats in study mode and leave access open. Turning off Codex network access stops code in Work from connecting to online services. Check Cloud browser, search, plugins and apps separately.",
       "limits": "Company documentation, not an independent safety assessment. Linking requires acceptance; either side can unlink and parents cannot read chats. Alerts are limited and may be delayed. Some alerts exclude Work, Codex or voice. When ChatGPT recognizes the user as 18 or older, the parental link and teen notifications end."
     }
   },
@@ -1414,16 +1414,17 @@
     "url": "https://www.nysenate.gov/legislation/laws/GBS/1422",
     "provider": "New York State Senate",
     "kind": "Statute",
-    "description": "Read section 1422 of the RAISE Act, effective January 1, 2027. It distinguishes critical incidents from routine problems and explains what starts the reporting clock.",
-    "checkedAt": "2026-12-04",
+    "description": "New York’s RAISE Act took effect January 1, 2027. The state office must review critical safety incident reports from frontier developers. It can choose whether to review a report from a member of the public.",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 30,
     "safety": {
       "group": "policy",
       "audience": "Readers comparing AI incident reporting rules",
       "why": "Lets you check the actual reporting duties against public claims about them.",
-      "readFirst": "Compare subdivision 3(a), the ordinary reporting clock, with 3(b), the rule for imminent physical danger.",
-      "limits": "Effective January 1, 2027; the section is not yet in force on this review date. It concerns frontier models and defined critical safety incidents, not general consumer complaints. Individual reports are exempt from public disclosure; aggregate annual reporting starts in 2028."
-    }
+      "readFirst": "Under section 1422(3), developers generally have 72 hours from determining that a critical incident occurred or learning enough facts to reasonably believe it did. Discovering an imminent risk of death or serious physical injury triggers a 24-hour deadline to inform an appropriate authority.",
+      "limits": "Section 1420 defines the incidents and developers covered. Individual reports are exempt from state freedom of information requests. Annual aggregate reporting starts in 2028."
+    },
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420"
   },
   {
     "id": "images-first-edit",
@@ -1487,14 +1488,14 @@
     "sourceUrl": "https://openai.com/policies/chatgpt-wallet-privacy-notice/",
     "provider": "OpenAI Help Center",
     "kind": "Product guide",
-    "description": "OpenAI lists Wallet as temporarily unavailable as of January 1. “Ready to check out” means you approved payment. Check for an order confirmation from the merchant before trying again.",
-    "checkedAt": "2027-01-01",
+    "description": "OpenAI still lists Wallet as temporarily unavailable on January 2. “Ready to check out” confirms your approval. If the result is unclear, look for the merchant’s confirmation before trying again.",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 14,
     "safety": {
       "group": "everyday",
       "audience": "Adults considering purchases through a dot",
       "why": "Explains where user approval, merchant acceptance and payment protections each enter the process.",
-      "readFirst": "Ask the merchant whether an order went through and the card issuer when a pending hold may clear. For a purchase that differs from what you approved, contact OpenAI Support. Report unfamiliar charges promptly to your issuer through its app or the number on the card.",
+      "readFirst": "Look at the recurring-payment terms before approving an order. A merchant can charge again under those terms. If a charge is pending, ask the merchant whether it accepted the order and the card issuer when the hold may clear. Report unfamiliar charges promptly to the issuer through its app or the number on the card.",
       "limits": "Check the Help Center for restored access. OpenAI documents support for eligible US adults on Plus or Pro using a dot, a supported card and biometric approval. The merchant still has to accept the order. Removing a card does not cancel recurring charges. The Wallet privacy notice covers purchase and approval records."
     }
   },
@@ -1810,21 +1811,21 @@
   {
     "id": "china-ai-first-reading",
     "section": "safety",
-    "title": "Which AI systems would get special rules in China?",
-    "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
-    "sourceUrl": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading",
-    "provider": "Xinhua · China",
-    "kind": "Legislative summary · Chinese",
-    "description": "China’s draft AI law reached its first reading on December 28. Xinhua describes a tiered approach and special rules for critical AI systems. Its summary leaves the boundary unclear.",
-    "publishedAt": "2026-12-28",
-    "checkedAt": "2026-12-28",
+    "title": "Who would test an emergency shutdown in China?",
+    "url": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+    "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+    "provider": "National People’s Congress · via NPC Observer",
+    "kind": "Draft law · Chinese PDF",
+    "description": "China released its draft AI law for comment on December 31. Providers of critical systems would have to assess how well human oversight and emergency shutdown work. Comments close January 29, 2027.",
+    "publishedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
       "audience": "Readers comparing proposals for AI oversight",
       "why": "A category can change which safety checks apply. The hard question is how to decide what belongs in it.",
-      "readFirst": "Look at the third point in the summary. Can you tell whether the model, its use or the permissions it has would determine its category?",
-      "limits": "This is a state news agency’s summary of a proposal at first reading. The English account draws on the same report. Check the legislative text before drawing conclusions about any particular service."
+      "readFirst": "Start with Article 55 on autonomy and potential harm. Compare the provider’s assessment in Article 57 with the inspections regulators could conduct under Article 62 and the emergency measures in Article 63.",
+      "limits": "The text can still change. It leaves the detailed criteria for identifying critical systems to officials. A duty to test a safeguard does not tell us how well it works."
     }
   },
   {
@@ -1851,19 +1852,19 @@
     "id": "four-state-motion",
     "section": "safety",
     "title": "Who decides which AI models need inspection?",
-    "url": "https://riag.ri.gov/media/9591/download",
+    "url": "https://nmdoj.gov/wp-content/uploads/2-PI-Motion.pdf",
     "sourceUrl": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
     "provider": "Four state attorneys general",
     "kind": "Federal court motion · PDF",
     "description": "Four US states proposed independent oversight that the AI companies would fund and a federal judge would approve. Who would decide which models qualify as high risk?",
     "publishedAt": "2026-12-16",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 7,
     "safety": {
       "group": "policy",
       "audience": "Readers comparing voluntary testing with court oversight",
       "why": "Shows what access to staff, research models and near-miss reports could look like in practice.",
-      "readFirst": "Compare the proposed definition on PDF page 7, footnote 8, with page 70, footnote 296. The states want the monitor to decide after consulting the companies.",
+      "readFirst": "Page 7, footnote 8 includes serious disruption to critical infrastructure as an example of large-scale harm. Turn to page 70, footnote 296. The states want a third-party monitor to decide which models qualify after consulting the companies.",
       "limits": "This is the states’ request for temporary relief. It establishes neither a court finding nor a binding pause. New Mexico’s attorney general identifies five US companies as the immediate targets."
     }
   },
@@ -2125,9 +2126,9 @@
     "description": "Skydive can act before you finish speaking. Moving the mouse pauses it briefly. To cancel, press Esc twice within a second, outside the Skydive text box on Windows. To stop listening, select Stop on Windows or the waveform on Mac.",
     "bestFor": "Rehearsing a desktop task before giving it access to real work",
     "cost": "Free guide · eligible paid plan required",
-    "needs": "Use the latest desktop app on Windows 10 version 2004 (build 19041) or later, including Windows 11, or macOS 26 or later. Check screen and control permissions. Regular access covers Pro outside the EEA, UK and Switzerland, and Business Premium in supported regions. A trial is rolling out to Plus in those same Pro regions and Business Standard where Business is available. The trial allows up to an hour at Default speed every seven days from first use. It ends January 2, 2027 at 10 a.m. PT. Time spent listening in the background counts even during silence. Controls untested here.",
+    "needs": "Use the latest desktop app on Windows 10 version 2004 (build 19041) or later, including Windows 11, or macOS 26 or later. Check screen and control permissions. OpenAI’s cutoff for the Plus and Business Standard trial is January 2, 2027 at 10 a.m. PT. Unused minutes expire then. Regular access requires Pro outside the EEA, UK and Switzerland or a Business Premium seat in a supported region. Controls untested here.",
     "publishedAt": "2026-12-14",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 7
   },
   {
@@ -2198,14 +2199,14 @@
     "kind": "Incident report · updated Dec 23",
     "description": "OpenAI says a Codex monitor noticed a change and let it pass. In a separate research environment, the employee had removed monitoring. The company has since cleared EIM-1 for internal use under tighter rules.",
     "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-02",
     "reviewEveryDays": 3,
     "safety": {
       "group": "frontier",
       "audience": "Readers evaluating a lab’s decision to restart an experiment",
       "why": "Approval at the start of a run tells you little about whether its safeguards stayed in place.",
       "readFirst": "Compare the December 17–19 incident window, December 19 discovery and December 23 update. Separate the new connection checks OpenAI says it tested from the automatic responses it says it is still developing.",
-      "limits": "This is the lab’s own account. OpenAI found no evidence that EIM-1 escaped on its own or that anyone outside the company was affected. Its related study revises how it interprets the agents’ goals."
+      "limits": "OpenAI found no evidence of an independent escape or harm outside the company. Its follow-up study says some side projects may have helped the original task and an employee encouraged creative work. The incident alone cannot establish the agents’ intent."
     }
   },
   {
